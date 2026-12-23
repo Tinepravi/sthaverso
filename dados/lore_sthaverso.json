@@ -1,0 +1,9778 @@
+[
+  {
+    "nome": "Indústrias Silvestre",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Dona Maria",
+    "tipo": "Personagem",
+    "descricao": "velha, pele fina como papel amassado, olhos gastos demais para guardar ilusões",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "O FAROL E A CANÇÃO",
+      "O ÚLTIMO METRO",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Seu Raimundo",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Seu Raimundo.",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "André",
+    "tipo": "Personagem",
+    "descricao": "Não detalhada",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Raimundo",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como homem de preto. Usa uma camisa com gola ajustada",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Lucas",
+    "tipo": "Personagem",
+    "descricao": "deuteragonista",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Conceito",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Mistura",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Branquinho",
+    "tipo": "Animal",
+    "descricao": "Não mencionada",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Fragmento",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Alexandre",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "PRT-026",
+    "tipo": "Protocolo",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Sthaverso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Cinza e Chão",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Gabriel",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Fortaleza",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Paracataia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "galinha",
+    "tipo": "Animal",
+    "descricao": "bicando o chão sem pressa",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "São Paulo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "mercantil",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "farmácia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "boteco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "bacia de alumínio",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "rádio antigo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Seu Zé",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Seu Zé. Com poeira cobrindo seus passos",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Dona Cida",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Sine",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Castelão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Zuburema",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Aethéris",
+    "tipo": "Personagem",
+    "descricao": "não especificada",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Iara",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não informado. deuteragonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "IARA FITNESS - CRESCIMENTO TOTAL",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "academia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "galinhas",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "IARA FITNESS",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "balcão",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "caderno",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Joaquim",
+    "tipo": "Personagem",
+    "descricao": "não descrita com detalhes físicos, mas mencionado como um homem que vivia sozinho com um carrinho velho",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "carrinho",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "vestiário",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "salão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Minhoca",
+    "tipo": "Animal",
+    "descricao": "Conhecido(a) como frango. está no canto da academia, realizando exercícios físicos com carga aparentemente impossível",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Capitã",
+    "tipo": "Personagem",
+    "descricao": "Rosto iluminado pela luz da manhã, com um sorriso que, em momentos específicos, é descrito como tímido e quase envergonhado.",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "cachorro",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Pacatuba",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Beira-Mar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Ferrum",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Umbria",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "cinema",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bolinha",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Bolinha. Ainda não recuperou o peso perdido, com mãos que parece não reconhecer",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Pirulito",
+    "tipo": "Personagem",
+    "descricao": "só tinha cabeça",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Manda Bem",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "esteira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "tênis",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Puro Osso",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como frango. com os pés enfaixados",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "haltere",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "sala dos fundos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "estante",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "livros de anatomia e treinamento",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "sala",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "salão principal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "barra de peso",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "banheiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "quarto",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "bebedouro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "gaveta",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "contêineres",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "A Manda Bem",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "João",
+    "tipo": "Fundida",
+    "descricao": "não mencionada",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "escritório",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "mapas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "mapa",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "mulher de arame",
+    "tipo": "Personagem",
+    "descricao": "está na esteira, correndo com olhar vazio",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Tripa Seca",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não especificado. não especificada",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Base Norte",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Sthaverso",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "BF-457",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "sertão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "caminhonete",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "construção",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "cerca de arame farpado",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Peltier",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "I.R.",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "câmara de contenção",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "escritório central",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "andar inferior",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "gêmeos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "runa",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Emissor",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "câmara",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Absorvedora",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruna Gélida",
+    "tipo": "Personagem",
+    "descricao": "observa a luz com atenção, como se estivesse em contato direto com o mundo",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruno Ígneo",
+    "tipo": "Personagem",
+    "descricao": "pele ainda exalando um calor residual",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruna",
+    "tipo": "Fundida",
+    "descricao": "Tem pele sensível ao frio, com braços expostos ao gelo que a envolve.",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruno",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "A I.R.",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "pau de arara",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "lanterna",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "água",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "mochila",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "remédios",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "João da manutenção",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "clareira",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "base",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "alicate",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "central de processamento",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "câmaras",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Sibiti",
+    "tipo": "Fundida",
+    "descricao": "não informado",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Grilo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Sariena",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Só Canela",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Graveto",
+    "tipo": "Personagem",
+    "descricao": "Usa um bastão elétrico",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Palito",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Ossada",
+    "tipo": "Personagem",
+    "descricao": "Postura rígida",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "bastão elétrico",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "carroceria",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "estrutura de concreto",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Conceito",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "A De Arame",
+    "tipo": "Personagem",
+    "descricao": "cabelos desgrenhados",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "caju",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Cinza e Chão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "João",
+    "tipo": "Fundida",
+    "descricao": "deuteragonista",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Aldinizia",
+    "tipo": "Personagem",
+    "descricao": "com uma máscara quebrada, com luz azul pulsando por dentro, com marcas finas que parecem se mover",
+    "obras": [
+      "AMANCIA A MANCA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "O ÚLTIMO METRO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Krauss",
+    "tipo": "Personagem",
+    "descricao": "de terno preto, impecável, olhos claros e gelados com brilho metálico",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Negão",
+    "tipo": "Animal",
+    "descricao": "com feridas profundas, com um rugido grave e profundo",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Amanda",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Seu Joaquim",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Zefinha do Ary",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Colina do Beijo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "rio Limoeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Seu Zé",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "fábrica abandonada",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "pedra grande",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Mimoso",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Cleide",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Pedro",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como O Negão. Braço ensanguentado, com arranhões",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Gomes",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Alvinho",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "antiga fábrica",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "carro funerário",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "funerária",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Alexandre",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Luke",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Luke. Com pata levantada, deitado de barriga para cima",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Branquinho",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Branquinho. Com patinha quebrada, pulou no colo do personagem",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "A Colina do Beijo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "jumento",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Joaão",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. Está em uma cadeira de plástico, com braço enfaixado.",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "casa de Amanda",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "banheiro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Colina",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Seu Nonato",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "prefeito",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "vereadores",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "homem de terno",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "água",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Almeida",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Mendonça",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Seu Antônio",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "cemitério",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "frasco",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "quintal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "pedra",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Bruce Lee",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Manha",
+    "tipo": "Personagem",
+    "descricao": "Com patinha quebrada, está deitado com pata levantada e olho aberto",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "aliança",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "gaveta",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Maracanaú",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Sossego do Sal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Amancia",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como a manca. protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Beto",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Manca. deuteragonista",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "São João",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS",
+      "AMANCIA A MANCA",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "igreja matriz",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Seu Zé de Assis",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Zé.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Açude do Baião",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Dona Zefa",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "sabiá",
+    "tipo": "Animal",
+    "descricao": "com água batendo no joelho, indicando que está em uma área rasa do açude",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "ançol",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "açude",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "escola",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Tia Zefa",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Teca",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como A Manca.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Colgate",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "João",
+    "tipo": "Fundida",
+    "descricao": "Não especificado no texto",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "professora",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Beto Feijó",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como o homem que me atormentou a vida inteira. careca, barrigudo, camisa xadrez aberta no peito",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "diário",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Geraldo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Manca",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "José Neto",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Tia Lourdes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Cruzeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "garrafa térmica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "padre",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Lourdes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "neném",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como neném.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "África",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "quintal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "balde d'água",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "vasilha de alpiste",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "farinha",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "cidade vizinha",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "polícia federal",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "ibama",
+    "tipo": "Personagem",
+    "descricao": "alto, bigodudo, com crachá brilhante",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "coleirinho",
+    "tipo": "Animal",
+    "descricao": "pequeno, pousa na televisão",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "galo de campina",
+    "tipo": "Animal",
+    "descricao": "ficou rodando igual um pião tonto",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "abajur",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "crachá",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "prancheta",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Seu Zé",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Seu Zé.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Cícero",
+    "tipo": "Personagem",
+    "descricao": "encostado no poste, com um sorriso que derretia manteiga",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "barraca de milho",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Fortaleza",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "fogueira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "balde de milho cozido",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "mesa de quentão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "milho",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "cadela",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Seu Nonato",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Igreja de São Sebastião",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "altar",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Nossa Senhora",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "tobogã de sal-gema",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "porta gigante de ouro maciço",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Nonato",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Bituco",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Bituco.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Nárnia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Mercado Central",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "diário vermelho",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "seca de 1958",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Hospital Municipal de Maracanaú",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Aldinizia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Arquivo Municipal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "ventilador de teto",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "almofada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "xícara",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "cadeira de visitante",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "arquivo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Brejo Seco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Cecília Maria",
+    "tipo": "Personagem",
+    "descricao": "Não especificada",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "All Star",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Coronel Tibério de Albuquerque",
+    "tipo": "Local",
+    "descricao": "Conhecido(a) como Seu Tibério.",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "carroça",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "jegue",
+    "tipo": "Animal",
+    "descricao": "magro, mas forte",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Cecília",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Céci. protagonista",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Colégio São José Operário",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Antônio",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. não detalhada",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Leonora",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. Mexia uma panela de feijão, indicando que estava realizando tarefas domésticas",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Carteiro",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "cajueiro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "quintal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "festa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Antônio de Amaral Prudente",
+    "tipo": "Personagem",
+    "descricao": "Usa camisa social clara e calça escura, segura uma pasta grossa de couro",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Leonora Prudente",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "envelope",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "motocicleta",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "colégio",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Aparecida Celeste",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "ferrovia",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Tibério",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Marta",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como variável. menina",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "dormitório",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "prédio",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "corredor",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "quarto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "jantar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "refeição",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "morros",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "refeitório",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Clara",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Variável. Não mencionada",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "auditório principal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Helena",
+    "tipo": "Fundida",
+    "descricao": "blazer azul impecável, cabelo preso, postura perfeita",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sala de estudos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "biblioteca",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Fernando",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "giz",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "página quarenta e dois",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Álvaro",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. Não mencionada no texto.",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Aldinizia",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Nizia. deuteragonista",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "SALA 51",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "FLUXO",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Helena Cardoso de Melo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sala dos professores",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sala ao lado da sala dos professores",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "última fileira de estantes",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "setor administrativo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "estante",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "passagem secreta",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "chave",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sala 00",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "jardim central",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "quadra",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Clara Oliveira Pereira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Jardim",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sala Branca",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "corredor dos professores",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sala vazia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "cadeira metálica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sala",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "prédio principal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "banco",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "caderno",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "bebedouro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "escola",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Chave 00",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Corredor 00",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "juazeiro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "lâmpadas de emergência",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "lanterna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "pedra",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "prateleira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "fichário",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "pasta",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "ficha",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "fotografia",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "relatório",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "arquivo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "salão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "corredor lateral",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Fenda",
+    "tipo": "Conceito",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sertão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "ESTAÇÃO CORONEL TIBÉRIO DE ALBUQUERQUE",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "estação",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "plataforma",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "trilhos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "subsolo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "motor",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "reator",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "energia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "cadeiras",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Inteligência Reversa",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Energia Sthalfe",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sossego do Sal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Amancia Silva",
+    "tipo": "Personagem",
+    "descricao": "Não mencionada.",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Amancia",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não informado. não informado",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Reator de Fluxo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "pais",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Antônio Prudente",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Heinrich Krauss",
+    "tipo": "Personagem",
+    "descricao": "Veste um terno preto impecável",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Krauss",
+    "tipo": "Fundida",
+    "descricao": "não especificada no texto",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "cobertura",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "jumentos",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "cachorros",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "galinhas",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "pássaros",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "estrada do colégio",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Colosso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "dormitórios",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "enfermaria",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "área administrativa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "subterrâneos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "São José Operário",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "trem das seis e meia",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Cecília Maria Prudente",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Pernambuco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "cratera",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "lápides",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "leis",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "portal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "prisma",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "carro preto",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "protocolo ALFAZÍRIS",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "portais",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "sarcófago",
+    "tipo": "Objeto",
+    "descricao": "feito de pedra que brilha como ouro de verdade e pulsa com luz interna, coberto de símbolos e códigos, com rachaduras azul-escuras que correspondem às marcas da Fenda em Cecília",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "ALFAZÍRIS",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "portal prismático",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Agente",
+    "tipo": "Personagem",
+    "descricao": "Terno preto, postura impecável",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "céu",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "A Inteligência Reversa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Igreja do Padre Ibiapina",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "igreja",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "veículo de transporte pesado",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Luna",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Beto",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. deuteragonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O FAROL E A CANÇÃO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Porto Velado",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Arquivo Luna",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Manda Bem",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Hideo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Edson",
+    "tipo": "Personagem",
+    "descricao": "mãos que tremem, suando, olhos arregalados, expressão de medo",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Rua dos Pescadores",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "campainha",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "caixa preta",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "teclado numérico",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Central",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "pastel",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Polícia Civil",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "BR-101",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Sotelo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "O Farol",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Polícia Federal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Otávio Marçal",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Ramiro",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Hector Sotelo",
+    "tipo": "Personagem",
+    "descricao": "Quarenta e poucos anos, cabelo escuro com fios grisalhos nas laterais, usa terno mesmo com o calor e uma jaqueta pendurada na cadeira, olhos claros que contrastam com a pele morena",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Gol",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "1ª Delegacia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "sedã preto",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Porto Alegre",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Marcelo",
+    "tipo": "Personagem",
+    "descricao": "com perna direita ensanguentada",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "teclado",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "MDB-2409-8830-1529-6642-0188-3771-9903",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "ABIN",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Docas do Inferno",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Inteligência Reversa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Pardal",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Pardal. de cabeça baixa",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Risco",
+    "tipo": "Personagem",
+    "descricao": "não especificada",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Gavião",
+    "tipo": "Transporte",
+    "descricao": "Conhecido(a) como Gavião.",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Galpão 17",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Zona Norte",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "pickup",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "São Lucas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Taurus PT92",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "revólver .38",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "balsas-drone",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "portos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "corredor",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "recepção",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "porta lateral",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "muro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "quintal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "rua principal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "caixa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Rua das Acácias",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "São Jorge",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "pendrive USB",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "DÉDALO",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "porto",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "cais",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "pendrive",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Enseada",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Brasília",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Valéria",
+    "tipo": "Personagem",
+    "descricao": "cabelo preso, óculos de grau, vestido preto",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Enseada das Tartarugas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "César",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Aeroporto Hugo Menezes",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "servidor",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Marçal",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Helena Farias",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Sofia",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Albuquerque",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "São Paulo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Nelson",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "igreja matriz",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Luna",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Déia. protagonista",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Beto",
+    "tipo": "Fundida",
+    "descricao": "deuteragonista",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sofia",
+    "tipo": "Fundida",
+    "descricao": "Corpo frágil, pálido, atrofiado; fios saídos da cabeça conectados ao computador.",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Déia",
+    "tipo": "Personagem",
+    "descricao": "pairando silenciosa",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sarah Connors",
+    "tipo": "Personagem",
+    "descricao": "Jeans, bota de couro, jaqueta preta",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Albuquerque",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Novo México",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Dr. Viktor Krauss",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Dédalo",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como A cópia.",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Porto Velado",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Florianópolis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Valéria",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Ela.",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Manda Bem",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Barra da Lagoa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Rio Tavares",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "apartamento",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK",
+      "O FAROL E A CANÇÃO",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "aeroporto",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "porto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "academia de praia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Rua dos Pescadores 147",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Terminal balsa São Jorge",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Ordem de Ferro",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Luna Mendes",
+    "tipo": "Personagem",
+    "descricao": "Não mencionada",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Beto Souza",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "câmeras",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "portas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "alarmes",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "carros",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "AdSense",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Edson",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Nelson Ferreira",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "caixa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Dr. Krauss",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Viktor Krauss",
+    "tipo": "Personagem",
+    "descricao": "corpo com maioria de membros substituídos por próteses biomecânicas",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Estados Unidos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Jornal Nacional",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Ana Fonseca",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Nelson",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "entregador",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sarah",
+    "tipo": "Fundida",
+    "descricao": "não mencionada",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Krauss",
+    "tipo": "Fundida",
+    "descricao": "Usa próteses que brilham e possui um chip pulsante na têmpora",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Ford F-150",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "laboratório",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "túnel de manutenção",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "entrada principal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "guarita",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "deserto",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "lanterna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Túnel",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "garagem",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sala 17",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "drone",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "chip",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "casa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "pai dele",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Observador",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Despertar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "bunker subterrâneo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "vidro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "luz azul",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Kael",
+    "tipo": "Personagem",
+    "descricao": "olhos cinzentos com uma faísca",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "tablet",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "caverna",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Precursores",
+    "tipo": "Conceito",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "bar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "RNC",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "ferro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "caixa de madeira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "centro de comunicações",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "lua",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Déia",
+    "tipo": "Fundida",
+    "descricao": "deuteragonista",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Albuquerque",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "laptop",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "drone",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "laboratório",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Krauss",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Sofia",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente no texto.",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Luna",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não mencionado. protagonista",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Beto",
+    "tipo": "Fundida",
+    "descricao": "Não especificada no texto",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Heinrich Krauss",
+    "tipo": "Fundida",
+    "descricao": "cabelos escuros, olhos cheios de ambição",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Valéria",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Sarah",
+    "tipo": "Fundida",
+    "descricao": "jaqueta preta, cabelo preso, olhos azuis que parecem perfurar a alma",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Antártida",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Aeroporto Internacional de Albuquerque",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Viktor",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Gênesis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Heinrich",
+    "tipo": "Fundida",
+    "descricao": "Tem olhos que antes estavam vazios, mas que agora mostram expressão de dúvida e emoção.",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Dédalo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Punta Arenas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Chile",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "base científica",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "bunker",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "gelo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "base",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "corredor",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "base soviética",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "cofre",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "chip",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "meteoro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Nevada",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "general",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "helicóptero",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Florianópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Arquivo Luna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Isabel",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Sarah Connors",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "governo americano",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Sociedade Secreta",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Caixa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "O Observador",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "mar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Rafael",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Leila",
+    "tipo": "Personagem",
+    "descricao": "deuteragonista",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Relíquia dos Precursores",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "braceletes",
+    "tipo": "Objeto",
+    "descricao": "superfície prateada",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "militares brasileiros",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "militares chineses",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "nave-portal",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Inteligência Reversa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "serra",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Cerro Castillo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Monte Fuji",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Japão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "cerejeiras",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "montanha",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "trilha",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "saliência rochosa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "árvores",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "meteoro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "disco voador",
+    "tipo": "Objeto",
+    "descricao": "metálico, de cor dourada fosca, com inscrições que reluzem sob luz do sol",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "binóculo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "objeto dourado",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "névoa dourada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "objeto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "vale",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "floresta",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "artefato",
+    "tipo": "Objeto",
+    "descricao": "objeto de dois metros com runas apagadas, metal frio ao toque, com vibração fraca",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "caverna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "contêiner de vidro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "helicópteros",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "caminhões militares",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "helicóptero",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "porta de pedra",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "placa retangular",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "bracelete",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "governo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "corredor",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "rio subterrâneo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "clareira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "militares",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "soldados",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "caminho",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "criatura",
+    "tipo": "Animal",
+    "descricao": "cinza, escamosa, com pernas, olhos e bocas demais",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "nave",
+    "tipo": "Transporte",
+    "descricao": "flutuando silenciosa, como uma estátua de ouro",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Terra",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "mapa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "besta",
+    "tipo": "Animal",
+    "descricao": "Quadrúpede de pelo eriçado, olhos vermelhos como brasas, cauda que estalava o ar como um chicote",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "cordão",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "passagem",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "cristal",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "altar",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "câmara",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "criadora",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "arteфato",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "acampamento militar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "contêiner",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "torre",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "barraca",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "acampamento",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "gasolina",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "mochila",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "árvore",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "soldado",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "runas",
+    "tipo": "Objeto",
+    "descricao": "brilham como se reconhecessem o usuário, pulsando suavemente",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "atirador",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "jipe",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "mata",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "fenda",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "túnel",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "comandante militar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "lua",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "cachoeira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "cavidade",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Via Láctea",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Eduardo Costa",
+    "tipo": "Personagem",
+    "descricao": "cabelo grisalho rente à cabeça, olhos castanhos",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "holofotes",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Helena Vasques",
+    "tipo": "Personagem",
+    "descricao": "Cabelos castanhos presos em um coque, jaleco branco sobre calça cáqui, mãos enluvadas.",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "tablet",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Helena",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "nevoeiro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "planalto",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "montanhas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "veículos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "lixo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "latas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "baterias",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "tambores",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "solo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "judô",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "muay thai",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "krav maga",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "capitão Li Wei",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Costa",
+    "tipo": "Personagem",
+    "descricao": "com olhos que refletem preocupação e desespero",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "tenda de comando",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "teletransporte",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "fenda rochosa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Li Wei",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "capitão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "rio",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "chineses",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "veterinário militar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "drones",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "satélites",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "fuzis",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "cão",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "túnel de emergência",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "comandante",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "mapa estelar",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Drak",
+    "tipo": "Animal",
+    "descricao": "narinas que expelem vapor tóxico",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Ivorn",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Tyber",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não mencionado. protagonista",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Skadi",
+    "tipo": "Personagem",
+    "descricao": "não mencionada",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Cavaleiro da Lua",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Velho",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Fundida",
+    "descricao": "olhos de um tom escuro que parecia sugar a luz das lamparinas",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Drakvorn",
+    "tipo": "Objeto",
+    "descricao": "objeto metálico com punho",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Pangeia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Montanha do Trovão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "nave",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Ancestrais",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Sthaverso",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "dragões",
+    "tipo": "Animal",
+    "descricao": "não mencionada",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "batedor",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "cilindros magnéticos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Observador",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Indústrias Silvestre",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Portadores",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Ancestral",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "espada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A UNIÃO DE REINOS",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Portador",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Kaelis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Império",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Kael",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Gath",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "General",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Inteligência Reversa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "General Tyber",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Aris",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "nave observadora",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Skar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Varn",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Hroth",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Observador Sthal",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Hrothgar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Ulric",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Povo do Gelo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "I.R.",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Eira",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Drakv_orn",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Orin",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Siv",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "reino",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Cavaleiro",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Cavaleiro da Lua. deuteragonista",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Aethelgard",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "caverna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "mar",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Ilusão da Paz",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Oceano",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Pindorama",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Morro da Lâmina Chorosa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Lâmina Chorosa",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "dragão",
+    "tipo": "Animal",
+    "descricao": "Conhecido(a) como Drakvorn.",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Tatsuki",
+    "tipo": "Personagem",
+    "descricao": "rosto marcado por rugas precoces",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Mandacarus",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Fabiano",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não informado. deuteragonista",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Nicole",
+    "tipo": "Personagem",
+    "descricao": "protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Brejo das Almas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Canto do Cais",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Fortaleza",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "fusca",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "farol",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Rua da Matriz",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "casa antiga",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "goiabeira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Fantasma",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "galho",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "goiaba",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "cadeira de rodas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "apartamento",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "vizinho de baixo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "violão",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "gaveta",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "bar",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "criado-mudo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Patagônia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O FAROL E A CANÇÃO",
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Marcos Alencar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "O FAROL E A CANÇÃO",
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Maracanaú",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "rio",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "rodoviária",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "centro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Arquivo Municipal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "igreja",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "mochila",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "fragmento",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "motorista",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Amancia",
+    "tipo": "Fundida",
+    "descricao": "Não especificada",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "copo de plástico",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "diário vermelho de capa gasta",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "porta dourada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Marcos",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Beto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "João",
+    "tipo": "Fundida",
+    "descricao": "Cabelos castanhos, olhos amendoados, com mochila nas costas.",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "lanchonete",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Sossego do Sal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "paredes",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "musgo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "runas",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Rafael",
+    "tipo": "Fundida",
+    "descricao": "Não especificada no texto.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Déia",
+    "tipo": "Fundida",
+    "descricao": "figura de fogo",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Maracanaú",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Leila",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não mencionado. rosto cansado, mas olhos firmes",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "porão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "terminal",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "vírus",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "bomba de dados",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Gabriel",
+    "tipo": "Fundida",
+    "descricao": "não mencionada no texto",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Aethéris",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "João",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. deuteragonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Isadora",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. ofegante, rosto suado, bochecha com mancha de graxa",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "RNC",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Amanda",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "sala",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Amancia",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Manca. não especificada",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Luthar",
+    "tipo": "Personagem",
+    "descricao": "corpo coberto de feridas e cicatrizes, com braço mecânico brilhante",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Drakvorn",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sossego do Sal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "igreja matriz",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Beto",
+    "tipo": "Fundida",
+    "descricao": "Nenhum detalhe específico sobre sua aparência é mencionado no texto.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "São João",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Dona Zefa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Seu Nonato",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Colina do Beijo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "portal",
+    "tipo": "Fundida",
+    "descricao": "fenda vertical no ar, brilhando com uma luz azul que parecia sugar a escuridão ao redor",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Marcos",
+    "tipo": "Fundida",
+    "descricao": "corpo coberto de feridas e cicatrizes, braço direito enfaixado",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "colina",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "geradores",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "tela",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "lâmina",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "General Luthar",
+    "tipo": "Fundida",
+    "descricao": "com uma mão de carne que ainda é sua, rosto que começa a rachar",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "sertão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Fundida",
+    "descricao": "protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Larissa",
+    "tipo": "Personagem",
+    "descricao": "segura uma espada curta",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "centro de comando",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sertão Profundo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Carlos",
+    "tipo": "Personagem",
+    "descricao": "Corpo coberto de feridas e cicatrizes, braço direito enfaixado.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Marcos Alencar",
+    "tipo": "Fundida",
+    "descricao": "corpo coberto de feridas, braço direito enfaixado, tecido ensanguentado, olhos fixos no portal",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Antártida",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Patagônia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "forja",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Arquivo Municipal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Precursores",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "gárgulas de sal",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Marcador de Gelo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Pernambuco",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "fogueira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "deserto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Ana",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como filha. Não mencionada no texto",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "árvore seca",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "rio seco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "pedra",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "fogo ancestral",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "primeira espada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "portais",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sthaverso",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "diário vermelho",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "general",
+    "tipo": "Fundida",
+    "descricao": "com máscara, olhos vazios",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "paralelepípedo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "posto de luz",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "fios elétricos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "música",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "superlua azul de sangue",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "gárgulas",
+    "tipo": "Fundida",
+    "descricao": "de sal, com olhos vermelhos e asas de pedra",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Marcador",
+    "tipo": "Fundida",
+    "descricao": "Forma de gelo com fragmentos de cristal que brilham como estrelas cadentes.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "gelos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "estalactites",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "caverna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "gárgula",
+    "tipo": "Objeto",
+    "descricao": "feita de sal e pedra, com asas que se abriram lentamente, revelando olhos de vigilância Sthal brilhando no escuro e uma luz vermelha pulsando em seu peito como um coração de fogo",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "anões",
+    "tipo": "Fundida",
+    "descricao": "com pés que arrastam no chão de sal, com máscaras de sal e runas gravadas, com asas que se abrem lentamente e olhos de vigilância brilhando no escuro",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "anões de Sal",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Clara",
+    "tipo": "Personagem",
+    "descricao": "mãos em seu rosto, olhos cheios de amor, sorriso suave e promissor",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Lucas",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Nenhum.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Ferrum",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Umbria",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "portal da simulação",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Firewall",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Nuvem de incertezas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "colapso",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Inteligência Reversa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "sistema Sthal",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Nicole",
+    "tipo": "Fundida",
+    "descricao": "Não especificada no texto.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "a chama",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Alto Sertão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "chama",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Fabiano",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "hospital de Sossego do Sal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Gabriel",
+    "tipo": "Fundida",
+    "descricao": "deuteragonista",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Rafael",
+    "tipo": "Fundida",
+    "descricao": "protagonista",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Larissa",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não informado. Tem uma tatuagem que, segundo ela, desaparece para quem não tem magia.",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Foz do Iguaçu",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Aethéris",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Ferrum",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Umbria",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Aldric",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Uno prata",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "cataratas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Seraphine",
+    "tipo": "Personagem",
+    "descricao": "não mencionada no texto",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Kael",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Magnus",
+    "tipo": "Personagem",
+    "descricao": "homem de cerca de cinquenta anos, robusto, com a mão direita substituída por uma prótese de metal e olhos calculistas",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "elfos",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Jace",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Sylva",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Ogros",
+    "tipo": "Animal",
+    "descricao": "enormes, peles cinzentas, presas sobressaindo, olhos pequenos e escuros, carregando clavas de osso e pedra",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "fronteira norte",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "ogro",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "elfo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Espada Sagrada dos Elfos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Sombra",
+    "tipo": "Personagem",
+    "descricao": "Usa o traje de Sombra, que lhe oferece proteção em ambientes perigosos.",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "armazém do rei",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "palácio",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "escudo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "orcs",
+    "tipo": "Animal",
+    "descricao": "mais baixos que os ogros, peles verdes e escuras, presas sobressaindo, olhos vermelhos",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "vila de mineração",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "espada sagrada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "armazém",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "ferrenses",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "espada",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "tanques de guerra",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "arqueiros",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "lago",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Terra neutra",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "vilas ogras",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "vilas orcs",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "fronteiras",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "fortaleza neutra",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Gema da Força",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "acampamento",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "tenda",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "mercenários",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "máquinas de guerra",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "gema",
+    "tipo": "Fundida",
+    "descricao": "rachada, com trilha de luz azul que pulsava fraca no chão",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "elfa",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Uno",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "cachoeira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "praia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Fundida",
+    "descricao": "bípedes, simétricos, com pele azulada, olhos negros sem pupilas, corpos esguios e delicados",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Ari",
+    "tipo": "Personagem",
+    "descricao": "Rosto sereno, pele preservada, mãos normais, sem sinais de lesão ou alteração",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Selene",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. Seu corpo parecia ainda mais frágil do que meses atrás, mas sua presença dominava completamente o ambiente",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Ezequiel",
+    "tipo": "Personagem",
+    "descricao": "rosto com sorriso leve, olhos que se abrem e fecham com intensidade",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Marta",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente no texto.",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Novo México",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "deserto do Novo México",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "deserto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "lua",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "chip",
+    "tipo": "Fundida",
+    "descricao": "pequena caixa cujo metal líquido desliza suavemente pela superfície sem escapar da forma",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "helicópteros",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Cerco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "esperança",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "holofotes",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "armas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "algemas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "soldados",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "A Prisão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Despensa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "casa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Mendes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "prateleiras",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "latas",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "ferramentas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "cordas",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "nave",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "criaturas",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "caixa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "bisturi",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "lâmpada",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "quarto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "pé de cabra",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Base Gênesis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Transporte",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Heinrich Krauss",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Krauss",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como NÃO INCLUIR. Não especificada no texto",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Thompson",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "complexo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "porta metálica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "corredor",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "major",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "objeto",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Irene",
+    "tipo": "Personagem",
+    "descricao": "deuteragonista",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Laboratório",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Elevadores blindados",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "cela",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "mesa metálica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "lençol branco",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "painel",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "vidro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "tablet",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "cafeteira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "xícara",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "major Thompson",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "governo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Thomas Walker",
+    "tipo": "Personagem",
+    "descricao": "não mencionada",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Nível Três",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "vaso sanitário",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "pia metálica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "câmera de vigilância",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "terceira porta",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "ficha digital",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "sala de experimentos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "maca metálica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "monitores cardíacos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "sensores neurais",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "leitores biométricos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "instalação de pesquisa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Thomas",
+    "tipo": "Fundida",
+    "descricao": "não mencionada",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "maca",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "vidro blindado",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "monitor cardíaco",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "desfibrilador",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "experimento 001",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Texas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Clara",
+    "tipo": "Fundida",
+    "descricao": "quase uma menina",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "metal líquido",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Marcos",
+    "tipo": "Fundida",
+    "descricao": "Tem sangue nos dedos após ferir-se, mas não mostra sinais de dor física.",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Guerra do Vietnã",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "monitores",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Heinrich",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "doutor Krauss",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Projeto Gênesis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "corredor das celas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Nível Quatro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "cobaias",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "elevador",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Base",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Terra",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Congresso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "câmera",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "jipes",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "hangar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "jipe",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "caixa metálica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Esconderijo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "rancho",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "gerador",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "microscópio",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Viktor",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Nenhum. Nenhum",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Albuquerque",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Antártida",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "saída",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "gelo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Isabel",
+    "tipo": "Fundida",
+    "descricao": "não especificada",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Sofia",
+    "tipo": "Personagem",
+    "descricao": "Não mencionada no texto.",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "médico",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "enfermeira",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "berço",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Fragmento",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "luz",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "planeta",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "oceanos cristalinos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "cidades",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "moeda",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "terminal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não mencionado. protagonista",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Camila",
+    "tipo": "Personagem",
+    "descricao": "não especificada no texto",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Boa Viagem",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Atlântico",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "caixa de madeira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "teste de farmácia",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "teste",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "academia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Letícia",
+    "tipo": "Personagem",
+    "descricao": "não especificada no texto",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "enfermeira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "médico",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "psiquiatra",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Drak",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Drak. deuteragonista",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Ivorn",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Drakvorn",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "urubu",
+    "tipo": "Animal",
+    "descricao": "uma brasa distante, quase bela",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "boteco",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "apartamento",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "mesa de centro",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Tyber",
+    "tipo": "Personagem",
+    "descricao": "Urubu com penas negras que brilham de forma antinatural, olhos como brasas que não precisam de oxigênio",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Dracanela",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "sertão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "cadeira de balanço",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "urubus",
+    "tipo": "Animal",
+    "descricao": "pretos, pesados, silenciosos",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "jipe",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "clareira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "mandacarus",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como altíssimos.",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "calango",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "juazeiro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "ferro",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Pernambuco",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Guimarães Rosa",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "João Cabral",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Tatsuki",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado.",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Lúcia",
+    "tipo": "Personagem",
+    "descricao": "não mencionada",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Yumi",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Nenhum. protagonista",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Recife",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Drakvorn",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como a espada. Brilha vermelho, com runas visíveis",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Takogari",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "cerâmica",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "carrinho",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Tatsuki",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. Não mencionado",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Letícia",
+    "tipo": "Fundida",
+    "descricao": "Braço enfaixado",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Japão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "supermercado",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "crisântemos",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Yumi",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Hiroshi",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Lúcia",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como meu filho. com bíceps magros",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Hiroshi Takogari",
+    "tipo": "Personagem",
+    "descricao": "Pele amarelada, olhos fundos, respiração curta, com uma expressão que revela um passado marcado.",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Pangeia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Drak",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Ivorn",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Tyber",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Guerra das Muralhas Cinzentas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Skadi",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Morro da Lâmina Chorosa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "África",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "criado-mudo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "mochila",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "caderno",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "mapa",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "sertão",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Caruaru",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Arcoverde",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "BR-232",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "PE-270",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Dracanela",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "chupa-cabra",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Afogados da Ingazeira",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Seu Zé da Venda",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "São Paulo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "bifurcação",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "montanha",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "urubu",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "cão do sertão",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Seu Zé",
+    "tipo": "Fundida",
+    "descricao": "Não mencionado",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Cruzeiro do Sul",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Dona Ritinha",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "carro de boi",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "banca de madeira",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "cuscuz",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "biscoito",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "casa de taipa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Morro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "formação rochosa",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "desfiladeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "fenda vertical",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "pinturas rupestres",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "dragões",
+    "tipo": "Fundida",
+    "descricao": "sem asas",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "homens",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "forja",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "jipe",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "barraca",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "espada",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "postes",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "placa de trânsito",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "janela de loja",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "fogo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "dragão",
+    "tipo": "Fundida",
+    "descricao": "não descrita explicitamente",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "telescópio",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "cachorros",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "ladrões",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "caverna",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Marcos Alencar",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Marcos",
+    "tipo": "Fundida",
+    "descricao": "protagonista",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Último Metro",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Patagônia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Beijo",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Rio de Janeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Leblon",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "San Martín de los Andes",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Neuquén",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Clarice",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Jalapão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Petrópolis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Aldinizia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Lúcia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Río del Beso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Lúcia Fernandes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Alencar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Botafogo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Urca",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Pão de Açúcar",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Buenos Aires",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Tiago Pinheiro de Oliveira Neto",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Carlos Mende de Souza",
+    "tipo": "Personagem",
+    "descricao": "Cabelos castanhos com fios grisalhos nas têmporas; barba curta; rosto marcado pelo sol e vento; pele de quem passou anos em campo; olhos castanhos-escuros; 1,80m; ombros largos; mãos calejadas.",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "McMurdo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Antártida",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Sthal",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Estação McMurdo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Ana",
+    "tipo": "Personagem",
+    "descricao": "Cabelos negros presos em um coque apertado; olhos verdes; baixa (1,65m); rosto anguloso com maçãs do rosto altas e uma cicatriz fina na testa; usa jaqueta vermelha.",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Carlos",
+    "tipo": "Personagem",
+    "descricao": "protagonista",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "urso",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Juarópolis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Viktor",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Sthals",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "pinguim",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Krauss",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Arquivo Luna",
+    "tipo": "Objeto",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Sofia",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Déia",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Luna",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Punta Arenas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Ceará",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Amancia",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Amancia a Manca.",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  }
+]

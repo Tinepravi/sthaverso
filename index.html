@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sthaverso — Universo Literário Oficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>STHAVERSO</h1>
+            <p>Universo Literário Interconectado • Obras, Lore & Trilhas Sonoras</p>
+            
+            <div class="busca-box">
+                <input type="text" id="campo-busca" placeholder="Pergunte sobre o universo (ex: quais obras tem Amancia, Krauss...)" autocomplete="off">
+                <button id="btn-buscar">Explorar Lore</button>
+            </div>
+            <div id="resultado-lore" class="resultado-lore oculto"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="filtros">
+            <button class="filtro-btn ativo" data-saga="todas">Todas as Obras</button>
+            <div id="filtros-sagas" class="filtros-dinamicos"></div>
+        </section>
+
+        <section id="vitrine-obras" class="grid-obras"></section>
+    </main>
+
+    <!-- Janela de Detalhes da Obra -->
+    <div id="modal-obra" class="modal-overlay oculto">
+        <div class="modal-conteudo">
+            <button id="fechar-modal" class="btn-fechar-modal" title="Fechar">&times;</button>
+            <div class="modal-grid">
+                <img id="modal-capa" src="" alt="Capa do livro" class="modal-capa">
+                <div class="modal-info">
+                    <span id="modal-saga" class="card-saga"></span>
+                    <h2 id="modal-titulo"></h2>
+                    <p id="modal-stats" class="modal-stats"></p>
+                    <div id="modal-sinopse" class="modal-sinopse"></div>
+                    <div id="modal-personagens" class="modal-personagens"></div>
+                    <div id="modal-acoes" class="card-acoes"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Sthaverso • Tiago Pinheiro de Oliveira Neto</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
