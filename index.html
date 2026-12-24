@@ -11,35 +11,115 @@
         <div class="container">
             <h1>STHAVERSO</h1>
             <p>Universo Literário Interconectado • Obras, Lore & Trilhas Sonoras</p>
-            
-            <div class="busca-box">
-                <input type="text" id="campo-busca" placeholder="Pergunte sobre o universo (ex: quais obras tem Amancia, Krauss...)" autocomplete="off">
-                <button id="btn-buscar">Explorar Lore</button>
+
+            <!-- Navegação Principal por Abas -->
+            <nav class="nav-abas" aria-label="Seções do Sthaverso">
+                <button type="button" class="aba-btn ativo" data-aba="aba-catalogo">Catálogo &amp; Lore</button>
+                <button type="button" class="aba-btn" data-aba="aba-desenvolvimento">Em Desenvolvimento</button>
+                <button type="button" class="aba-btn" data-aba="aba-autor">Sobre o Autor &amp; Bastidores</button>
+                <button type="button" class="aba-btn" data-aba="aba-radio">Rádio Sthaverso</button>
+            </nav>
+
+            <!-- Barra de Busca de Lore (visível na aba Catálogo & Lore) -->
+            <div id="bloco-busca-hero">
+                <div class="busca-box">
+                    <input type="text" id="campo-busca" placeholder="Pesquise um personagem, conceito ou local (ex: Sthals, Amancia, Portal)...">
+                    <button type="button" id="btn-buscar">Explorar Lore</button>
+                </div>
+                <div id="resultado-lore" class="resultado-lore oculto"></div>
             </div>
-            <div id="resultado-lore" class="resultado-lore oculto"></div>
         </div>
     </header>
 
     <main class="container">
-        <section class="filtros">
-            <button class="filtro-btn ativo" data-saga="todas">Todas as Obras</button>
-            <div id="filtros-sagas" class="filtros-dinamicos"></div>
+        <!-- ABA 1: CATÁLOGO & LORE (VITRINE PRINCIPAL) -->
+        <section id="aba-catalogo" class="painel-aba ativo">
+            <div class="filtros">
+                <button type="button" class="filtro-btn ativo" data-saga="todas">Todas as Obras</button>
+                <div id="filtros-sagas" class="filtros-dinamicos"></div>
+            </div>
+
+            <div id="vitrine-obras" class="grid-obras"></div>
         </section>
 
-        <section id="vitrine-obras" class="grid-obras"></section>
+        <!-- ABA 2: OBRAS EM DESENVOLVIMENTO -->
+        <section id="aba-desenvolvimento" class="painel-aba oculto">
+            <div class="secao-cabecalho">
+                <h2>Obras em Desenvolvimento</h2>
+                <p>Projetos atualmente em fase de escrita, revisão e expansão no Sthaverso — sem spoilers da trama.</p>
+            </div>
+            <div id="vitrine-desenvolvimento" class="grid-obras"></div>
+        </section>
+
+        <!-- ABA 3: SOBRE O AUTOR & BASTIDORES -->
+        <section id="aba-autor" class="painel-aba oculto">
+            <div class="secao-cabecalho">
+                <h2>Sobre o Autor &amp; Bastidores do Sthaverso</h2>
+                <p class="citacao-mestre">“A vida nunca ofereceu vencedores ou derrotados. Apenas consequências.”</p>
+            </div>
+
+            <div class="autor-grid">
+                <article class="card-editorial">
+                    <h3>Tiago Pinheiro de Oliveira Neto</h3>
+                    <p>
+                        Escritor brasileiro e criador do <strong>Sthaverso</strong>, um universo literário interconectado que cruza ficção científica filosófica, fantasia urbana, terror psicológico, drama humano e raízes regionais nordestinas — do sertão cearense até estruturas cósmicas no coração da galáxia.
+                    </p>
+                    <p>
+                        Na contramão das histórias tradicionais de “bem contra o mal”, suas narrativas partem de uma premissa implacável: sistemas operam por lógica e otimização, enquanto seres humanos operam por escolha — e toda escolha cobra um preço real.
+                    </p>
+                </article>
+
+                <article class="card-editorial">
+                    <h3>Origens &amp; Filosofia Criativa</h3>
+                    <p>
+                        O embrião do Sthaverso nasceu da inquietação provocada por narrativas de sobrevivência e dilemas morais extremos — tendo a série <em>The 100</em> como uma das centelhas iniciais, rapidamente transformada em uma mitologia própria e brasileira.
+                    </p>
+                    <p>
+                        No centro desse universo está um princípio narrativo inegociável: <strong>“Primeiro o leitor sofre. Depois ele entende. Nunca o contrário.”</strong> Cada livro funciona como uma porta independente, mas todos compartilham ecos, personagens e cicatrizes do mesmo sistema.
+                    </p>
+                </article>
+            </div>
+
+            <div class="secao-subtitulo">
+                <h3>Ideias &amp; Motivações por Trás dos Livros</h3>
+                <p>O que inspirou o nascimento de cada narrativa do universo.</p>
+            </div>
+            <div id="lista-motivacoes" class="grid-motivacoes"></div>
+        </section>
+
+        <!-- ABA 4: RÁDIO STHAVERSO (MATRIZ SONORA & MÚSICAS TEMÁTICAS) -->
+        <section id="aba-radio" class="painel-aba oculto">
+            <div class="secao-cabecalho">
+                <h2>Rádio Sthaverso — Matriz Sonora &amp; Temas</h2>
+                <p>Trilhas originais do álbum conceitual <strong>Cinza e Chão</strong> e músicas temáticas compostas para os livros do universo.</p>
+            </div>
+
+            <div id="box-player-youtube" class="player-youtube-box oculto">
+                <div class="player-responsivo">
+                    <iframe id="iframe-youtube" src="" title="Playlist Oficial Sthaverso" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div id="aviso-player-pendente" class="aviso-radio">
+                <p>Ouça abaixo o catálogo oficial das faixas da Matriz Sonora e das músicas temáticas de cada livro. Assim que a playlist oficial do YouTube for vinculada no painel, o miniplayer aparecerá aqui no topo.</p>
+            </div>
+
+            <div id="lista-faixas-radio" class="grid-faixas"></div>
+        </section>
     </main>
 
-    <!-- Janela de Detalhes da Obra -->
+    <!-- Janela de Detalhes Completa da Obra (Modal) -->
     <div id="modal-obra" class="modal-overlay oculto">
         <div class="modal-conteudo">
-            <button id="fechar-modal" class="btn-fechar-modal" title="Fechar">&times;</button>
+            <button type="button" id="fechar-modal" class="btn-fechar-modal" aria-label="Fechar janela">&times;</button>
             <div class="modal-grid">
                 <img id="modal-capa" src="" alt="Capa do livro" class="modal-capa">
                 <div class="modal-info">
                     <span id="modal-saga" class="card-saga"></span>
                     <h2 id="modal-titulo"></h2>
                     <p id="modal-stats" class="modal-stats"></p>
-                    <div id="modal-sinopse" class="modal-sinopse"></div>
+                    <p id="modal-sinopse" class="modal-sinopse"></p>
+                    <div id="modal-motivacao" class="modal-personagens oculto"></div>
                     <div id="modal-personagens" class="modal-personagens"></div>
                     <div id="modal-acoes" class="card-acoes"></div>
                 </div>
@@ -48,7 +128,9 @@
     </div>
 
     <footer>
-        <p>© 2026 Sthaverso • Tiago Pinheiro de Oliveira Neto</p>
+        <div class="container">
+            <p>© 2026 Sthaverso • Tiago Pinheiro de Oliveira Neto — Todos os direitos reservados.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>

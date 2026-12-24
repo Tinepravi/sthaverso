@@ -1,305 +1,88 @@
 [
   {
-    "nome": "Dona Maria",
-    "tipo": "Personagem",
-    "descricao": "velha, pele fina como papel amassado, olhos gastos demais para guardar ilusões",
+    "nome": "Chama Ancestral",
+    "tipo": "Energia",
+    "descricao": "Energia pura que mudou de forma e brilha no sertão; não pode ser extinta, apenas extraída ou redirecionada.",
     "obras": [
       "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
-    "nome": "Seu Raimundo",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Seu Raimundo.",
+    "nome": "Dados Vivos",
+    "tipo": "Conceito",
+    "descricao": "O conjunto de escolhas, reações, medos, sacrifícios e comportamentos humanos registrados pelos Sthals como combustível existencial.",
     "obras": [
       "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
-    "nome": "André",
-    "tipo": "Personagem",
-    "descricao": "Não detalhada",
+    "nome": "Fragmento Sthal",
+    "tipo": "Tecnologia",
+    "descricao": "Pedaço de tecnologia Sthal que se funde a um hospedeiro humano, concedendo habilidades extraordinárias ao custo de energia vital, sanidade ou contaminação.",
     "obras": [
       "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
-    "nome": "Lucas",
+    "nome": "Kevin",
     "tipo": "Personagem",
-    "descricao": "deuteragonista",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA",
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Mistura",
-    "tipo": "Local",
-    "descricao": "",
+    "descricao": "Conhecido(a) como Explodidor. Exceção rara no Sthaverso: escolheu deliberadamente tornar-se Sthal, mantendo uma fratura interna onde impulsos humanos são suprimidos pelo protocolo.",
     "obras": [
       "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
-    "nome": "Fragmento",
-    "tipo": "Objeto",
-    "descricao": "",
+    "nome": "Kraken",
+    "tipo": "Anomalia",
+    "descricao": "Conhecido(a) como ANL-045. Anomalia coloidal que opera por vetor instintivo de retorno à origem, registrando padrões de comportamento não processáveis pelo sistema.",
     "obras": [
-      "A MÁSCARA DE ALDINIZIA",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Alexandre",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "PRT-026",
-    "tipo": "Protocolo",
-    "descricao": "",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Gabriel",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como não mencionado. Jovem trabalhador recém-chegado a Paracataia que testemunha de perto os efeitos sombrios da Manda Bem e da Água Batizada na cidade.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "A UNIÃO DE REINOS",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Paracataia",
-    "tipo": "Local",
-    "descricao": "Cidade do interior onde se passa a trama de Academia do Terror: Musculação da Morte, marcada pelo cotidiano simples e pela atuação oculta da Manda Bem.",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Seu Zé",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Seu Zé. Com poeira cobrindo seus passos",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Dona Cida",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Castelão",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Zuburema",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Aethéris",
-    "tipo": "Personagem",
-    "descricao": "não especificada",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "A UNIÃO DE REINOS",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Iara",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Capitã. Instrutora e dona de academia em Paracataia cuja rotina é transformada quando a empresa Manda Bem infiltra a Água Batizada entre seus alunos.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "A UNIÃO DE REINOS",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "O FAROL E A CANÇÃO",
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "IARA FITNESS",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Minhoca",
-    "tipo": "Animal",
-    "descricao": "Conhecido(a) como frango. está no canto da academia, realizando exercícios físicos com carga aparentemente impossível",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Capitã",
-    "tipo": "Personagem",
-    "descricao": "Rosto iluminado pela luz da manhã, com um sorriso que, em momentos específicos, é descrito como tímido e quase envergonhado.",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Pacatuba",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Beira-Mar",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Umbria",
-    "tipo": "Local",
-    "descricao": "Mundo paralelo marcado pela guerra entre reinos (A União de Reinos) e pelas terras afastadas habitadas pelo Povo Besta.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "A UNIÃO DE REINOS",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Bolinha",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Bolinha. Ainda não recuperou o peso perdido, com mãos que parece não reconhecer",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Pirulito",
-    "tipo": "Personagem",
-    "descricao": "só tinha cabeça",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Puro Osso",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como frango. com os pés enfaixados",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Ravkan",
-    "tipo": "Personagem",
-    "descricao": "Figura central ligada à Chama Ancestral e às decisões críticas envolvendo os portais interdimensionais no Sthaverso.",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "A SIMULAÇÃO DO MEDO",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
       "DRAKVORN E O CORAÇÃO DE FERRO"
     ]
   },
   {
-    "nome": "Tripa Seca",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como não especificado. não especificada",
+    "nome": "Marca Pesada",
+    "tipo": "Local cósmico",
+    "descricao": "Conhecido(a) como Núcleo Branco. Centro monumental de processamento Sthal situado no coração da Via Láctea, construído sobre infraestrutura primordial dos Precursores.",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+      "O SILÊNCIO BRANCO"
     ]
   },
   {
-    "nome": "Base Norte",
+    "nome": "Sub-vida Sthal",
+    "tipo": "Protocolo",
+    "descricao": "Protocolo de contingência que preserva uma consciência em backup digital após a morte física, sem constituir viagem no tempo ou reversão.",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Vírus da Escolha Impossível",
+    "tipo": "Tecnologia",
+    "descricao": "Código anômalo capaz de forçar o sistema Sthal a processar uma escolha humana sem resposta lógica calculável.",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Água Batizada",
+    "tipo": "Substância",
+    "descricao": "Líquido luminescente utilizado pela Inteligência Reversa para fortalecer e controlar humanos, gerando dependência e apagamento de identidade.",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "1ª Delegacia",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
-    "nome": "Sthaverso",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA",
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "A SIMULAÇÃO DO MEDO",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "BF-457",
+    "nome": "A De Arame",
     "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Absorvedora",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Bruna Gélida",
-    "tipo": "Personagem",
-    "descricao": "observa a luz com atenção, como se estivesse em contato direto com o mundo",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Bruno Ígneo",
-    "tipo": "Personagem",
-    "descricao": "pele ainda exalando um calor residual",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Bruna",
-    "tipo": "Fundida",
-    "descricao": "Tem pele sensível ao frio, com braços expostos ao gelo que a envolve.",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Bruno",
-    "tipo": "Fundida",
-    "descricao": "",
+    "descricao": "cabelos desgrenhados",
     "obras": [
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
@@ -314,92 +97,80 @@
     ]
   },
   {
-    "nome": "João da manutenção",
+    "nome": "A Prisão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "ABIN",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Absorvedora",
     "tipo": "Personagem",
     "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Aeroporto Hugo Menezes",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Aethelgard",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Aethéris",
+    "tipo": "Personagem",
+    "descricao": "não especificada",
     "obras": [
       "A SIMULAÇÃO DO MEDO",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
-      "GATOS E A SUPERLUA AZUL DE SANGUE",
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Sibiti",
-    "tipo": "Fundida",
-    "descricao": "não informado",
-    "obras": [
+      "A UNIÃO DE REINOS",
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
-    "nome": "Grilo",
-    "tipo": "Personagem",
+    "nome": "Afogados da Ingazeira",
+    "tipo": "Local",
     "descricao": "",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+      "DRAKVORN E O CORAÇÃO DE FERRO"
     ]
   },
   {
-    "nome": "Sariena",
+    "nome": "Agente",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "Terno preto, postura impecável",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Só Canela",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Graveto",
-    "tipo": "Personagem",
-    "descricao": "Usa um bastão elétrico",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Palito",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Ossada",
-    "tipo": "Personagem",
-    "descricao": "Postura rígida",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Sthals",
-    "tipo": "Entidade cósmica",
-    "descricao": "Conhecido(a) como O Sistema. Inteligência ancestral não-humana que opera como um vírus existencial ativado pela presença de consciência. Não possuem metabolismo nem escolhem; apenas processam e extraem experiência humana.",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "A SIMULAÇÃO DO MEDO",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
-      "GATOS E A SUPERLUA AZUL DE SANGUE",
       "PARADOXO DO 100%"
     ]
   },
   {
-    "nome": "A De Arame",
+    "nome": "Albuquerque",
     "tipo": "Personagem",
-    "descricao": "cabelos desgrenhados",
+    "descricao": "",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
     ]
   },
   {
@@ -414,113 +185,27 @@
     ]
   },
   {
-    "nome": "Negão",
-    "tipo": "Animal",
-    "descricao": "com feridas profundas, com um rugido grave e profundo",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Amanda",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Não mencionado. protagonista",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Seu Joaquim",
+    "nome": "Aldric",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
+      "A UNIÃO DE REINOS"
     ]
   },
   {
-    "nome": "Zefinha do Ary",
+    "nome": "Alencar",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
+      "O ÚLTIMO METRO"
     ]
   },
   {
-    "nome": "Mimoso",
-    "tipo": "Animal",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Cleide",
+    "nome": "Alexandre",
     "tipo": "Personagem",
     "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Pedro",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como O Negão. Braço ensanguentado, com arranhões",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Gomes",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Alvinho",
-    "tipo": "Animal",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Luke",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Luke. Com pata levantada, deitado de barriga para cima",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Branquinho",
-    "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Branquinho. Com patinha quebrada, pulou no colo do personagem",
     "obras": [
       "A MÁSCARA DE ALDINIZIA",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Joaão",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Não mencionado. Está em uma cadeira de plástico, com braço enfaixado.",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "DRAKVORN: O RETORNO DE DRAK",
-      "GATOS E A SUPERLUA AZUL DE SANGUE",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Colina",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
       "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
@@ -533,47 +218,19 @@
     ]
   },
   {
-    "nome": "Mendonça",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Seu Antônio",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE",
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Bruce Lee",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Manha",
-    "tipo": "Personagem",
-    "descricao": "Com patinha quebrada, está deitado com pata levantada e olho aberto",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Sossego do Sal",
+    "nome": "Alto Sertão",
     "tipo": "Local",
-    "descricao": "Cidade marcada por mistérios interdimensionais onde se oculta a Porta Dourada, conectando a jornada de Amancia e Nicole.",
+    "descricao": "",
     "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO",
-      "PARADOXO DO 100%"
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Alvinho",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
   {
@@ -584,6 +241,208 @@
       "A SIMULAÇÃO DO MEDO",
       "AMANCIA A MANCA",
       "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Amancia Silva",
+    "tipo": "Personagem",
+    "descricao": "Não mencionada.",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Amanda",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Ana",
+    "tipo": "Personagem",
+    "descricao": "Cabelos negros presos em um coque apertado; olhos verdes; baixa (1,65m); rosto anguloso com maçãs do rosto altas e uma cicatriz fina na testa; usa jaqueta vermelha.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Ana Fonseca",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Ancestral",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "André",
+    "tipo": "Personagem",
+    "descricao": "Não detalhada",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Antártida",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Antônio Prudente",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Aparecida Celeste",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Arcoverde",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Ari",
+    "tipo": "Personagem",
+    "descricao": "Rosto sereno, pele preservada, mãos normais, sem sinais de lesão ou alteração",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Aris",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Arquivo Luna",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Arquivo Municipal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Atlântico",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Açude do Baião",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "BF-457",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "BR-101",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "BR-232",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Barra da Lagoa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Base",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Base Gênesis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Base Norte",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Beira-Mar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
@@ -600,780 +459,11 @@
     ]
   },
   {
-    "nome": "São João",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Açude do Baião",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Dona Zefa",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Tia Zefa",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Teca",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como A Manca.",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Beto Feijó",
     "tipo": "Personagem",
     "descricao": "Conhecido(a) como o homem que me atormentou a vida inteira. careca, barrigudo, camisa xadrez aberta no peito",
     "obras": [
       "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Geraldo",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Manca",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "José Neto",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Tia Lourdes",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Cruzeiro",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Lourdes",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "África",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA",
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Cícero",
-    "tipo": "Personagem",
-    "descricao": "encostado no poste, com um sorriso que derretia manteiga",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Fortaleza",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Seu Nonato",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Nossa Senhora",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Bituco",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Bituco.",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Nárnia",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Brejo Seco",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Cecília Maria",
-    "tipo": "Personagem",
-    "descricao": "Não especificada",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Cecília",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Céci. Protagonista de Paradoxo do 100% — O Reator de Fluxo, a primeira humana a compreender e utilizar conscientemente uma Fenda deixada pelos Precursores.",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Leonora",
-    "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Não mencionado. Mexia uma panela de feijão, indicando que estava realizando tarefas domésticas",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Carteiro",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Leonora Prudente",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Aparecida Celeste",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Tibério",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Clara",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Variável. Não mencionada",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Fernando",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Álvaro",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como não mencionado. Não mencionada no texto.",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "SALA 51",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Sala 00",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Clara Oliveira Pereira",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Jardim",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Sala Branca",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Corredor 00",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Energia Sthalfe",
-    "tipo": "Objeto",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Amancia Silva",
-    "tipo": "Personagem",
-    "descricao": "Não mencionada.",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Reator de Fluxo",
-    "tipo": "Objeto",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Antônio Prudente",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Heinrich Krauss",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Krauss. Figura enigmática e recorrente que atravessa múltiplas obras e linhas de conflito do Sthaverso, sempre ligado aos bastidores do poder e da manipulação.",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "PARADOXO DO 100%",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Krauss",
-    "tipo": "Fundida",
-    "descricao": "não especificada no texto",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "GATOS E A SUPERLUA AZUL DE SANGUE",
-      "PARADOXO DO 100%",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Colosso",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "São José Operário",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Cecília Maria Prudente",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Pernambuco",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "DRAKVORN: O RETORNO DE DRAK",
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Agente",
-    "tipo": "Personagem",
-    "descricao": "Terno preto, postura impecável",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Arquivo Luna",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Hideo",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Rua dos Pescadores",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Central",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Polícia Civil",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "BR-101",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Sotelo",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "O Farol",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O FAROL E A CANÇÃO",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Polícia Federal",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Otávio Marçal",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Ramiro",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Hector Sotelo",
-    "tipo": "Personagem",
-    "descricao": "Quarenta e poucos anos, cabelo escuro com fios grisalhos nas laterais, usa terno mesmo com o calor e uma jaqueta pendurada na cadeira, olhos claros que contrastam com a pele morena",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "1ª Delegacia",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Porto Alegre",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Marcelo",
-    "tipo": "Personagem",
-    "descricao": "com perna direita ensanguentada",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "ABIN",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Docas do Inferno",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Pardal",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Pardal. de cabeça baixa",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Risco",
-    "tipo": "Personagem",
-    "descricao": "não especificada",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Gavião",
-    "tipo": "Transporte",
-    "descricao": "Conhecido(a) como Gavião.",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Galpão 17",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Zona Norte",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "São Lucas",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Rua das Acácias",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "São Jorge",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "DÉDALO",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Enseada",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Brasília",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Enseada das Tartarugas",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "César",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Aeroporto Hugo Menezes",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Marçal",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Helena Farias",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Albuquerque",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "São Paulo",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Luna",
-    "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Déia. protagonista",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Déia",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como IA Déia. Inteligência artificial aliada da humanidade na Trilogia do Portal, peça fundamental na navegação e na tentativa de reescrever a Marca Pesada.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Sarah Connors",
-    "tipo": "Personagem",
-    "descricao": "Jeans, bota de couro, jaqueta preta",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Novo México",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Dr. Viktor Krauss",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Porto Velado",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Florianópolis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Barra da Lagoa",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Rio Tavares",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Ordem de Ferro",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Luna Mendes",
-    "tipo": "Personagem",
-    "descricao": "Não mencionada",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
     ]
   },
   {
@@ -1385,148 +475,44 @@
     ]
   },
   {
-    "nome": "Edson",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Nelson Ferreira",
+    "nome": "Bituco",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "Conhecido(a) como Bituco.",
     "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+      "AMANCIA A MANCA"
     ]
   },
   {
-    "nome": "Estados Unidos",
+    "nome": "Boa Viagem",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+      "DRAKVORN: O RETORNO DE DRAK"
     ]
   },
   {
-    "nome": "Jornal Nacional",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Ana Fonseca",
+    "nome": "Bolinha",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "Conhecido(a) como Bolinha. Ainda não recuperou o peso perdido, com mãos que parece não reconhecer",
     "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
-    "nome": "Nelson",
+    "nome": "Botafogo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Branquinho",
     "tipo": "Fundida",
-    "descricao": "",
+    "descricao": "Conhecido(a) como Branquinho. Com patinha quebrada, pulou no colo do personagem",
     "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Sarah",
-    "tipo": "Fundida",
-    "descricao": "não mencionada",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Sala 17",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Despertar",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Precursores",
-    "tipo": "Civilização",
-    "descricao": "Civilização anterior à humanidade e à própria lógica Sthal que construiu estruturas primordiais como a Marca Pesada e deixou as Fendas no sistema.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "RNC",
-    "tipo": "Organização",
-    "descricao": "Conhecido(a) como Resistência por Nossa Consciência. Grupo de resistência humana formado em Maracanaú para combater a assimilação e as operações ocultas dos Sthals.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Sofia",
-    "tipo": "Fundida",
-    "descricao": "Não mencionada explicitamente no texto.",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Valéria",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Antártida",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Gênesis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Chile",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Nevada",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+      "A MÁSCARA DE ALDINIZIA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
   {
@@ -1542,107 +528,140 @@
     ]
   },
   {
-    "nome": "O Observador",
-    "tipo": "Animal",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Rafael",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Não mencionado. Um dos protagonistas de O Verdadeiro Portal — A Marca Pesada, envolvido diretamente na missão de resgate da nave-portal.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "A UNIÃO DE REINOS",
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Leila",
-    "tipo": "Personagem",
-    "descricao": "Protagonista ao lado de Rafael na Trilogia do Portal, atuando na linha de frente contra o avanço cósmico dos Sthals.",
-    "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Japão",
+    "nome": "Brasília",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
-      "DRAKVORN E O CORAÇÃO DE FERRO"
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
-    "nome": "Via Láctea",
+    "nome": "Brejo Seco",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+      "PARADOXO DO 100%"
     ]
   },
   {
-    "nome": "Eduardo Costa",
-    "tipo": "Personagem",
-    "descricao": "cabelo grisalho rente à cabeça, olhos castanhos",
-    "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Helena Vasques",
-    "tipo": "Personagem",
-    "descricao": "Cabelos castanhos presos em um coque, jaleco branco sobre calça cáqui, mãos enluvadas.",
-    "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Helena",
-    "tipo": "Fundida",
+    "nome": "Brejo das Almas",
+    "tipo": "Local",
     "descricao": "",
     "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+      "O FAROL E A CANÇÃO"
     ]
   },
   {
-    "nome": "Costa",
-    "tipo": "Personagem",
-    "descricao": "com olhos que refletem preocupação e desespero",
-    "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Li Wei",
+    "nome": "Bruce Lee",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
   {
-    "nome": "Tyber",
+    "nome": "Bruna",
     "tipo": "Fundida",
-    "descricao": "Conhecido(a) como não mencionado. protagonista",
+    "descricao": "Tem pele sensível ao frio, com braços expostos ao gelo que a envolve.",
     "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruna Gélida",
+    "tipo": "Personagem",
+    "descricao": "observa a luz com atenção, como se estivesse em contato direto com o mundo",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruno",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Bruno Ígneo",
+    "tipo": "Personagem",
+    "descricao": "pele ainda exalando um calor residual",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Buenos Aires",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Camila",
+    "tipo": "Personagem",
+    "descricao": "não especificada no texto",
+    "obras": [
       "DRAKVORN: O RETORNO DE DRAK"
     ]
   },
   {
-    "nome": "Skadi",
-    "tipo": "Personagem",
-    "descricao": "não mencionada",
+    "nome": "Canto do Cais",
+    "tipo": "Local",
+    "descricao": "",
     "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Capitã",
+    "tipo": "Personagem",
+    "descricao": "Rosto iluminado pela luz da manhã, com um sorriso que, em momentos específicos, é descrito como tímido e quase envergonhado.",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Carlos",
+    "tipo": "Personagem",
+    "descricao": "protagonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Carteiro",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Caruaru",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
       "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Castelão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Cavaleiro",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Cavaleiro da Lua. deuteragonista",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
     ]
   },
   {
@@ -1654,7 +673,289 @@
     ]
   },
   {
-    "nome": "Velho",
+    "nome": "Ceará",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Cecília",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Céci. Protagonista de Paradoxo do 100% — O Reator de Fluxo, a primeira humana a compreender e utilizar conscientemente uma Fenda deixada pelos Precursores.",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Cecília Maria",
+    "tipo": "Personagem",
+    "descricao": "Não especificada",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Cecília Maria Prudente",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Central",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Cerco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Chile",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Clara",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Variável. Não mencionada",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Clara Oliveira Pereira",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Clarice",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Cleide",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Colina",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Colosso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Congresso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Corredor 00",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Costa",
+    "tipo": "Personagem",
+    "descricao": "com olhos que refletem preocupação e desespero",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Cruzeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "César",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Cícero",
+    "tipo": "Personagem",
+    "descricao": "encostado no poste, com um sorriso que derretia manteiga",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Despensa",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Despertar",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Docas do Inferno",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Dona Cida",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Dona Maria",
+    "tipo": "Personagem",
+    "descricao": "velha, pele fina como papel amassado, olhos gastos demais para guardar ilusões",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Dona Ritinha",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Dona Zefa",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Dr. Viktor Krauss",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Dracanela",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Drak",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Drak. deuteragonista",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Drakv_orn",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "DÉDALO",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Déia",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como IA Déia. Inteligência artificial aliada da humanidade na Trilogia do Portal, peça fundamental na navegação e na tentativa de reescrever a Marca Pesada.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Edson",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Eduardo Costa",
+    "tipo": "Personagem",
+    "descricao": "cabelo grisalho rente à cabeça, olhos castanhos",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Eira",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
@@ -1662,7 +963,335 @@
     ]
   },
   {
-    "nome": "Montanha do Trovão",
+    "nome": "Elevadores blindados",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Enseada",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Enseada das Tartarugas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Esconderijo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Estados Unidos",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Estação McMurdo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Ezequiel",
+    "tipo": "Personagem",
+    "descricao": "rosto com sorriso leve, olhos que se abrem e fecham com intensidade",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Fabiano",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como não informado. deuteragonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Fernando",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Ferrum",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Florianópolis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Fortaleza",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Foz do Iguaçu",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Gabriel",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. Jovem trabalhador recém-chegado a Paracataia que testemunha de perto os efeitos sombrios da Manda Bem e da Água Batizada na cidade.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Galpão 17",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Gath",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Gavião",
+    "tipo": "Transporte",
+    "descricao": "Conhecido(a) como Gavião.",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "General",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "General Luthar",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Luthar. Comandante militar brasileiro de linhagem germânica do Sul do Brasil que lidera frentes estratégicas humanas na Trilogia do Portal.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Geraldo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Gomes",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Graveto",
+    "tipo": "Personagem",
+    "descricao": "Usa um bastão elétrico",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Grilo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Guerra do Vietnã",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Guimarães Rosa",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Gênesis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Hector Sotelo",
+    "tipo": "Personagem",
+    "descricao": "Quarenta e poucos anos, cabelo escuro com fios grisalhos nas laterais, usa terno mesmo com o calor e uma jaqueta pendurada na cadeira, olhos claros que contrastam com a pele morena",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Heinrich",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Heinrich Krauss",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Krauss. Figura enigmática e recorrente que atravessa múltiplas obras e linhas de conflito do Sthaverso, sempre ligado aos bastidores do poder e da manipulação.",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Helena",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Helena Farias",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Helena Vasques",
+    "tipo": "Personagem",
+    "descricao": "Cabelos castanhos presos em um coque, jaleco branco sobre calça cáqui, mãos enluvadas.",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Hideo",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Hiroshi",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Hiroshi Takogari",
+    "tipo": "Personagem",
+    "descricao": "Pele amarelada, olhos fundos, respiração curta, com uma expressão que revela um passado marcado.",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Hroth",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Hrothgar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "IARA FITNESS",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Iara",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Capitã. Instrutora e dona de academia em Paracataia cuja rotina é transformada quando a empresa Manda Bem infiltra a Água Batizada entre seus alunos.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Império",
     "tipo": "Local",
     "descricao": "",
     "obras": [
@@ -1679,270 +1308,126 @@
     ]
   },
   {
-    "nome": "Portadores",
+    "nome": "Irene",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "deuteragonista",
     "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
     ]
   },
   {
-    "nome": "Ancestral",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Portador",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Kaelis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Império",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Kael",
+    "nome": "Isabel",
     "tipo": "Fundida",
-    "descricao": "",
+    "descricao": "não especificada",
     "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "A UNIÃO DE REINOS"
-    ]
-  },
-  {
-    "nome": "Gath",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "General",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
       "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
     ]
   },
   {
-    "nome": "Aris",
+    "nome": "Isadora",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "Conhecido(a) como não mencionado. ofegante, rosto suado, bochecha com mancha de graxa",
     "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+      "A SIMULAÇÃO DO MEDO"
     ]
   },
   {
-    "nome": "Skar",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Varn",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Hroth",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Observador Sthal",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Hrothgar",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Ulric",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Povo do Gelo",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Eira",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Drakv_orn",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Orin",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Siv",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Cavaleiro",
+    "nome": "Ivorn",
     "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Cavaleiro da Lua. deuteragonista",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Aethelgard",
-    "tipo": "Local",
     "descricao": "",
     "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
     ]
   },
   {
-    "nome": "Oceano",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Pindorama",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Fabiano",
-    "tipo": "Fundida",
-    "descricao": "Conhecido(a) como não informado. deuteragonista",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Nicole",
+    "nome": "Jace",
     "tipo": "Personagem",
-    "descricao": "Protagonista de O Farol e a Canção que atravessa a Porta Dourada em Sossego do Sal, conectando seu destino aos segredos deixados por Amancia.",
+    "descricao": "",
     "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "O FAROL E A CANÇÃO"
+      "A UNIÃO DE REINOS"
     ]
   },
   {
-    "nome": "Brejo das Almas",
+    "nome": "Jalapão",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Canto do Cais",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Rua da Matriz",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Patagônia",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "O FAROL E A CANÇÃO",
       "O ÚLTIMO METRO"
     ]
   },
   {
-    "nome": "Marcos Alencar",
+    "nome": "Japão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Jardim",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Joaão",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. Está em uma cadeira de plástico, com braço enfaixado.",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Jornal Nacional",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "José Neto",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "João",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. deuteragonista",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "João Cabral",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "João da manutenção",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
       "A SIMULAÇÃO DO MEDO",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "O FAROL E A CANÇÃO",
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Maracanaú",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
       "AMANCIA A MANCA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
       "O FAROL E A CANÇÃO"
     ]
   },
@@ -1965,96 +1450,32 @@
     ]
   },
   {
-    "nome": "João",
+    "nome": "Kael",
     "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Não mencionado. deuteragonista",
+    "descricao": "",
     "obras": [
-      "A SIMULAÇÃO DO MEDO"
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A UNIÃO DE REINOS"
     ]
   },
   {
-    "nome": "Isadora",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como não mencionado. ofegante, rosto suado, bochecha com mancha de graxa",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "General Luthar",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Luthar. Comandante militar brasileiro de linhagem germânica do Sul do Brasil que lidera frentes estratégicas humanas na Trilogia do Portal.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Sertão Profundo",
+    "nome": "Kaelis",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "A SIMULAÇÃO DO MEDO"
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
     ]
   },
   {
-    "nome": "Sal",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Marcador",
+    "nome": "Krauss",
     "tipo": "Fundida",
-    "descricao": "Forma de gelo com fragmentos de cristal que brilham como estrelas cadentes.",
+    "descricao": "não especificada no texto",
     "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Ferrum",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "A UNIÃO DE REINOS",
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Alto Sertão",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Mercado Central",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Arquivo Municipal",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO",
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Sociedade Secreta",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "PARADOXO DO 100%",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
     ]
   },
   {
@@ -2067,27 +1488,112 @@
     ]
   },
   {
-    "nome": "Foz do Iguaçu",
+    "nome": "Leblon",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "A UNIÃO DE REINOS"
+      "O ÚLTIMO METRO"
     ]
   },
   {
-    "nome": "Aldric",
+    "nome": "Leila",
+    "tipo": "Personagem",
+    "descricao": "Protagonista ao lado de Rafael na Trilogia do Portal, atuando na linha de frente contra o avanço cósmico dos Sthals.",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Leonora",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado. Mexia uma panela de feijão, indicando que estava realizando tarefas domésticas",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Leonora Prudente",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "A UNIÃO DE REINOS"
+      "PARADOXO DO 100%"
     ]
   },
   {
-    "nome": "Seraphine",
+    "nome": "Letícia",
     "tipo": "Personagem",
-    "descricao": "não mencionada no texto",
+    "descricao": "não especificada no texto",
     "obras": [
-      "A UNIÃO DE REINOS"
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Li Wei",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Lourdes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Lucas",
+    "tipo": "Personagem",
+    "descricao": "deuteragonista",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA",
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Luke",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Luke. Com pata levantada, deitado de barriga para cima",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Luna",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Déia. protagonista",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Luna Mendes",
+    "tipo": "Personagem",
+    "descricao": "Não mencionada",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Lúcia",
+    "tipo": "Personagem",
+    "descricao": "não mencionada",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Lúcia Fernandes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
     ]
   },
   {
@@ -2099,19 +1605,279 @@
     ]
   },
   {
-    "nome": "Jace",
+    "nome": "Manca",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "A UNIÃO DE REINOS"
+      "AMANCIA A MANCA"
     ]
   },
   {
-    "nome": "Sylva",
+    "nome": "Manha",
+    "tipo": "Personagem",
+    "descricao": "Com patinha quebrada, está deitado com pata levantada e olho aberto",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Maracanaú",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Marcador",
+    "tipo": "Fundida",
+    "descricao": "Forma de gelo com fragmentos de cristal que brilham como estrelas cadentes.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Marcelo",
+    "tipo": "Personagem",
+    "descricao": "com perna direita ensanguentada",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Marcos",
+    "tipo": "Fundida",
+    "descricao": "protagonista",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Marcos Alencar",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "A UNIÃO DE REINOS"
+      "A SIMULAÇÃO DO MEDO",
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "O FAROL E A CANÇÃO",
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Marta",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente no texto.",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Marçal",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "McMurdo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO"
+    ]
+  },
+  {
+    "nome": "Mendes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Mendonça",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Mercado Central",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Mimoso",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Minhoca",
+    "tipo": "Animal",
+    "descricao": "Conhecido(a) como frango. está no canto da academia, realizando exercícios físicos com carga aparentemente impossível",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Mistura",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Montanha do Trovão",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Morro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Negão",
+    "tipo": "Animal",
+    "descricao": "com feridas profundas, com um rugido grave e profundo",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Nelson",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Nelson Ferreira",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Neuquén",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Nevada",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Nicole",
+    "tipo": "Personagem",
+    "descricao": "Protagonista de O Farol e a Canção que atravessa a Porta Dourada em Sossego do Sal, conectando seu destino aos segredos deixados por Amancia.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Nossa Senhora",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Novo México",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Nárnia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Nível Quatro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Nível Três",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "O Farol",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "O Observador",
+    "tipo": "Animal",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Observador Sthal",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Oceano",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
     ]
   },
   {
@@ -2123,6 +1889,519 @@
     ]
   },
   {
+    "nome": "Ordem de Ferro",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Orin",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Ossada",
+    "tipo": "Personagem",
+    "descricao": "Postura rígida",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Otávio Marçal",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "PE-270",
+    "tipo": "Transporte",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Pacatuba",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Palito",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Pangeia",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Paracataia",
+    "tipo": "Local",
+    "descricao": "Cidade do interior onde se passa a trama de Academia do Terror: Musculação da Morte, marcada pelo cotidiano simples e pela atuação oculta da Manda Bem.",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Pardal",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Pardal. de cabeça baixa",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Patagônia",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "O FAROL E A CANÇÃO",
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Pedro",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como O Negão. Braço ensanguentado, com arranhões",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Pernambuco",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "DRAKVORN: O RETORNO DE DRAK",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Petrópolis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Pindorama",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Pirulito",
+    "tipo": "Personagem",
+    "descricao": "só tinha cabeça",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Polícia Civil",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Polícia Federal",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Portador",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Portadores",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Porto Alegre",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Porto Velado",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Povo do Gelo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Precursores",
+    "tipo": "Civilização",
+    "descricao": "Civilização anterior à humanidade e à própria lógica Sthal que construiu estruturas primordiais como a Marca Pesada e deixou as Fendas no sistema.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Projeto Gênesis",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Punta Arenas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O SILÊNCIO BRANCO",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Puro Osso",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como frango. com os pés enfaixados",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "RNC",
+    "tipo": "Organização",
+    "descricao": "Conhecido(a) como Resistência por Nossa Consciência. Grupo de resistência humana formado em Maracanaú para combater a assimilação e as operações ocultas dos Sthals.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Rafael",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Não mencionado. Um dos protagonistas de O Verdadeiro Portal — A Marca Pesada, envolvido diretamente na missão de resgate da nave-portal.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
+    ]
+  },
+  {
+    "nome": "Ramiro",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Ravkan",
+    "tipo": "Personagem",
+    "descricao": "Figura central ligada à Chama Ancestral e às decisões críticas envolvendo os portais interdimensionais no Sthaverso.",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Recife",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Rio Tavares",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Rio de Janeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "Risco",
+    "tipo": "Personagem",
+    "descricao": "não especificada",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Rua da Matriz",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Rua das Acácias",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Rua dos Pescadores",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Río del Beso",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "O ÚLTIMO METRO"
+    ]
+  },
+  {
+    "nome": "SALA 51",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sal",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Sala 00",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sala 17",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sala Branca",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sarah",
+    "tipo": "Fundida",
+    "descricao": "não mencionada",
+    "obras": [
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sarah Connors",
+    "tipo": "Personagem",
+    "descricao": "Jeans, bota de couro, jaqueta preta",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
+    "nome": "Sariena",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Selene",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. Seu corpo parecia ainda mais frágil do que meses atrás, mas sua presença dominava completamente o ambiente",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Seraphine",
+    "tipo": "Personagem",
+    "descricao": "não mencionada no texto",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Sertão Profundo",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO"
+    ]
+  },
+  {
+    "nome": "Seu Antônio",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Seu Joaquim",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Seu Nonato",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Seu Raimundo",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Seu Raimundo.",
+    "obras": [
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Seu Zé",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Seu Zé. Com poeira cobrindo seus passos",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "AMANCIA A MANCA",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
+    ]
+  },
+  {
+    "nome": "Sibiti",
+    "tipo": "Fundida",
+    "descricao": "não informado",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Siv",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Skadi",
+    "tipo": "Personagem",
+    "descricao": "não mencionada",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO"
+    ]
+  },
+  {
+    "nome": "Skar",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Sociedade Secreta",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
+    ]
+  },
+  {
+    "nome": "Sofia",
+    "tipo": "Fundida",
+    "descricao": "Não mencionada explicitamente no texto.",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
+    ]
+  },
+  {
     "nome": "Sombra",
     "tipo": "Personagem",
     "descricao": "Usa o traje de Sombra, que lhe oferece proteção em ambientes perigosos.",
@@ -2131,11 +2410,22 @@
     ]
   },
   {
-    "nome": "Terra neutra",
+    "nome": "Sossego do Sal",
     "tipo": "Local",
+    "descricao": "Cidade marcada por mistérios interdimensionais onde se oculta a Porta Dourada, conectando a jornada de Amancia e Nicole.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA",
+      "O FAROL E A CANÇÃO",
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Sotelo",
+    "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "A UNIÃO DE REINOS"
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
@@ -2154,120 +2444,132 @@
     ]
   },
   {
-    "nome": "Ari",
-    "tipo": "Personagem",
-    "descricao": "Rosto sereno, pele preservada, mãos normais, sem sinais de lesão ou alteração",
+    "nome": "Sthals",
+    "tipo": "Entidade cósmica",
+    "descricao": "Conhecido(a) como O Sistema. Inteligência ancestral não-humana que opera como um vírus existencial ativado pela presença de consciência. Não possuem metabolismo nem escolhem; apenas processam e extraem experiência humana.",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Selene",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como não mencionado. Seu corpo parecia ainda mais frágil do que meses atrás, mas sua presença dominava completamente o ambiente",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Ezequiel",
-    "tipo": "Personagem",
-    "descricao": "rosto com sorriso leve, olhos que se abrem e fecham com intensidade",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Marta",
-    "tipo": "Fundida",
-    "descricao": "Não mencionada explicitamente no texto.",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+      "GATOS E A SUPERLUA AZUL DE SANGUE",
       "PARADOXO DO 100%"
     ]
   },
   {
-    "nome": "Cerco",
-    "tipo": "Local",
+    "nome": "Sthaverso",
+    "tipo": "Fundida",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "A MÁSCARA DE ALDINIZIA",
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "A SIMULAÇÃO DO MEDO",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
-    "nome": "A Prisão",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Despensa",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Mendes",
+    "nome": "Sylva",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "A UNIÃO DE REINOS"
     ]
   },
   {
-    "nome": "Base Gênesis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Transporte",
+    "nome": "São Jorge",
     "tipo": "Transporte",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
-    "nome": "Thompson",
+    "nome": "São José Operário",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "São João",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "São Lucas",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "São Paulo",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Só Canela",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
-    "nome": "Irene",
-    "tipo": "Personagem",
-    "descricao": "deuteragonista",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Elevadores blindados",
-    "tipo": "Transporte",
+    "nome": "Takogari",
+    "tipo": "Local",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "DRAKVORN E O CORAÇÃO DE FERRO"
     ]
   },
   {
-    "nome": "Thomas Walker",
-    "tipo": "Personagem",
-    "descricao": "não mencionada",
+    "nome": "Tatsuki",
+    "tipo": "Fundida",
+    "descricao": "Conhecido(a) como Não mencionado.",
     "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN: O RETORNO DE DRAK"
+    ]
+  },
+  {
+    "nome": "Teca",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como A Manca.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Terra",
+    "tipo": "Fundida",
+    "descricao": "",
+    "obras": [
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
     ]
   },
   {
-    "nome": "Nível Três",
+    "nome": "Terra neutra",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "A UNIÃO DE REINOS"
+    ]
+  },
+  {
+    "nome": "Texas",
     "tipo": "Local",
     "descricao": "",
     "obras": [
@@ -2283,76 +2585,129 @@
     ]
   },
   {
-    "nome": "Texas",
-    "tipo": "Local",
+    "nome": "Thomas Walker",
+    "tipo": "Personagem",
+    "descricao": "não mencionada",
+    "obras": [
+      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+    ]
+  },
+  {
+    "nome": "Thompson",
+    "tipo": "Personagem",
     "descricao": "",
     "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
     ]
   },
   {
-    "nome": "Guerra do Vietnã",
+    "nome": "Tia Lourdes",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Tia Zefa",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Tibério",
     "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "PARADOXO DO 100%"
+    ]
+  },
+  {
+    "nome": "Transporte",
+    "tipo": "Transporte",
     "descricao": "",
     "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
     ]
   },
   {
-    "nome": "Heinrich",
+    "nome": "Tripa Seca",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não especificado. não especificada",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Tyber",
     "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Não mencionado. protagonista",
+    "descricao": "Conhecido(a) como não mencionado. protagonista",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+      "DRAKVORN E O CORAÇÃO DE FERRO",
+      "DRAKVORN: O RETORNO DE DRAK"
     ]
   },
   {
-    "nome": "Projeto Gênesis",
+    "nome": "Ulric",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Umbria",
+    "tipo": "Local",
+    "descricao": "Mundo paralelo marcado pela guerra entre reinos (A União de Reinos) e pelas terras afastadas habitadas pelo Povo Besta.",
+    "obras": [
+      "A SIMULAÇÃO DO MEDO",
+      "A UNIÃO DE REINOS",
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "Urca",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "O ÚLTIMO METRO"
     ]
   },
   {
-    "nome": "Nível Quatro",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Base",
+    "nome": "Valéria",
     "tipo": "Fundida",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
     ]
   },
   {
-    "nome": "Terra",
-    "tipo": "Fundida",
+    "nome": "Varn",
+    "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
     ]
   },
   {
-    "nome": "Congresso",
+    "nome": "Velho",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
+    ]
+  },
+  {
+    "nome": "Via Láctea",
     "tipo": "Local",
     "descricao": "",
     "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Esconderijo",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
+      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
     ]
   },
   {
@@ -2365,109 +2720,6 @@
     ]
   },
   {
-    "nome": "Isabel",
-    "tipo": "Fundida",
-    "descricao": "não especificada",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Camila",
-    "tipo": "Personagem",
-    "descricao": "não especificada no texto",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Boa Viagem",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Atlântico",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Letícia",
-    "tipo": "Personagem",
-    "descricao": "não especificada no texto",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Drak",
-    "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Drak. deuteragonista",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Guimarães Rosa",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "João Cabral",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Tatsuki",
-    "tipo": "Fundida",
-    "descricao": "Conhecido(a) como Não mencionado.",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Lúcia",
-    "tipo": "Personagem",
-    "descricao": "não mencionada",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "DRAKVORN: O RETORNO DE DRAK",
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Recife",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Takogari",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
     "nome": "Yumi",
     "tipo": "Fundida",
     "descricao": "",
@@ -2477,111 +2729,44 @@
     ]
   },
   {
-    "nome": "Hiroshi",
-    "tipo": "Fundida",
-    "descricao": "Não mencionada explicitamente",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Hiroshi Takogari",
-    "tipo": "Personagem",
-    "descricao": "Pele amarelada, olhos fundos, respiração curta, com uma expressão que revela um passado marcado.",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Pangeia",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Ivorn",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Caruaru",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Arcoverde",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "BR-232",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "PE-270",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Dracanela",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO",
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Afogados da Ingazeira",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Dona Ritinha",
+    "nome": "Zefinha do Ary",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
+      "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
   {
-    "nome": "Morro",
+    "nome": "Zona Norte",
     "tipo": "Local",
     "descricao": "",
     "obras": [
+      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
+    ]
+  },
+  {
+    "nome": "Zuburema",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
+    ]
+  },
+  {
+    "nome": "África",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA",
       "DRAKVORN E O CORAÇÃO DE FERRO"
     ]
   },
   {
-    "nome": "Marcos",
-    "tipo": "Fundida",
-    "descricao": "protagonista",
+    "nome": "Álvaro",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como não mencionado. Não mencionada no texto.",
     "obras": [
-      "O ÚLTIMO METRO"
+      "PARADOXO DO 100%"
     ]
   },
   {
@@ -2590,225 +2775,6 @@
     "descricao": "",
     "obras": [
       "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Rio de Janeiro",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Leblon",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Neuquén",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Clarice",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Jalapão",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Petrópolis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Río del Beso",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Lúcia Fernandes",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Alencar",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Botafogo",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Urca",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Buenos Aires",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "McMurdo",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Estação McMurdo",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Ana",
-    "tipo": "Personagem",
-    "descricao": "Cabelos negros presos em um coque apertado; olhos verdes; baixa (1,65m); rosto anguloso com maçãs do rosto altas e uma cicatriz fina na testa; usa jaqueta vermelha.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Carlos",
-    "tipo": "Personagem",
-    "descricao": "protagonista",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Punta Arenas",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O SILÊNCIO BRANCO",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
-    "nome": "Ceará",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Dados Vivos",
-    "tipo": "Conceito",
-    "descricao": "O conjunto de escolhas, reações, medos, sacrifícios e comportamentos humanos registrados pelos Sthals como combustível existencial.",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Fragmento Sthal",
-    "tipo": "Tecnologia",
-    "descricao": "Pedaço de tecnologia Sthal que se funde a um hospedeiro humano, concedendo habilidades extraordinárias ao custo de energia vital, sanidade ou contaminação.",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Marca Pesada",
-    "tipo": "Local cósmico",
-    "descricao": "Conhecido(a) como Núcleo Branco. Centro monumental de processamento Sthal situado no coração da Via Láctea, construído sobre infraestrutura primordial dos Precursores.",
-    "obras": [
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Vírus da Escolha Impossível",
-    "tipo": "Tecnologia",
-    "descricao": "Código anômalo capaz de forçar o sistema Sthal a processar uma escolha humana sem resposta lógica calculável.",
-    "obras": [
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
-    "nome": "Sub-vida Sthal",
-    "tipo": "Protocolo",
-    "descricao": "Protocolo de contingência que preserva uma consciência em backup digital após a morte física, sem constituir viagem no tempo ou reversão.",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Água Batizada",
-    "tipo": "Substância",
-    "descricao": "Líquido luminescente utilizado pela Inteligência Reversa para fortalecer e controlar humanos, gerando dependência e apagamento de identidade.",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Chama Ancestral",
-    "tipo": "Energia",
-    "descricao": "Energia pura que mudou de forma e brilha no sertão; não pode ser extinta, apenas extraída ou redirecionada.",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Kraken",
-    "tipo": "Anomalia",
-    "descricao": "Conhecido(a) como ANL-045. Anomalia coloidal que opera por vetor instintivo de retorno à origem, registrando padrões de comportamento não processáveis pelo sistema.",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Kevin",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Explodidor. Exceção rara no Sthaverso: escolheu deliberadamente tornar-se Sthal, mantendo uma fratura interna onde impulsos humanos são suprimidos pelo protocolo.",
-    "obras": [
-      "A MÁSCARA DE ALDINIZIA"
     ]
   }
 ]

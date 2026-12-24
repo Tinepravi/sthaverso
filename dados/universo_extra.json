@@ -1,0 +1,106 @@
+{
+  "obras_desenvolvimento": [
+    {
+      "id": "BK-019",
+      "titulo": "O AVANÇO DOS STHALS – A RESISTÊNCIA",
+      "saga": "Sthaverso",
+      "genero": "",
+      "status": "extraido",
+      "sinopse": "Obra atualmente em fase de escrita e refinamento no Sthaverso.",
+      "motivacao": "",
+      "capa_url": "capas/BK-019.jpg",
+      "link_musica": ""
+    }
+  ],
+  "motivacoes": [],
+  "radio": {
+    "playlist_embed": "",
+    "playlist_url": "",
+    "faixas": [
+      {
+        "titulo": "A Ilha Não Deixa Fugir",
+        "tema": "Aprisionamento, luta interna, sobrevivência",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Degraus de Vidro",
+        "tema": "Jornada, riscos, queda e subida",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Royal Flush de Nada",
+        "tema": "Jogo, ilusão, vício, perda",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Padrão",
+        "tema": "Relacionamento, expectativa, quebra",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Águas entre os Dedos",
+        "tema": "Perda, distração, arrependimento",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Costela",
+        "tema": "Traição, perda dupla (amor + amizade)",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Melhor Morrer de Pé",
+        "tema": "Resistência, dignidade, recomeço",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Por isso vivo Solo",
+        "tema": "Sacrifício, solidão, preconceito, música como redenção",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "De Joelhos Não Fico Mais",
+        "tema": "Enfrentar o medo, levantar",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "O Sangue não me fez teu Pai",
+        "tema": "Paternidade, amor incondicional",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "O Labirinto Não Perdoa",
+        "tema": "Escolhas, consequências, portas",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Agora Eu Sei",
+        "tema": "Superação, aprendizado",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "Ainda Estou aqui",
+        "tema": "Resiliência, sobrevivência",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      },
+      {
+        "titulo": "A Chama que Ficou",
+        "tema": "Escolha, sacrifício, sistema vs. humanidade, Ravkan",
+        "obra": "Matriz Sonora — Cinza e Chão",
+        "link": ""
+      }
+    ]
+  }
+}

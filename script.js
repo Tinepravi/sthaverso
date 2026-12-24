@@ -1,36 +1,81 @@
 let todasObras = [];
 let baseLore = [];
+let universoExtra = {
+    obras_desenvolvimento: [],
+    motivacoes: [],
+    radio: { playlist_embed: "", playlist_url: "", faixas: [] }
+};
 
 document.addEventListener("DOMContentLoaded", async () => {
+    configurarAbas();
     await carregarDados();
     configurarBusca();
     configurarModal();
 });
 
+function configurarAbas() {
+    const botoes = document.querySelectorAll(".aba-btn");
+    const paineis = document.querySelectorAll(".painel-aba");
+    const blocoBusca = document.getElementById("bloco-busca-hero");
+
+    botoes.forEach(btn => {
+        btn.addEventListener("click", () => {
+            botoes.forEach(b => b.classList.remove("ativo"));
+            paineis.forEach(p => p.classList.add("oculto"));
+
+            btn.classList.add("ativo");
+            const alvoId = btn.dataset.aba;
+            const painelAlvo = document.getElementById(alvoId);
+            if (painelAlvo) {
+                painelAlvo.classList.remove("oculto");
+            }
+
+            if (blocoBusca) {
+                if (alvoId === "aba-catalogo") {
+                    blocoBusca.classList.remove("oculto");
+                } else {
+                    blocoBusca.classList.add("oculto");
+                }
+            }
+        });
+    });
+}
+
 async function carregarDados() {
     try {
-        const [resObras, resLore] = await Promise.all([
+        const [resObras, resLore, resExtra] = await Promise.all([
             fetch("dados/obras.json"),
-            fetch("dados/lore_sthaverso.json")
+            fetch("dados/lore_sthaverso.json"),
+            fetch("dados/universo_extra.json").catch(() => null)
         ]);
+
         todasObras = await resObras.json();
         baseLore = await resLore.json();
 
+        if (resExtra && resExtra.ok) {
+            universoExtra = await resExtra.json();
+        }
+
         gerarFiltrosSaga();
         renderizarObras(todasObras);
+        renderizarDesenvolvimento(universoExtra.obras_desenvolvimento || []);
+        renderizarMotivacoes(universoExtra.motivacoes || []);
+        renderizarRadio(universoExtra.radio || {});
     } catch (erro) {
         console.error("Erro ao carregar os JSONs:", erro);
-        document.getElementById("vitrine-obras").innerHTML = 
+        document.getElementById("vitrine-obras").innerHTML =
             "<p>Execute o script Python ou rode via servidor local para visualizar o catálogo.</p>";
     }
 }
 
 function gerarFiltrosSaga() {
     const container = document.getElementById("filtros-sagas");
+    container.innerHTML = "";
     const sagas = [...new Set(todasObras.map(o => o.saga).filter(Boolean))];
 
     sagas.forEach(saga => {
         const btn = document.createElement("button");
+        btn.type = "button";
         btn.className = "filtro-btn";
         btn.textContent = saga;
         btn.dataset.saga = saga;
@@ -42,7 +87,7 @@ function gerarFiltrosSaga() {
             document.querySelectorAll(".filtro-btn").forEach(b => b.classList.remove("ativo"));
             e.target.classList.add("ativo");
             const sagaSelecionada = e.target.dataset.saga;
-            
+
             if (sagaSelecionada === "todas") {
                 renderizarObras(todasObras);
             } else {
@@ -60,12 +105,16 @@ function renderizarObras(lista) {
         const card = document.createElement("article");
         card.className = "card-obra";
 
-        const btnVenda = obra.link_venda 
-            ? `<a href="${obra.link_venda}" target="_blank" class="btn-acao btn-comprar">Ler / Adquirir no Clube de Autores</a>` 
+        const btnVenda = obra.link_venda
+            ? `<a href="${obra.link_venda}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-comprar">Ler / Adquirir no Clube de Autores</a>`
             : "";
-        
-        const btnYoutube = obra.link_youtube 
-            ? `<a href="${obra.link_youtube}" target="_blank" class="btn-acao btn-youtube">Ouvir Tema / Ver Capa no YouTube</a>` 
+
+        const btnYoutube = obra.link_youtube
+            ? `<a href="${obra.link_youtube}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-youtube">Ver Trailer / Capa no YouTube</a>`
+            : "";
+
+        const btnMusica = obra.link_musica
+            ? `<a href="${obra.link_musica}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-musica">Ouvir Música Temática</a>`
             : "";
 
         card.innerHTML = `
@@ -77,6 +126,7 @@ function renderizarObras(lista) {
                 <div class="card-acoes">
                     <button type="button" class="btn-acao btn-detalhes">Ver Sinopse e Detalhes</button>
                     ${btnVenda}
+                    ${btnMusica}
                     ${btnYoutube}
                 </div>
             </div>
@@ -90,17 +140,130 @@ function renderizarObras(lista) {
     });
 }
 
+function renderizarDesenvolvimento(lista) {
+    const container = document.getElementById("vitrine-desenvolvimento");
+    if (!container) return;
+    container.innerHTML = "";
+
+    if (!lista.length) {
+        container.innerHTML = `<div class="aviso-radio" style="grid-column: 1 / -1;"><p>Novos projetos em desenvolvimento serão revelados em breve.</p></div>`;
+        return;
+    }
+
+    lista.forEach(obra => {
+        const card = document.createElement("article");
+        card.className = "card-obra";
+
+        const btnMusica = obra.link_musica
+            ? `<a href="${obra.link_musica}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-musica">Ouvir Prévia Musical</a>`
+            : "";
+
+        card.innerHTML = `
+            <img src="${obra.capa_url || 'capas/padrao.jpg'}" alt="Capa de ${obra.titulo}" class="card-capa" style="cursor: pointer;">
+            <div class="card-corpo">
+                <span class="badge-status">${obra.status || 'Em Desenvolvimento'}</span>
+                <span class="card-saga">${obra.saga || 'Sthaverso'}</span>
+                <h2 class="card-titulo" style="cursor: pointer;">${obra.titulo}</h2>
+                <p class="card-sinopse">${obra.sinopse || 'Obra em fase de escrita no Sthaverso.'}</p>
+                <div class="card-acoes">
+                    <button type="button" class="btn-acao btn-detalhes">Ver Premissa &amp; Bastidores</button>
+                    ${btnMusica}
+                </div>
+            </div>
+        `;
+
+        card.querySelector(".card-capa").addEventListener("click", () => abrirDetalhesObra(obra));
+        card.querySelector(".card-titulo").addEventListener("click", () => abrirDetalhesObra(obra));
+        card.querySelector(".btn-detalhes").addEventListener("click", () => abrirDetalhesObra(obra));
+
+        container.appendChild(card);
+    });
+}
+
+function renderizarMotivacoes(lista) {
+    const container = document.getElementById("lista-motivacoes");
+    if (!container) return;
+    container.innerHTML = "";
+
+    if (!lista.length) {
+        container.innerHTML = `
+            <div class="aviso-radio" style="grid-column: 1 / -1;">
+                <p>Os bastidores individuais de cada livro podem ser adicionados a qualquer momento pela opção <strong>[2]</strong> do painel <code>atualizar_site.py</code>.</p>
+            </div>
+        `;
+        return;
+    }
+
+    lista.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "card-motivacao";
+        card.innerHTML = `
+            <span class="card-saga">${item.saga || 'Sthaverso'}</span>
+            <h4>${item.titulo}</h4>
+            <p>${item.motivacao}</p>
+        `;
+        container.appendChild(card);
+    });
+}
+
+function renderizarRadio(radio) {
+    const boxPlayer = document.getElementById("box-player-youtube");
+    const iframe = document.getElementById("iframe-youtube");
+    const aviso = document.getElementById("aviso-player-pendente");
+    const gridFaixas = document.getElementById("lista-faixas-radio");
+
+    if (radio.playlist_embed && boxPlayer && iframe) {
+        iframe.src = radio.playlist_embed;
+        boxPlayer.classList.remove("oculto");
+        if (aviso) aviso.classList.add("oculto");
+    }
+
+    if (!gridFaixas) return;
+    gridFaixas.innerHTML = "";
+
+    const faixas = radio.faixas || [];
+    faixas.forEach((faixa, idx) => {
+        const card = document.createElement("article");
+        card.className = "card-faixa";
+
+        const btnOuvir = faixa.link
+            ? `<a href="${faixa.link}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-musica">Ouvir Faixa</a>`
+            : "";
+
+        card.innerHTML = `
+            <div>
+                <span class="faixa-numero">Faixa ${String(idx + 1).padStart(2, "0")}</span>
+                <h3 class="faixa-titulo">${faixa.titulo}</h3>
+                <p class="faixa-tema">${faixa.tema || ''}</p>
+                <p class="faixa-origem">${faixa.obra || 'Matriz Sonora Sthaverso'}</p>
+            </div>
+            ${btnOuvir}
+        `;
+        gridFaixas.appendChild(card);
+    });
+}
+
 function abrirDetalhesObra(obra) {
     const modal = document.getElementById("modal-obra");
     document.getElementById("modal-capa").src = obra.capa_url || "capas/padrao.jpg";
     document.getElementById("modal-saga").textContent = `${obra.saga || 'Sthaverso'} ${obra.genero ? '• ' + obra.genero : ''}`;
     document.getElementById("modal-titulo").textContent = obra.titulo;
-    
+
     const statsEl = document.getElementById("modal-stats");
     statsEl.textContent = obra.estatisticas ? `Escopo catalogado: ${obra.estatisticas}` : "";
     statsEl.style.display = obra.estatisticas ? "block" : "none";
 
     document.getElementById("modal-sinopse").textContent = obra.sinopse || "Sinopse em breve.";
+
+    const boxMotivacao = document.getElementById("modal-motivacao");
+    if (boxMotivacao) {
+        if (obra.motivacao && obra.motivacao.trim()) {
+            boxMotivacao.innerHTML = `<strong style="color: #06b6d4;">Ideia &amp; Motivação da Obra:</strong><br>${obra.motivacao}`;
+            boxMotivacao.classList.remove("oculto");
+        } else {
+            boxMotivacao.classList.add("oculto");
+        }
+    }
 
     const entidadesObra = baseLore
         .filter(item => item.obras && item.obras.includes(obra.titulo))
@@ -118,10 +281,13 @@ function abrirDetalhesObra(obra) {
     const boxAcoes = document.getElementById("modal-acoes");
     let botoesHtml = "";
     if (obra.link_venda) {
-        botoesHtml += `<a href="${obra.link_venda}" target="_blank" class="btn-acao btn-comprar">Ler / Adquirir no Clube de Autores</a>`;
+        botoesHtml += `<a href="${obra.link_venda}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-comprar">Ler / Adquirir no Clube de Autores</a>`;
+    }
+    if (obra.link_musica) {
+        botoesHtml += `<a href="${obra.link_musica}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-musica">Ouvir Música Temática</a>`;
     }
     if (obra.link_youtube) {
-        botoesHtml += `<a href="${obra.link_youtube}" target="_blank" class="btn-acao btn-youtube">Ouvir Tema / Ver Capa no YouTube</a>`;
+        botoesHtml += `<a href="${obra.link_youtube}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-youtube">Ver Trailer / Capa no YouTube</a>`;
     }
     boxAcoes.innerHTML = botoesHtml;
 
@@ -163,8 +329,8 @@ function configurarBusca() {
 
         const buscaFinal = termosLimpos || termoBruto;
 
-        const encontrados = baseLore.filter(item => 
-            item.nome.toLowerCase().includes(buscaFinal) || 
+        const encontrados = baseLore.filter(item =>
+            item.nome.toLowerCase().includes(buscaFinal) ||
             (item.descricao && item.descricao.toLowerCase().includes(buscaFinal))
         );
 
