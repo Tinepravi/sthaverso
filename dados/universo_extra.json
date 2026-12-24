@@ -29,8 +29,8 @@
     }
   ],
   "radio": {
-    "playlist_embed": "https://www.youtube.com/watch?v=kO-rv95khaM&list=PLNWYqHmKjJxU",
-    "playlist_url": "https://www.youtube.com/watch?v=kO-rv95khaM&list=PLNWYqHmKjJxU",
+    "playlist_embed": "https://www.youtube.com/watch?v=f2F5gKj2qf8&list=PLNWYqHmKjJxU",
+    "playlist_url": "https://www.youtube.com/watch?v=f2F5gKj2qf8&list=PLNWYqHmKjJxU",
     "faixas": [
       {
         "titulo": "A Ilha Não Deixa Fugir",
@@ -127,6 +127,12 @@
         "tema": "Música temática oficial do livro ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
         "obra": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
         "link": "https://www.youtube.com/watch?v=kO-rv95khaM&list=PLNWYqHmKjJxU"
+      },
+      {
+        "titulo": "Tema Oficial — GATOS E A SUPERLUA AZUL DE SANGUE",
+        "tema": "Música temática oficial do livro GATOS E A SUPERLUA AZUL DE SANGUE",
+        "obra": "GATOS E A SUPERLUA AZUL DE SANGUE",
+        "link": "https://www.youtube.com/watch?v=f2F5gKj2qf8"
       }
     ]
   }
