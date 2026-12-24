@@ -29,8 +29,8 @@
     }
   ],
   "radio": {
-    "playlist_embed": "https://www.youtube.com/watch?v=Q72qUzzwA0U",
-    "playlist_url": "https://www.youtube.com/watch?v=Q72qUzzwA0U",
+    "playlist_embed": "https://www.youtube.com/watch?v=kO-rv95khaM&list=PLNWYqHmKjJxU",
+    "playlist_url": "https://www.youtube.com/watch?v=kO-rv95khaM&list=PLNWYqHmKjJxU",
     "faixas": [
       {
         "titulo": "A Ilha Não Deixa Fugir",
@@ -121,6 +121,12 @@
         "tema": "Música temática oficial do livro A MÁSCARA DE ALDINIZIA",
         "obra": "A MÁSCARA DE ALDINIZIA",
         "link": "https://youtu.be/Q72qUzzwA0U"
+      },
+      {
+        "titulo": "Tema Oficial — ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+        "tema": "Música temática oficial do livro ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+        "obra": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+        "link": "https://www.youtube.com/watch?v=kO-rv95khaM&list=PLNWYqHmKjJxU"
       }
     ]
   }
