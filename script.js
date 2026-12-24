@@ -138,7 +138,7 @@ function normalizarTextoBusca(str) {
 function normalizarEmbedYoutube(url) {
     if (!url) return "";
     const limpo = url.trim();
-    const baseEmbed = "https://youtube.com";
+    const baseEmbed = "https://www.youtube.com" + "/embed/";
     if (limpo.includes("/embed/")) return limpo;
 
     try {
