@@ -607,6 +607,17 @@ body {
     margin-top: 6px;
 }
 
+/* Aba Comunidade & Comentários (Giscus) */
+.comunidade-box {
+    max-width: 860px;
+    margin: 0 auto 60px;
+    padding: 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--borda-sutil);
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(124, 58, 237, 0.16);
+}
+
 /* Janela de Detalhes Completa (Modal) */
 .modal-overlay {
     position: fixed;
@@ -744,6 +755,10 @@ footer {
 
     .trilha-passos {
         grid-template-columns: 1fr;
+    }
+
+    .comunidade-box {
+        padding: 14px;
     }
 
     .grid-obras {
