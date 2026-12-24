@@ -14,6 +14,13 @@
   ],
   "motivacoes": [
     {
+      "id": "BK-002",
+      "titulo": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+      "saga": "Sthaverso",
+      "capa_url": "capas/BK-002.jpg",
+      "motivacao": "A ideia nasceu em um dia comum de treino, quando o bebedouro da academia quebrou e percebi o quanto todos ali eram, de certa forma, dependentes da água. Ao mesmo tempo, a postura exigente e rigorosa da minha professora de treino acendeu a centelha mitológica: liguei aquele ambiente à figura de Iara, a rainha das águas no folclore brasileiro. A partir dessa fusão entre o cotidiano da musculação e o mito, construí uma narrativa que também explora conceitos reais da física aplicados aos irmãos Bruno e Bruna — inspirados no efeito da pastilha de Peltier, em que um lado absorve calor enquanto o outro dissipa — além de reflexões sobre obsessão estética e seus custos ocultos."
+    },
+    {
       "id": "BK-003",
       "titulo": "GATOS E A SUPERLUA AZUL DE SANGUE",
       "saga": "Sthaverso",
