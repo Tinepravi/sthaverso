@@ -29,8 +29,8 @@
     }
   ],
   "radio": {
-    "playlist_embed": "https://www.youtube.com/@SthalMachine/playlists",
-    "playlist_url": "https://www.youtube.com/@SthalMachine/playlists",
+    "playlist_embed": "https://youtube.com",
+    "playlist_url": "https://youtube.com",
     "faixas": [
       {
         "titulo": "A Ilha Não Deixa Fugir",
