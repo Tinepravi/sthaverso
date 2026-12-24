@@ -29,8 +29,8 @@
     }
   ],
   "radio": {
-    "playlist_embed": "",
-    "playlist_url": "",
+    "playlist_embed": "https://www.youtube.com/@SthalMachine/playlists",
+    "playlist_url": "https://www.youtube.com/@SthalMachine/playlists",
     "faixas": [
       {
         "titulo": "A Ilha Não Deixa Fugir",
@@ -115,6 +115,12 @@
         "tema": "Escolha, sacrifício, sistema vs. humanidade, Ravkan",
         "obra": "Matriz Sonora — Cinza e Chão",
         "link": ""
+      },
+      {
+        "titulo": "Tema Oficial — A MÁSCARA DE ALDINIZIA",
+        "tema": "Música temática oficial do livro A MÁSCARA DE ALDINIZIA",
+        "obra": "A MÁSCARA DE ALDINIZIA",
+        "link": "https://youtu.be/Q72qUzzwA0U"
       }
     ]
   }
