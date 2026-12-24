@@ -135,6 +135,46 @@ function normalizarTextoBusca(str) {
         .replace(/[\u0300-\u036f]/g, "");
 }
 
+function normalizarEmbedYoutube(url) {
+    if (!url) return "";
+    const limpo = url.trim();
+    if (limpo.includes("/embed/")) return limpo;
+
+    try {
+        const u = new URL(limpo);
+        const listId = u.searchParams.get("list");
+        const videoId = u.searchParams.get("v");
+
+        if (u.hostname.includes("youtu.be")) {
+            const idCurto = u.pathname.replace(/^\/+/, "").split("/")[0];
+            if (idCurto) {
+                return listId
+                    ? `https://youtube.com{idCurto}?list=${listId}`
+                    : `https://youtube.com{idCurto}`;
+            }
+        }
+
+        if (videoId) {
+            return listId
+                ? `https://youtube.com{videoId}?list=${listId}`
+                : `https://youtube.com{videoId}`;
+        }
+
+        if (listId) {
+            return `https://youtube.com{listId}`;
+        }
+
+        if (u.pathname.startsWith("/shorts/")) {
+            const shortId = u.pathname.split("/")[2];
+            if (shortId) return `https://youtube.com{shortId}`;
+        }
+    } catch {
+        return limpo;
+    }
+
+    return limpo;
+}
+
 function gerarSlugObra(titulo) {
     return normalizarTextoBusca(titulo)
         .replace(/[^a-z0-9]+/g, "-")
@@ -181,7 +221,6 @@ function configurarBotaoCurtir(btn, tituloObra) {
 
     atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
 
-    // Busca contagem global atual na nuvem (sem incrementar)
     fetch(`https://counterapi.dev{slug}`)
         .then(r => (r.ok ? r.json() : null))
         .then(data => {
@@ -457,8 +496,9 @@ function renderizarRadio(radio) {
     const aviso = document.getElementById("aviso-player-pendente");
     const gridFaixas = document.getElementById("lista-faixas-radio");
 
-    if (radio.playlist_embed && boxPlayer && iframe) {
-        iframe.src = radio.playlist_embed;
+    const embedUrl = normalizarEmbedYoutube(radio.playlist_embed);
+    if (embedUrl && boxPlayer && iframe) {
+        iframe.src = embedUrl;
         boxPlayer.classList.remove("oculto");
         if (aviso) aviso.classList.add("oculto");
     }
