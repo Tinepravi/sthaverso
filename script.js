@@ -135,6 +135,97 @@ function normalizarTextoBusca(str) {
         .replace(/[\u0300-\u036f]/g, "");
 }
 
+function gerarSlugObra(titulo) {
+    return normalizarTextoBusca(titulo)
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "") || "obra-sthaverso";
+}
+
+function obterCurtidasLocais() {
+    try {
+        return JSON.parse(localStorage.getItem("sthaverso_curtidas") || "{}");
+    } catch {
+        return {};
+    }
+}
+
+function salvarCurtidaLocal(slug, curtido) {
+    try {
+        const mapa = obterCurtidasLocais();
+        if (curtido) {
+            mapa[slug] = true;
+        } else {
+            delete mapa[slug];
+        }
+        localStorage.setItem("sthaverso_curtidas", JSON.stringify(mapa));
+    } catch {
+        // Ignora caso localStorage esteja bloqueado
+    }
+}
+
+function configurarBotaoCurtir(btn, tituloObra) {
+    const slug = gerarSlugObra(tituloObra);
+    const iconeEl = btn.querySelector(".coracao-icone");
+    const contadorEl = btn.querySelector(".curtidas-contagem");
+    const curtidasLocais = obterCurtidasLocais();
+    let jaCurtiu = Boolean(curtidasLocais[slug]);
+
+    const atualizarVisual = (curtido, total) => {
+        btn.classList.toggle("curtido", curtido);
+        iconeEl.textContent = curtido ? "♥" : "♡";
+        btn.setAttribute("aria-pressed", curtido ? "true" : "false");
+        if (typeof total === "number" && !Number.isNaN(total)) {
+            contadorEl.textContent = total;
+        }
+    };
+
+    atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
+
+    // Busca contagem global atual na nuvem (sem incrementar)
+    fetch(`https://counterapi.dev{slug}`)
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+            if (data && typeof data.count === "number") {
+                const minimo = jaCurtiu ? Math.max(1, data.count) : data.count;
+                atualizarVisual(jaCurtiu, minimo);
+            }
+        })
+        .catch(() => {});
+
+    btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const atual = parseInt(contadorEl.textContent || "0", 10) || 0;
+
+        if (!jaCurtiu) {
+            jaCurtiu = true;
+            salvarCurtidaLocal(slug, true);
+            atualizarVisual(true, atual + 1);
+
+            fetch(`https://counterapi.dev{slug}/up`)
+                .then(r => (r.ok ? r.json() : null))
+                .then(data => {
+                    if (data && typeof data.count === "number") {
+                        atualizarVisual(true, Math.max(1, data.count));
+                    }
+                })
+                .catch(() => {});
+        } else {
+            jaCurtiu = false;
+            salvarCurtidaLocal(slug, false);
+            atualizarVisual(false, Math.max(0, atual - 1));
+
+            fetch(`https://counterapi.dev{slug}/down`)
+                .then(r => (r.ok ? r.json() : null))
+                .then(data => {
+                    if (data && typeof data.count === "number") {
+                        atualizarVisual(false, Math.max(0, data.count));
+                    }
+                })
+                .catch(() => {});
+        }
+    });
+}
+
 function encontrarObraPorTitulo(termo) {
     const alvo = normalizarTextoBusca(termo);
     const pool = [...todasObras, ...(universoExtra.obras_desenvolvimento || [])];
@@ -258,7 +349,13 @@ function renderizarObras(lista) {
             : "";
 
         card.innerHTML = `
-            <img src="${obra.capa_url || 'capas/padrao.jpg'}" alt="Capa de ${obra.titulo}" class="card-capa" style="cursor: pointer;">
+            <div class="capa-wrapper">
+                <img src="${obra.capa_url || 'capas/padrao.jpg'}" alt="Capa de ${obra.titulo}" class="card-capa" style="cursor: pointer;">
+                <button type="button" class="btn-curtir-capa" title="Curtir esta obra / capa" aria-label="Curtir ${obra.titulo}">
+                    <span class="coracao-icone">♡</span>
+                    <span class="curtidas-contagem">0</span>
+                </button>
+            </div>
             <div class="card-corpo">
                 <span class="card-saga">${obra.saga || obra.genero || 'Sthaverso'}</span>
                 <h2 class="card-titulo" style="cursor: pointer;">${obra.titulo}</h2>
@@ -272,6 +369,7 @@ function renderizarObras(lista) {
             </div>
         `;
 
+        configurarBotaoCurtir(card.querySelector(".btn-curtir-capa"), obra.titulo);
         card.querySelector(".card-capa").addEventListener("click", () => abrirDetalhesObra(obra));
         card.querySelector(".card-titulo").addEventListener("click", () => abrirDetalhesObra(obra));
         card.querySelector(".btn-detalhes").addEventListener("click", () => abrirDetalhesObra(obra));
@@ -299,7 +397,13 @@ function renderizarDesenvolvimento(lista) {
             : "";
 
         card.innerHTML = `
-            <img src="${obra.capa_url || 'capas/padrao.jpg'}" alt="Capa de ${obra.titulo}" class="card-capa" style="cursor: pointer;">
+            <div class="capa-wrapper">
+                <img src="${obra.capa_url || 'capas/padrao.jpg'}" alt="Capa de ${obra.titulo}" class="card-capa" style="cursor: pointer;">
+                <button type="button" class="btn-curtir-capa" title="Curtir esta obra em desenvolvimento" aria-label="Curtir ${obra.titulo}">
+                    <span class="coracao-icone">♡</span>
+                    <span class="curtidas-contagem">0</span>
+                </button>
+            </div>
             <div class="card-corpo">
                 <span class="badge-status">${obra.status || 'Em Desenvolvimento'}</span>
                 <span class="card-saga">${obra.saga || 'Sthaverso'}</span>
@@ -312,6 +416,7 @@ function renderizarDesenvolvimento(lista) {
             </div>
         `;
 
+        configurarBotaoCurtir(card.querySelector(".btn-curtir-capa"), obra.titulo);
         card.querySelector(".card-capa").addEventListener("click", () => abrirDetalhesObra(obra));
         card.querySelector(".card-titulo").addEventListener("click", () => abrirDetalhesObra(obra));
         card.querySelector(".btn-detalhes").addEventListener("click", () => abrirDetalhesObra(obra));

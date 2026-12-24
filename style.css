@@ -207,11 +207,61 @@ body {
     box-shadow: 0 12px 30px rgba(124, 58, 237, 0.2);
 }
 
+.capa-wrapper {
+    position: relative;
+    width: 100%;
+    background: #131126;
+}
+
 .card-capa {
     width: 100%;
     aspect-ratio: 2 / 3;
     object-fit: contain;
     background: #131126;
+    display: block;
+}
+
+/* Botão de Coração / Curtir na Capa */
+.btn-curtir-capa {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(9, 8, 18, 0.78);
+    backdrop-filter: blur(6px);
+    color: #f3f4f6;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 5;
+    transition: transform 0.18s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn-curtir-capa:hover {
+    transform: scale(1.08);
+    border-color: #f43f5e;
+}
+
+.btn-curtir-capa .coracao-icone {
+    font-size: 1.05rem;
+    line-height: 1;
+    color: #cbd5e1;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-curtir-capa.curtido {
+    border-color: rgba(244, 63, 94, 0.7);
+    background: rgba(36, 12, 28, 0.9);
+}
+
+.btn-curtir-capa.curtido .coracao-icone {
+    color: #f43f5e;
+    transform: scale(1.15);
 }
 
 .card-corpo {
