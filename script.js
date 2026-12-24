@@ -138,6 +138,7 @@ function normalizarTextoBusca(str) {
 function normalizarEmbedYoutube(url) {
     if (!url) return "";
     const limpo = url.trim();
+    const baseEmbed = "https://youtube.com";
     if (limpo.includes("/embed/")) return limpo;
 
     try {
@@ -149,24 +150,24 @@ function normalizarEmbedYoutube(url) {
             const idCurto = u.pathname.replace(/^\/+/, "").split("/")[0];
             if (idCurto) {
                 return listId
-                    ? `https://youtube.com{idCurto}?list=${listId}`
-                    : `https://youtube.com{idCurto}`;
+                    ? baseEmbed + idCurto + "?list=" + listId
+                    : baseEmbed + idCurto;
             }
         }
 
         if (videoId) {
             return listId
-                ? `https://youtube.com{videoId}?list=${listId}`
-                : `https://youtube.com{videoId}`;
+                ? baseEmbed + videoId + "?list=" + listId
+                : baseEmbed + videoId;
         }
 
         if (listId) {
-            return `https://youtube.com{listId}`;
+            return baseEmbed + "videoseries?list=" + listId;
         }
 
         if (u.pathname.startsWith("/shorts/")) {
             const shortId = u.pathname.split("/")[2];
-            if (shortId) return `https://youtube.com{shortId}`;
+            if (shortId) return baseEmbed + shortId;
         }
     } catch {
         return limpo;
@@ -205,6 +206,7 @@ function salvarCurtidaLocal(slug, curtido) {
 
 function configurarBotaoCurtir(btn, tituloObra) {
     const slug = gerarSlugObra(tituloObra);
+    const apiBase = "https://counterapi.dev" + slug;
     const iconeEl = btn.querySelector(".coracao-icone");
     const contadorEl = btn.querySelector(".curtidas-contagem");
     const curtidasLocais = obterCurtidasLocais();
@@ -221,7 +223,7 @@ function configurarBotaoCurtir(btn, tituloObra) {
 
     atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
 
-    fetch(`https://counterapi.dev{slug}`)
+    fetch(apiBase)
         .then(r => (r.ok ? r.json() : null))
         .then(data => {
             if (data && typeof data.count === "number") {
@@ -240,7 +242,7 @@ function configurarBotaoCurtir(btn, tituloObra) {
             salvarCurtidaLocal(slug, true);
             atualizarVisual(true, atual + 1);
 
-            fetch(`https://counterapi.dev{slug}/up`)
+            fetch(apiBase + "/up")
                 .then(r => (r.ok ? r.json() : null))
                 .then(data => {
                     if (data && typeof data.count === "number") {
@@ -253,7 +255,7 @@ function configurarBotaoCurtir(btn, tituloObra) {
             salvarCurtidaLocal(slug, false);
             atualizarVisual(false, Math.max(0, atual - 1));
 
-            fetch(`https://counterapi.dev{slug}/down`)
+            fetch(apiBase + "/down")
                 .then(r => (r.ok ? r.json() : null))
                 .then(data => {
                     if (data && typeof data.count === "number") {
