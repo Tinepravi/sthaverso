@@ -6,6 +6,65 @@ let universoExtra = {
     radio: { playlist_embed: "", playlist_url: "", faixas: [] }
 };
 
+const TRILHAS_LEITURA = [
+    {
+        tag: "Trilha 01 • Porta de Entrada Recomendada",
+        titulo: "O Arco de Aldinizia & a Queda de Juarópolis",
+        descricao: "Ideal para quem está chegando agora ao Sthaverso. Acompanha a trajetória de Aldinizia desde a infância até se tornar uma das figuras mais perigosas do universo.",
+        passos: [
+            {
+                etapa: "Passo 1 • O Começo Ideal",
+                buscaTitulo: "Paradoxo do 100%",
+                tituloFallback: "Paradoxo do 100% — O Reator de Fluxo",
+                papel: "Apresenta Aldinizia ainda criança e estabelece os fundamentos científicos e filosóficos do Paradoxo."
+            },
+            {
+                etapa: "Passo 2 • A Ascensão da Vilã",
+                buscaTitulo: "Máscara de Aldinizia",
+                tituloFallback: "A Máscara de Aldinizia",
+                papel: "O livro de apresentação definitiva de Aldinizia e sua transformação como grande antagonista."
+            },
+            {
+                etapa: "Passo 3 • O Clímax em Juarópolis",
+                buscaTitulo: "Gatos e a Superlua",
+                tituloFallback: "Gatos e a Superlua",
+                papel: "Manipulada por Krauss, Aldinizia desencadeia a devastação sobre Juarópolis."
+            }
+        ]
+    },
+    {
+        tag: "Trilha 02 • Espionagem, Sistema & Conspiração",
+        titulo: "Prólogo & Trilogia Sociedade Secreta",
+        descricao: "Uma sequência fechada sobre bastidores ocultos, controle de informação e as raízes da organização — com uma porta de entrada própria antes do primeiro volume.",
+        passos: [
+            {
+                etapa: "Porta de Entrada • Prólogo",
+                buscaTitulo: "Codificação Secreta",
+                tituloFallback: "Codificação Secreta",
+                papel: "Funciona como a chave de entrada para entender os códigos e o terreno da Trilogia Sociedade Secreta."
+            },
+            {
+                etapa: "Livro 1 • Trilogia Sociedade Secreta",
+                buscaTitulo: "A Entrega",
+                tituloFallback: "A Entrega",
+                papel: "Primeiro volume oficial da trilogia, dando início à engrenagem da Sociedade Secreta."
+            },
+            {
+                etapa: "Livro 2 • Trilogia Sociedade Secreta",
+                buscaTitulo: "Menina do Servidor",
+                tituloFallback: "A Menina do Servidor",
+                papel: "Segundo volume da trilogia, aprofundando os segredos digitais e humanos do sistema."
+            },
+            {
+                etapa: "Livro 3 • Trilogia Sociedade Secreta",
+                buscaTitulo: "A Origem",
+                tituloFallback: "A Origem",
+                papel: "Encerramento da trilogia revelando a fundação e o verdadeiro custo por trás de tudo."
+            }
+        ]
+    }
+];
+
 document.addEventListener("DOMContentLoaded", async () => {
     configurarAbas();
     await carregarDados();
@@ -58,6 +117,7 @@ async function carregarDados() {
 
         gerarFiltrosSaga();
         renderizarObras(todasObras);
+        renderizarGuiaLeitura();
         renderizarDesenvolvimento(universoExtra.obras_desenvolvimento || []);
         renderizarMotivacoes(universoExtra.motivacoes || []);
         renderizarRadio(universoExtra.radio || {});
@@ -66,6 +126,86 @@ async function carregarDados() {
         document.getElementById("vitrine-obras").innerHTML =
             "<p>Execute o script Python ou rode via servidor local para visualizar o catálogo.</p>";
     }
+}
+
+function normalizarTextoBusca(str) {
+    return (str || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+}
+
+function encontrarObraPorTitulo(termo) {
+    const alvo = normalizarTextoBusca(termo);
+    const pool = [...todasObras, ...(universoExtra.obras_desenvolvimento || [])];
+    return pool.find(o => normalizarTextoBusca(o.titulo).includes(alvo)) || null;
+}
+
+function renderizarGuiaLeitura() {
+    const container = document.getElementById("container-trilhas-leitura");
+    if (!container) return;
+    container.innerHTML = "";
+
+    TRILHAS_LEITURA.forEach(trilha => {
+        const bloco = document.createElement("section");
+        bloco.className = "bloco-trilha";
+
+        const header = document.createElement("div");
+        header.className = "trilha-header";
+        header.innerHTML = `
+            <span class="trilha-tag">${trilha.tag}</span>
+            <h3>${trilha.titulo}</h3>
+            <p>${trilha.descricao}</p>
+        `;
+        bloco.appendChild(header);
+
+        const gridPassos = document.createElement("div");
+        gridPassos.className = "trilha-passos";
+
+        trilha.passos.forEach(passo => {
+            const obraReal = encontrarObraPorTitulo(passo.buscaTitulo);
+            const tituloExibir = obraReal ? obraReal.titulo : passo.tituloFallback;
+            const capaExibir = obraReal && obraReal.capa_url ? obraReal.capa_url : "capas/padrao.jpg";
+
+            const card = document.createElement("article");
+            card.className = "card-passo";
+
+            const btnVenda = obraReal && obraReal.link_venda
+                ? `<a href="${obraReal.link_venda}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-comprar">Adquirir no Clube de Autores</a>`
+                : "";
+
+            const btnDetalhes = obraReal
+                ? `<button type="button" class="btn-acao btn-detalhes">Ver Sinopse Completa</button>`
+                : "";
+
+            card.innerHTML = `
+                <div class="passo-topo">
+                    <img src="${capaExibir}" alt="Capa de ${tituloExibir}" class="passo-capa">
+                    <div class="passo-meta">
+                        <span class="passo-badge">${passo.etapa}</span>
+                        <h4 class="passo-titulo">${tituloExibir}</h4>
+                    </div>
+                </div>
+                <p class="passo-papel">${passo.papel}</p>
+                <div class="card-acoes">
+                    ${btnDetalhes}
+                    ${btnVenda}
+                </div>
+            `;
+
+            if (obraReal) {
+                card.querySelector(".passo-capa").addEventListener("click", () => abrirDetalhesObra(obraReal));
+                card.querySelector(".passo-titulo").addEventListener("click", () => abrirDetalhesObra(obraReal));
+                const btnDet = card.querySelector(".btn-detalhes");
+                if (btnDet) btnDet.addEventListener("click", () => abrirDetalhesObra(obraReal));
+            }
+
+            gridPassos.appendChild(card);
+        });
+
+        bloco.appendChild(gridPassos);
+        container.appendChild(bloco);
+    });
 }
 
 function gerarFiltrosSaga() {

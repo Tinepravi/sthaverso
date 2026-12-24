@@ -10,11 +10,12 @@
     <header class="hero">
         <div class="container">
             <h1>STHAVERSO</h1>
-            <p>Universo Literário Interconectado • Obras, Lore & Trilhas Sonoras</p>
+            <p>Universo Literário Interconectado • Obras, Lore &amp; Trilhas Sonoras</p>
 
             <!-- Navegação Principal por Abas -->
             <nav class="nav-abas" aria-label="Seções do Sthaverso">
                 <button type="button" class="aba-btn ativo" data-aba="aba-catalogo">Catálogo &amp; Lore</button>
+                <button type="button" class="aba-btn" data-aba="aba-leitura">Guia de Leitura</button>
                 <button type="button" class="aba-btn" data-aba="aba-desenvolvimento">Em Desenvolvimento</button>
                 <button type="button" class="aba-btn" data-aba="aba-autor">Sobre o Autor &amp; Bastidores</button>
                 <button type="button" class="aba-btn" data-aba="aba-radio">Rádio Sthaverso</button>
@@ -42,7 +43,19 @@
             <div id="vitrine-obras" class="grid-obras"></div>
         </section>
 
-        <!-- ABA 2: OBRAS EM DESENVOLVIMENTO -->
+        <!-- ABA 2: GUIA DE ORDEM DE LEITURA -->
+        <section id="aba-leitura" class="painel-aba oculto">
+            <div class="secao-cabecalho">
+                <h2>Guia de Ordem de Leitura — Por Onde Começar?</h2>
+                <p>
+                    <strong>Todos os livros do Sthaverso foram escritos como obras independentes</strong> — você pode começar por qualquer título que chamar sua atenção. Mas, se quiser acompanhar a evolução das conexões desde a raiz, siga as trilhas recomendadas pelo autor:
+                </p>
+            </div>
+
+            <div id="container-trilhas-leitura" class="trilhas-wrapper"></div>
+        </section>
+
+        <!-- ABA 3: OBRAS EM DESENVOLVIMENTO -->
         <section id="aba-desenvolvimento" class="painel-aba oculto">
             <div class="secao-cabecalho">
                 <h2>Obras em Desenvolvimento</h2>
@@ -51,7 +64,7 @@
             <div id="vitrine-desenvolvimento" class="grid-obras"></div>
         </section>
 
-        <!-- ABA 3: SOBRE O AUTOR & BASTIDORES -->
+        <!-- ABA 4: SOBRE O AUTOR & BASTIDORES -->
         <section id="aba-autor" class="painel-aba oculto">
             <div class="secao-cabecalho">
                 <h2>Sobre o Autor &amp; Bastidores do Sthaverso</h2>
@@ -87,7 +100,7 @@
             <div id="lista-motivacoes" class="grid-motivacoes"></div>
         </section>
 
-        <!-- ABA 4: RÁDIO STHAVERSO (MATRIZ SONORA & MÚSICAS TEMÁTICAS) -->
+        <!-- ABA 5: RÁDIO STHAVERSO (MATRIZ SONORA & MÚSICAS TEMÁTICAS) -->
         <section id="aba-radio" class="painel-aba oculto">
             <div class="secao-cabecalho">
                 <h2>Rádio Sthaverso — Matriz Sonora &amp; Temas</h2>
