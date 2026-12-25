@@ -167,7 +167,11 @@ function normalizarTextoBusca(str) {
 
 function normalizarEmbedYoutube(url) {
     if (!url) return "";
-    const limpo = url.trim();
+    let limpo = url.trim();
+
+    // Corrige caso o JSON atual já tenha sido exportado com o bug "youtube.comID"
+    limpo = limpo.replace(/^https?:\/\/(www\.)?youtube\.com(?!\/)/i, "https://youtube.com");
+
     const baseEmbed = "https://youtube.com";
     if (limpo.includes("/embed/")) return limpo;
 
