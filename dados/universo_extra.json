@@ -14,6 +14,13 @@
   ],
   "motivacoes": [
     {
+      "id": "BK-001",
+      "titulo": "A MÁSCARA DE ALDINIZIA",
+      "saga": "Sthaverso",
+      "capa_url": "capas/BK-001.jpg",
+      "motivacao": "É uma vivência minha dentro de fábricas, onde realmente você não aparece só quando não está mas funcionando."
+    },
+    {
       "id": "BK-002",
       "titulo": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
       "saga": "Sthaverso",
@@ -145,6 +152,12 @@
         "tema": "Música temática oficial do livro PARADOXO DO 100%",
         "obra": "PARADOXO DO 100%",
         "link": "https://youtu.be/2UuHSMwDTdE"
+      },
+      {
+        "titulo": "Tema Oficial — SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+        "tema": "Música temática oficial do livro SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+        "obra": "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+        "link": "https://youtu.be/bFuj9h2nKxg"
       },
       {
         "titulo": "Tema Oficial — CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
