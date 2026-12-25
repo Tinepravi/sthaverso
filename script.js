@@ -1,5 +1,6 @@
 let todasObras = [];
 let baseLore = [];
+let giscusCarregado = false;
 let universoExtra = {
     obras_desenvolvimento: [],
     motivacoes: [],
@@ -72,6 +73,31 @@ document.addEventListener("DOMContentLoaded", async () => {
     configurarModal();
 });
 
+function carregarGiscusComunidade() {
+    if (giscusCarregado) return;
+    const container = document.getElementById("giscus-container");
+    if (!container) return;
+
+    const script = document.createElement("script");
+    script.src = "https://giscus.app";
+    script.setAttribute("data-repo", "Tinepravi/sthaverso");
+    script.setAttribute("data-repo-id", "R_kgDOWfLWZw");
+    script.setAttribute("data-category", "General");
+    script.setAttribute("data-category-id", "DIC_kwDOWfLWZ84DOOvW");
+    script.setAttribute("data-mapping", "pathname");
+    script.setAttribute("data-strict", "0");
+    script.setAttribute("data-reactions-enabled", "1");
+    script.setAttribute("data-emit-metadata", "0");
+    script.setAttribute("data-input-position", "bottom");
+    script.setAttribute("data-theme", "purple_dark");
+    script.setAttribute("data-lang", "pt");
+    script.setAttribute("crossorigin", "anonymous");
+    script.async = true;
+
+    container.appendChild(script);
+    giscusCarregado = true;
+}
+
 function configurarAbas() {
     const botoes = document.querySelectorAll(".aba-btn");
     const paineis = document.querySelectorAll(".painel-aba");
@@ -87,6 +113,10 @@ function configurarAbas() {
             const painelAlvo = document.getElementById(alvoId);
             if (painelAlvo) {
                 painelAlvo.classList.remove("oculto");
+            }
+
+            if (alvoId === "aba-comunidade") {
+                carregarGiscusComunidade();
             }
 
             if (blocoBusca) {
@@ -138,7 +168,7 @@ function normalizarTextoBusca(str) {
 function normalizarEmbedYoutube(url) {
     if (!url) return "";
     const limpo = url.trim();
-    const baseEmbed = "https://www.youtube.com" + "/embed/";
+    const baseEmbed = "https://youtube.com";
     if (limpo.includes("/embed/")) return limpo;
 
     try {
