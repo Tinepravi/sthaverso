@@ -79,7 +79,7 @@ function carregarGiscusComunidade() {
     if (!container) return;
 
     const script = document.createElement("script");
-    script.src = "https://giscus.app";
+    script.src = "https://giscus.app" + "/client.js";
     script.setAttribute("data-repo", "Tinepravi/sthaverso");
     script.setAttribute("data-repo-id", "R_kgDOWfLWZw");
     script.setAttribute("data-category", "General");
