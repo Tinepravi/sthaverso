@@ -548,11 +548,17 @@ function renderizarRadio(radio) {
     const aviso = document.getElementById("aviso-player-pendente");
     const gridFaixas = document.getElementById("lista-faixas-radio");
 
-    const embedUrl = normalizarEmbedYoutube(radio.playlist_embed);
-    if (embedUrl && boxPlayer && iframe) {
-        iframe.src = embedUrl;
+    const tocarNoPlayer = (urlYoutube) => {
+        const embed = normalizarEmbedYoutube(urlYoutube);
+        if (!embed || !boxPlayer || !iframe) return false;
+        iframe.src = embed;
         boxPlayer.classList.remove("oculto");
         if (aviso) aviso.classList.add("oculto");
+        return true;
+    };
+
+    if (radio.playlist_embed || radio.playlist_url) {
+        tocarNoPlayer(radio.playlist_embed || radio.playlist_url);
     }
 
     if (!gridFaixas) return;
@@ -563,9 +569,20 @@ function renderizarRadio(radio) {
         const card = document.createElement("article");
         card.className = "card-faixa";
 
-        const btnOuvir = faixa.link
-            ? `<a href="${faixa.link}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-musica">Ouvir Faixa</a>`
-            : "";
+        const link = (faixa.link || "").trim();
+        const ehYoutube = /youtu(\.be|be\.com)/i.test(link);
+
+        let acoesHtml = "";
+        if (link && ehYoutube) {
+            acoesHtml = `
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button type="button" class="btn-acao btn-musica btn-tocar-faixa" style="flex: 1; cursor: pointer;">▶ Tocar no Player</button>
+                    <a href="${link}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-youtube" title="Abrir no YouTube">↗ YouTube</a>
+                </div>
+            `;
+        } else if (link) {
+            acoesHtml = `<a href="${link}" target="_blank" rel="noopener noreferrer" class="btn-acao btn-musica">Ouvir Faixa</a>`;
+        }
 
         card.innerHTML = `
             <div>
@@ -574,8 +591,18 @@ function renderizarRadio(radio) {
                 <p class="faixa-tema">${faixa.tema || ''}</p>
                 <p class="faixa-origem">${faixa.obra || 'Matriz Sonora Sthaverso'}</p>
             </div>
-            ${btnOuvir}
+            ${acoesHtml}
         `;
+
+        const btnTocar = card.querySelector(".btn-tocar-faixa");
+        if (btnTocar) {
+            btnTocar.addEventListener("click", () => {
+                if (tocarNoPlayer(link)) {
+                    boxPlayer.scrollIntoView({ behavior: "smooth", block: "center" });
+                }
+            });
+        }
+
         gridFaixas.appendChild(card);
     });
 }
