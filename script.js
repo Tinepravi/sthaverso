@@ -167,12 +167,12 @@ function normalizarTextoBusca(str) {
 
 function normalizarEmbedYoutube(url) {
     if (!url) return "";
+    const baseEmbed = "https://youtube.com" + "/embed/";
     let limpo = url.trim();
 
-    // Corrige caso o JSON atual já tenha sido exportado com o bug "youtube.comID"
-    limpo = limpo.replace(/^https?:\/\/(www\.)?youtube\.com(?!\/)/i, "https://youtube.com");
+    // Corrige automaticamente se o JSON antigo ainda tiver "youtube.comvideoseries" ou "youtube.comID"
+    limpo = limpo.replace(/^https?:\/\/(www\.)?youtube\.com(?!\/)/i, baseEmbed);
 
-    const baseEmbed = "https://youtube.com";
     if (limpo.includes("/embed/")) return limpo;
 
     try {
@@ -209,6 +209,7 @@ function normalizarEmbedYoutube(url) {
 
     return limpo;
 }
+
 
 function gerarSlugObra(titulo) {
     return normalizarTextoBusca(titulo)
