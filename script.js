@@ -403,6 +403,21 @@ function renderizarObras(lista) {
     const vitrine = document.getElementById("vitrine-obras");
     vitrine.innerHTML = "";
 
+    const btnTodas = document.querySelector('.filtro-btn[data-saga="todas"]');
+    if (btnTodas) {
+        btnTodas.textContent = `Todas as Obras (${todasObras.length})`;
+    }
+
+    let contadorEl = document.getElementById("contador-vitrine");
+    if (!contadorEl) {
+        contadorEl = document.createElement("p");
+        contadorEl.id = "contador-vitrine";
+        contadorEl.style.cssText = "text-align: center; color: #9ca3af; font-size: 0.9rem; margin: -12px 0 22px;";
+        vitrine.parentNode.insertBefore(contadorEl, vitrine);
+    }
+    const devCount = (universoExtra.obras_desenvolvimento || []).length;
+    contadorEl.textContent = `Exibindo ${lista.length} de ${todasObras.length} obras publicadas` + (devCount ? ` • ${devCount} em desenvolvimento` : "");
+
     lista.forEach(obra => {
         const card = document.createElement("article");
         card.className = "card-obra";
