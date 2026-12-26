@@ -242,7 +242,7 @@ function salvarCurtidaLocal(slug, curtido) {
 function configurarBotaoCurtir(btn, tituloObra) {
     const slug = gerarSlugObra(tituloObra);
     const namespace = "sthaverso-tiago-pinheiro";
-    const apiBase = `https://counterapi.dev{namespace}/${slug}`;
+    const apiBase = "https://counterapi.dev" + "/v1/" + namespace + "/" + slug;
     const iconeEl = btn.querySelector(".coracao-icone");
     const contadorEl = btn.querySelector(".curtidas-contagem");
     const curtidasLocais = obterCurtidasLocais();
