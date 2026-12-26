@@ -242,7 +242,7 @@ function salvarCurtidaLocal(slug, curtido) {
 function configurarBotaoCurtir(btn, tituloObra) {
     const slug = gerarSlugObra(tituloObra);
     const namespace = "sthaverso-tiago-pinheiro";
-    const apiBase = "https://counterapi.dev" + "/v1/" + namespace + "/" + slug;
+    const apiBase = "https://api." + "counterapi.dev/v1/" + namespace + "/" + slug;
     const iconeEl = btn.querySelector(".coracao-icone");
     const contadorEl = btn.querySelector(".curtidas-contagem");
     const curtidasLocais = obterCurtidasLocais();
@@ -259,47 +259,34 @@ function configurarBotaoCurtir(btn, tituloObra) {
 
     atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
 
-    fetch(apiBase)
+    // Consulta o total real no servidor global
+    fetch(apiBase + "/")
         .then(r => (r.ok ? r.json() : null))
         .then(data => {
             if (data && typeof data.count === "number") {
-                const minimo = jaCurtiu ? Math.max(1, data.count) : data.count;
-                atualizarVisual(jaCurtiu, minimo);
+                atualizarVisual(jaCurtiu, data.count);
             }
         })
         .catch(() => {});
 
     btn.addEventListener("click", (e) => {
         e.stopPropagation();
+        if (jaCurtiu) return; // Evita clique duplicado da mesma pessoa
+
         const atual = parseInt(contadorEl.textContent || "0", 10) || 0;
+        jaCurtiu = true;
+        salvarCurtidaLocal(slug, true);
+        atualizarVisual(true, atual + 1);
 
-        if (!jaCurtiu) {
-            jaCurtiu = true;
-            salvarCurtidaLocal(slug, true);
-            atualizarVisual(true, atual + 1);
-
-            fetch(apiBase + "/up")
-                .then(r => (r.ok ? r.json() : null))
-                .then(data => {
-                    if (data && typeof data.count === "number") {
-                        atualizarVisual(true, Math.max(1, data.count));
-                    }
-                })
-                .catch(() => {});
-        } else {
-            jaCurtiu = false;
-            salvarCurtidaLocal(slug, false);
-            atualizarVisual(false, Math.max(0, atual - 1));
-
-            fetch(apiBase + "/down")
-                .then(r => (r.ok ? r.json() : null))
-                .then(data => {
-                    if (data && typeof data.count === "number") {
-                        atualizarVisual(false, Math.max(0, data.count));
-                    }
-                })
-                .catch(() => {});
-        }
+        // Registra +1 no servidor global
+        fetch(apiBase + "/up")
+            .then(r => (r.ok ? r.json() : null))
+            .then(data => {
+                if (data && typeof data.count === "number") {
+                    atualizarVisual(true, data.count);
+                }
+            })
+            .catch(() => {});
     });
 }
 
