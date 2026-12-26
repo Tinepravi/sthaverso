@@ -242,7 +242,7 @@ function salvarCurtidaLocal(slug, curtido) {
 function configurarBotaoCurtir(btn, tituloObra) {
     const slug = gerarSlugObra(tituloObra);
     const namespace = "sthaverso-tiago-pinheiro";
-    const apiBase = "https://api." + "counterapi.dev/v1/" + namespace + "/" + slug;
+    const baseUrl = "https://jasoncameron.dev";
     const iconeEl = btn.querySelector(".coracao-icone");
     const contadorEl = btn.querySelector(".curtidas-contagem");
     const curtidasLocais = obterCurtidasLocais();
@@ -259,36 +259,37 @@ function configurarBotaoCurtir(btn, tituloObra) {
 
     atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
 
-    // Consulta o total real no servidor global
-    fetch(apiBase + "/")
+    // 1. Consulta o total global no servidor
+    fetch(`${baseUrl}/get/${namespace}/${slug}`)
         .then(r => (r.ok ? r.json() : null))
         .then(data => {
-            if (data && typeof data.count === "number") {
-                atualizarVisual(jaCurtiu, data.count);
+            if (data && typeof data.value === "number") {
+                atualizarVisual(jaCurtiu, data.value);
             }
         })
         .catch(() => {});
 
+    // 2. Incrementa +1 no servidor global ao clicar
     btn.addEventListener("click", (e) => {
         e.stopPropagation();
-        if (jaCurtiu) return; // Evita clique duplicado da mesma pessoa
+        if (jaCurtiu) return;
 
         const atual = parseInt(contadorEl.textContent || "0", 10) || 0;
         jaCurtiu = true;
         salvarCurtidaLocal(slug, true);
         atualizarVisual(true, atual + 1);
 
-        // Registra +1 no servidor global
-        fetch(apiBase + "/up")
+        fetch(`${baseUrl}/hit/${namespace}/${slug}`)
             .then(r => (r.ok ? r.json() : null))
             .then(data => {
-                if (data && typeof data.count === "number") {
-                    atualizarVisual(true, data.count);
+                if (data && typeof data.value === "number") {
+                    atualizarVisual(true, data.value);
                 }
             })
             .catch(() => {});
     });
 }
+
 
 function encontrarObraPorTitulo(termo) {
     const alvo = normalizarTextoBusca(termo);
