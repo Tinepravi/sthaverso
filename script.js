@@ -242,7 +242,7 @@ function salvarCurtidaLocal(slug, curtido) {
 function configurarBotaoCurtir(btn, tituloObra) {
     const slug = gerarSlugObra(tituloObra);
     const namespace = "sthaverso-tiago-pinheiro";
-    const baseUrl = "https://jasoncameron.dev";
+    const baseUrl = "https://abacus." + "jasoncameron.dev";
     const iconeEl = btn.querySelector(".coracao-icone");
     const contadorEl = btn.querySelector(".curtidas-contagem");
     const curtidasLocais = obterCurtidasLocais();
@@ -253,13 +253,13 @@ function configurarBotaoCurtir(btn, tituloObra) {
         iconeEl.textContent = curtido ? "♥" : "♡";
         btn.setAttribute("aria-pressed", curtido ? "true" : "false");
         if (typeof total === "number" && !Number.isNaN(total)) {
-            contadorEl.textContent = total;
+            contadorEl.textContent = Math.max(0, total);
         }
     };
 
     atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
 
-    // 1. Consulta o total global no servidor
+    // 1. Consulta a contagem global atual
     fetch(`${baseUrl}/get/${namespace}/${slug}`)
         .then(r => (r.ok ? r.json() : null))
         .then(data => {
@@ -269,26 +269,41 @@ function configurarBotaoCurtir(btn, tituloObra) {
         })
         .catch(() => {});
 
-    // 2. Incrementa +1 no servidor global ao clicar
+    // 2. Alterna entre Curtir (+1) e Descurtir (-1) no servidor global
     btn.addEventListener("click", (e) => {
         e.stopPropagation();
-        if (jaCurtiu) return;
-
         const atual = parseInt(contadorEl.textContent || "0", 10) || 0;
-        jaCurtiu = true;
-        salvarCurtidaLocal(slug, true);
-        atualizarVisual(true, atual + 1);
 
-        fetch(`${baseUrl}/hit/${namespace}/${slug}`)
-            .then(r => (r.ok ? r.json() : null))
-            .then(data => {
-                if (data && typeof data.value === "number") {
-                    atualizarVisual(true, data.value);
-                }
-            })
-            .catch(() => {});
+        if (!jaCurtiu) {
+            jaCurtiu = true;
+            salvarCurtidaLocal(slug, true);
+            atualizarVisual(true, atual + 1);
+
+            fetch(`${baseUrl}/hit/${namespace}/${slug}`)
+                .then(r => (r.ok ? r.json() : null))
+                .then(data => {
+                    if (data && typeof data.value === "number") {
+                        atualizarVisual(true, data.value);
+                    }
+                })
+                .catch(() => {});
+        } else {
+            jaCurtiu = false;
+            salvarCurtidaLocal(slug, false);
+            atualizarVisual(false, Math.max(0, atual - 1));
+
+            fetch(`${baseUrl}/update/${namespace}/${slug}?amount=-1`)
+                .then(r => (r.ok ? r.json() : null))
+                .then(data => {
+                    if (data && typeof data.value === "number") {
+                        atualizarVisual(false, data.value);
+                    }
+                })
+                .catch(() => {});
+        }
     });
 }
+
 
 
 function encontrarObraPorTitulo(termo) {
