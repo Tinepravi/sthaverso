@@ -141,31 +141,10 @@
           "papel": "Resistência Sthal"
         },
         {
-          "etapa": "15º Passo • Início da Trilogia",
-          "buscaTitulo": "O ÚLTIMO METRO",
-          "tituloFallback": "O ÚLTIMO METRO",
-          "capaFallback": "capas/BK-020.jpg",
-          "papel": "Início da Trilogia"
-        },
-        {
           "etapa": "16º Passo • Início da Trilogia",
           "buscaTitulo": "O SILÊNCIO BRANCO",
           "tituloFallback": "O SILÊNCIO BRANCO",
           "capaFallback": "capas/BK-021.jpg",
-          "papel": "Início da Trilogia"
-        },
-        {
-          "etapa": "17º Passo • Resistência Sthal",
-          "buscaTitulo": "AMANCIA A MANCA",
-          "tituloFallback": "AMANCIA A MANCA",
-          "capaFallback": "capas/BK-004.jpg",
-          "papel": "Resistência Sthal"
-        },
-        {
-          "etapa": "18º Passo • Início da Trilogia",
-          "buscaTitulo": "O FAROL E A CANÇÃO",
-          "tituloFallback": "O FAROL E A CANÇÃO",
-          "capaFallback": "capas/BK-012.jpg",
           "papel": "Início da Trilogia"
         }
       ]
