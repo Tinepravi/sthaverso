@@ -72,14 +72,6 @@
     ]
   },
   {
-    "nome": "1ª Delegacia",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
     "nome": "A De Arame",
     "tipo": "Personagem",
     "descricao": "cabelos desgrenhados",
@@ -121,22 +113,6 @@
     ]
   },
   {
-    "nome": "Aeroporto Hugo Menezes",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Aethelgard",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
     "nome": "Aethéris",
     "tipo": "Personagem",
     "descricao": "não especificada",
@@ -147,30 +123,11 @@
     ]
   },
   {
-    "nome": "Afogados da Ingazeira",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
     "nome": "Agente",
     "tipo": "Personagem",
     "descricao": "Terno preto, postura impecável",
     "obras": [
       "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Albuquerque",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
     ]
   },
   {
@@ -236,11 +193,9 @@
   {
     "nome": "Amancia",
     "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Amancia a Manca. Protagonista resiliente de Sossego do Sal que descobre a Porta Dourada e deixa registros cruciais sobre a verdadeira natureza do sistema Sthal.",
+    "descricao": "Conhecido(a) como Manca. protagonista",
     "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO"
+      "AMANCIA A MANCA"
     ]
   },
   {
@@ -320,14 +275,6 @@
     ]
   },
   {
-    "nome": "Arcoverde",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
     "nome": "Ari",
     "tipo": "Personagem",
     "descricao": "Rosto sereno, pele preservada, mãos normais, sem sinais de lesão ou alteração",
@@ -364,15 +311,7 @@
     ]
   },
   {
-    "nome": "Atlântico",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Açude do Baião",
+    "nome": "Arquivo Municipal de Maracanaú",
     "tipo": "Local",
     "descricao": "",
     "obras": [
@@ -393,22 +332,6 @@
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "BR-232",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Barra da Lagoa",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
     ]
   },
   {
@@ -438,30 +361,9 @@
     ]
   },
   {
-    "nome": "Beira-Mar",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
     "nome": "Beto",
     "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Manca. Personagem ligado diretamente aos diários e descobertas de Amancia em Sossego do Sal, confrontando as verdades ocultas do Sthaverso.",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Beto Feijó",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como o homem que me atormentou a vida inteira. careca, barrigudo, camisa xadrez aberta no peito",
+    "descricao": "Conhecido(a) como bobó. deuteragonista",
     "obras": [
       "AMANCIA A MANCA"
     ]
@@ -476,18 +378,10 @@
   },
   {
     "nome": "Bituco",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Bituco.",
+    "tipo": "Animal",
+    "descricao": "Conhecido(a) como vira-lata mal-agradecido.",
     "obras": [
       "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Boa Viagem",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
     ]
   },
   {
@@ -528,14 +422,6 @@
     ]
   },
   {
-    "nome": "Brasília",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
     "nome": "Brejo Seco",
     "tipo": "Local",
     "descricao": "",
@@ -549,14 +435,6 @@
     "descricao": "",
     "obras": [
       "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Bruce Lee",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
   {
@@ -608,14 +486,6 @@
     ]
   },
   {
-    "nome": "Canto do Cais",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
     "nome": "Capitã",
     "tipo": "Personagem",
     "descricao": "Rosto iluminado pela luz da manhã, com um sorriso que, em momentos específicos, é descrito como tímido e quase envergonhado.",
@@ -641,22 +511,6 @@
     ]
   },
   {
-    "nome": "Caruaru",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Castelão",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
     "nome": "Cavaleiro",
     "tipo": "Fundida",
     "descricao": "Conhecido(a) como Cavaleiro da Lua. deuteragonista",
@@ -673,14 +527,6 @@
     ]
   },
   {
-    "nome": "Ceará",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O SILÊNCIO BRANCO"
-    ]
-  },
-  {
     "nome": "Cecília",
     "tipo": "Personagem",
     "descricao": "Conhecido(a) como Céci. Protagonista de Paradoxo do 100% — O Reator de Fluxo, a primeira humana a compreender e utilizar conscientemente uma Fenda deixada pelos Precursores.",
@@ -689,17 +535,9 @@
     ]
   },
   {
-    "nome": "Cecília Maria",
-    "tipo": "Personagem",
-    "descricao": "Não especificada",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
     "nome": "Cecília Maria Prudente",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "Não especificada",
     "obras": [
       "PARADOXO DO 100%"
     ]
@@ -710,14 +548,6 @@
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Cerco",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
     ]
   },
   {
@@ -779,35 +609,11 @@
     ]
   },
   {
-    "nome": "Congresso",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Corredor 00",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
-    ]
-  },
-  {
     "nome": "Costa",
     "tipo": "Personagem",
     "descricao": "com olhos que refletem preocupação e desespero",
     "obras": [
       "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Cruzeiro",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -821,7 +627,7 @@
   {
     "nome": "Cícero",
     "tipo": "Personagem",
-    "descricao": "encostado no poste, com um sorriso que derretia manteiga",
+    "descricao": "",
     "obras": [
       "AMANCIA A MANCA"
     ]
@@ -832,22 +638,6 @@
     "descricao": "",
     "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Despertar",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Docas do Inferno",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
@@ -867,19 +657,10 @@
     ]
   },
   {
-    "nome": "Dona Ritinha",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
     "nome": "Dona Zefa",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "A SIMULAÇÃO DO MEDO",
       "AMANCIA A MANCA"
     ]
   },
@@ -911,14 +692,6 @@
     ]
   },
   {
-    "nome": "Drakv_orn",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
     "nome": "DÉDALO",
     "tipo": "Personagem",
     "descricao": "",
@@ -944,14 +717,6 @@
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
       "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Eduardo Costa",
-    "tipo": "Personagem",
-    "descricao": "cabelo grisalho rente à cabeça, olhos castanhos",
-    "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
     ]
   },
   {
@@ -1055,24 +820,6 @@
     ]
   },
   {
-    "nome": "Fortaleza",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Foz do Iguaçu",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A UNIÃO DE REINOS"
-    ]
-  },
-  {
     "nome": "Gabriel",
     "tipo": "Personagem",
     "descricao": "Conhecido(a) como não mencionado. Jovem trabalhador recém-chegado a Paracataia que testemunha de perto os efeitos sombrios da Manda Bem e da Água Batizada na cidade.",
@@ -1088,14 +835,6 @@
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Gath",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
     ]
   },
   {
@@ -1127,17 +866,9 @@
   {
     "nome": "Geraldo",
     "tipo": "Personagem",
-    "descricao": "",
+    "descricao": "Conhecido(a) como capeta em forma de menino.",
     "obras": [
       "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Gomes",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
     ]
   },
   {
@@ -1154,30 +885,6 @@
     "descricao": "",
     "obras": [
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Guerra do Vietnã",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Guimarães Rosa",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
-    ]
-  },
-  {
-    "nome": "Gênesis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
     ]
   },
   {
@@ -1220,14 +927,6 @@
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Helena Vasques",
-    "tipo": "Personagem",
-    "descricao": "Cabelos castanhos presos em um coque, jaleco branco sobre calça cáqui, mãos enluvadas.",
-    "obras": [
-      "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
     ]
   },
   {
@@ -1351,14 +1050,6 @@
     ]
   },
   {
-    "nome": "Jalapão",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
     "nome": "Japão",
     "tipo": "Local",
     "descricao": "",
@@ -1388,22 +1079,6 @@
     ]
   },
   {
-    "nome": "Jornal Nacional",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "José Neto",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "João",
     "tipo": "Fundida",
     "descricao": "Conhecido(a) como Não mencionado. deuteragonista",
@@ -1412,11 +1087,11 @@
     ]
   },
   {
-    "nome": "João Cabral",
+    "nome": "João",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
-      "DRAKVORN: O RETORNO DE DRAK"
+      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1459,14 +1134,6 @@
     ]
   },
   {
-    "nome": "Kaelis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
     "nome": "Krauss",
     "tipo": "Fundida",
     "descricao": "não especificada no texto",
@@ -1485,14 +1152,6 @@
     "obras": [
       "A SIMULAÇÃO DO MEDO",
       "A UNIÃO DE REINOS"
-    ]
-  },
-  {
-    "nome": "Leblon",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
     ]
   },
   {
@@ -1534,14 +1193,6 @@
     "descricao": "",
     "obras": [
       "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ"
-    ]
-  },
-  {
-    "nome": "Lourdes",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1605,14 +1256,6 @@
     ]
   },
   {
-    "nome": "Manca",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Manha",
     "tipo": "Personagem",
     "descricao": "Com patinha quebrada, está deitado com pata levantada e olho aberto",
@@ -1628,6 +1271,14 @@
       "A SIMULAÇÃO DO MEDO",
       "AMANCIA A MANCA",
       "O FAROL E A CANÇÃO"
+    ]
+  },
+  {
+    "nome": "Maracanaú",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1707,14 +1358,6 @@
     ]
   },
   {
-    "nome": "Mercado Central",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Mimoso",
     "tipo": "Animal",
     "descricao": "",
@@ -1780,22 +1423,6 @@
     ]
   },
   {
-    "nome": "Neuquén",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "Nevada",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
-    ]
-  },
-  {
     "nome": "Nicole",
     "tipo": "Personagem",
     "descricao": "Protagonista de O Farol e a Canção que atravessa a Porta Dourada em Sossego do Sal, conectando seu destino aos segredos deixados por Amancia.",
@@ -1805,7 +1432,7 @@
     ]
   },
   {
-    "nome": "Nossa Senhora",
+    "nome": "Nonato",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
@@ -1822,36 +1449,11 @@
     ]
   },
   {
-    "nome": "Nárnia",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Nível Quatro",
     "tipo": "Local",
     "descricao": "",
     "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Nível Três",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "O Farol",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O FAROL E A CANÇÃO",
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
@@ -1897,14 +1499,6 @@
     ]
   },
   {
-    "nome": "Orin",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
     "nome": "Ossada",
     "tipo": "Personagem",
     "descricao": "Postura rígida",
@@ -1918,22 +1512,6 @@
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "PE-270",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "DRAKVORN E O CORAÇÃO DE FERRO"
-    ]
-  },
-  {
-    "nome": "Pacatuba",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
@@ -1998,27 +1576,11 @@
     ]
   },
   {
-    "nome": "Petrópolis",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
     "nome": "Pindorama",
     "tipo": "Local",
     "descricao": "",
     "obras": [
       "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
-    ]
-  },
-  {
-    "nome": "Pirulito",
-    "tipo": "Personagem",
-    "descricao": "só tinha cabeça",
-    "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
     ]
   },
   {
@@ -2081,7 +1643,7 @@
   },
   {
     "nome": "Precursores",
-    "tipo": "Civilização",
+    "tipo": "Conceito",
     "descricao": "Civilização anterior à humanidade e à própria lógica Sthal que construiu estruturas primordiais como a Marca Pesada e deixou as Fendas no sistema.",
     "obras": [
       "A SIMULAÇÃO DO MEDO"
@@ -2093,15 +1655,6 @@
     "descricao": "",
     "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Punta Arenas",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O SILÊNCIO BRANCO",
-      "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM"
     ]
   },
   {
@@ -2158,41 +1711,9 @@
     ]
   },
   {
-    "nome": "Rio Tavares",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Rio de Janeiro",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
-    ]
-  },
-  {
     "nome": "Risco",
     "tipo": "Personagem",
     "descricao": "não especificada",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "Rua da Matriz",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Rua das Acácias",
-    "tipo": "Local",
-    "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
@@ -2211,14 +1732,6 @@
     "descricao": "",
     "obras": [
       "O ÚLTIMO METRO"
-    ]
-  },
-  {
-    "nome": "SALA 51",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "PARADOXO DO 100%"
     ]
   },
   {
@@ -2321,16 +1834,6 @@
     ]
   },
   {
-    "nome": "Seu Nonato",
-    "tipo": "Fundida",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
     "nome": "Seu Raimundo",
     "tipo": "Personagem",
     "descricao": "Conhecido(a) como Seu Raimundo.",
@@ -2350,19 +1853,19 @@
     ]
   },
   {
+    "nome": "Seu Zé de Assis",
+    "tipo": "Personagem",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
     "nome": "Sibiti",
     "tipo": "Fundida",
     "descricao": "não informado",
     "obras": [
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Siv",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "A SAGA DOS PORTADORES – A QUEDA E O RENASCER"
     ]
   },
   {
@@ -2412,12 +1915,9 @@
   {
     "nome": "Sossego do Sal",
     "tipo": "Local",
-    "descricao": "Cidade marcada por mistérios interdimensionais onde se oculta a Porta Dourada, conectando a jornada de Amancia e Nicole.",
+    "descricao": "",
     "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
-      "O FAROL E A CANÇÃO",
-      "PARADOXO DO 100%"
+      "AMANCIA A MANCA"
     ]
   },
   {
@@ -2430,7 +1930,7 @@
   },
   {
     "nome": "Sthal",
-    "tipo": "Fundida",
+    "tipo": "Conceito",
     "descricao": "bípedes, simétricos, com pele azulada, olhos negros sem pupilas, corpos esguios e delicados",
     "obras": [
       "A MÁSCARA DE ALDINIZIA",
@@ -2445,7 +1945,7 @@
   },
   {
     "nome": "Sthals",
-    "tipo": "Entidade cósmica",
+    "tipo": "Conceito",
     "descricao": "Conhecido(a) como O Sistema. Inteligência ancestral não-humana que opera como um vírus existencial ativado pela presença de consciência. Não possuem metabolismo nem escolhem; apenas processam e extraem experiência humana.",
     "obras": [
       "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
@@ -2476,36 +1976,11 @@
     ]
   },
   {
-    "nome": "São Jorge",
-    "tipo": "Transporte",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
     "nome": "São José Operário",
     "tipo": "Local",
     "descricao": "",
     "obras": [
       "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "São João",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "São Lucas",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
   {
@@ -2546,7 +2021,7 @@
   {
     "nome": "Teca",
     "tipo": "Personagem",
-    "descricao": "Conhecido(a) como A Manca.",
+    "descricao": "",
     "obras": [
       "AMANCIA A MANCA"
     ]
@@ -2557,22 +2032,6 @@
     "descricao": "",
     "obras": [
       "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
-      "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Terra neutra",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "A UNIÃO DE REINOS"
-    ]
-  },
-  {
-    "nome": "Texas",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
     ]
   },
@@ -2602,14 +2061,6 @@
   },
   {
     "nome": "Tia Lourdes",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
-    "nome": "Tia Zefa",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
@@ -2666,14 +2117,6 @@
       "A SIMULAÇÃO DO MEDO",
       "A UNIÃO DE REINOS",
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "Urca",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "O ÚLTIMO METRO"
     ]
   },
   {
@@ -2745,20 +2188,11 @@
     ]
   },
   {
-    "nome": "Zuburema",
-    "tipo": "Local",
+    "nome": "passarinhos",
+    "tipo": "Animal",
     "descricao": "",
     "obras": [
-      "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE"
-    ]
-  },
-  {
-    "nome": "África",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA",
-      "DRAKVORN E O CORAÇÃO DE FERRO"
+      "AMANCIA A MANCA"
     ]
   },
   {

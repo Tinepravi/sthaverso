@@ -35,6 +35,222 @@
       "motivacao": "Meu primeiro livro publicado, escrito originalmente em 2018 (e relançado em sua 2ª edição em 2026). A centelha da história nasceu de um relato real contado pelo meu ex-sogro: um casal de amigos precisou sacrificar a própria gata de estimação depois que o animal atacou a dona de forma inexplicável e feroz pelas costas e pelas pernas, só cessando após ser abatido. Guardei aquela história perturbadora na memória. Naquele mesmo ano, o céu traria um fenômeno astronômico raro — a coincidência de três eventos lunares ao mesmo tempo (Superlua, Lua Azul e Eclipse Lunar Total, a chamada Superlua Azul de Sangue). Ao unir o comportamento inexplicável da gata ao fenômeno celeste, nasceu a premissa de Gatos e a Superlua Azul de Sangue."
     }
   ],
+  "trilhas_leitura": [
+    {
+      "tag": "Frente Principal • Política, Controle & Ficção Científica",
+      "titulo": "Linha Sthal & Protocolos",
+      "descricao": "A espinha dorsal do Sthaverso: a ascensão dos Sthals, os Protocolos de Supressão e os segredos da Sociedade Secreta.",
+      "corDestaque": "#00E5FF",
+      "passos": [
+        {
+          "etapa": "1º Passo • Sthals e Protocolos",
+          "buscaTitulo": "A MÁSCARA DE ALDINIZIA",
+          "tituloFallback": "A MÁSCARA DE ALDINIZIA",
+          "capaFallback": "capas/BK-001.jpg",
+          "papel": "Sthals e Protocolos"
+        },
+        {
+          "etapa": "2º Passo • Resistência contra os Sthals",
+          "buscaTitulo": "GATOS E A SUPERLUA AZUL DE SANGUE",
+          "tituloFallback": "GATOS E A SUPERLUA AZUL DE SANGUE",
+          "capaFallback": "capas/BK-003.jpg",
+          "papel": "Resistência contra os Sthals"
+        },
+        {
+          "etapa": "3º Passo • Bastidores da I.R.",
+          "buscaTitulo": "PARADOXO DO 100%",
+          "tituloFallback": "PARADOXO DO 100%",
+          "capaFallback": "capas/BK-005.jpg",
+          "papel": "Bastidores da I.R."
+        },
+        {
+          "etapa": "4º Passo • Início da Trilogia",
+          "buscaTitulo": "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+          "tituloFallback": "SOCIEDADE SECRETA: A ENTREGA (Livro 1)",
+          "capaFallback": "capas/BK-006.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "5º Passo • Início da Trilogia",
+          "buscaTitulo": "SOCIEDADE SECRETA: A MENINA DO SERVIDOR",
+          "tituloFallback": "SOCIEDADE SECRETA: A MENINA DO SERVIDOR",
+          "capaFallback": "capas/BK-007.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "6º Passo • Protocolos da Supressão",
+          "buscaTitulo": "Supremacia Sthal — Protocolos da Supressão",
+          "tituloFallback": "Supremacia Sthal — Protocolos da Supressão",
+          "capaFallback": "capas/BK-008.jpg",
+          "papel": "Protocolos da Supressão"
+        },
+        {
+          "etapa": "7º Passo • Origem da Sociedade Secreta",
+          "buscaTitulo": "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+          "tituloFallback": "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
+          "capaFallback": "capas/BK-009.jpg",
+          "papel": "Origem da Sociedade Secreta"
+        },
+        {
+          "etapa": "8º Passo • Início da Trilogia",
+          "buscaTitulo": "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+          "tituloFallback": "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
+          "capaFallback": "capas/BK-011.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "9º Passo • Início da Trilogia",
+          "buscaTitulo": "A SIMULAÇÃO DO MEDO",
+          "tituloFallback": "A SIMULAÇÃO DO MEDO",
+          "capaFallback": "capas/BK-013.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "10º Passo • Sthals e Supressão",
+          "buscaTitulo": "A SÍNDROME DO OBSERVADOR",
+          "tituloFallback": "A SÍNDROME DO OBSERVADOR",
+          "capaFallback": "capas/BK-014.jpg",
+          "papel": "Sthals e Supressão"
+        },
+        {
+          "etapa": "11º Passo • Início da Trilogia",
+          "buscaTitulo": "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+          "tituloFallback": "CAMINHOS CRUZADOS: RELÍQUIAS DO AMANHÃ",
+          "capaFallback": "capas/BK-010.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "12º Passo • Início da Trilogia",
+          "buscaTitulo": "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+          "tituloFallback": "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
+          "capaFallback": "capas/BK-016.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "13º Passo • Início da Trilogia",
+          "buscaTitulo": "DRAKVORN E O CORAÇÃO DE FERRO",
+          "tituloFallback": "DRAKVORN E O CORAÇÃO DE FERRO",
+          "capaFallback": "capas/BK-018.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "14º Passo • Resistência Sthal",
+          "buscaTitulo": "O AVANÇO DOS STHALS – A RESISTÊNCIA",
+          "tituloFallback": "O AVANÇO DOS STHALS – A RESISTÊNCIA",
+          "capaFallback": "capas/BK-019.jpg",
+          "papel": "Resistência Sthal"
+        },
+        {
+          "etapa": "15º Passo • Início da Trilogia",
+          "buscaTitulo": "O ÚLTIMO METRO",
+          "tituloFallback": "O ÚLTIMO METRO",
+          "capaFallback": "capas/BK-020.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "16º Passo • Início da Trilogia",
+          "buscaTitulo": "O SILÊNCIO BRANCO",
+          "tituloFallback": "O SILÊNCIO BRANCO",
+          "capaFallback": "capas/BK-021.jpg",
+          "papel": "Início da Trilogia"
+        },
+        {
+          "etapa": "17º Passo • Resistência Sthal",
+          "buscaTitulo": "AMANCIA A MANCA",
+          "tituloFallback": "AMANCIA A MANCA",
+          "capaFallback": "capas/BK-004.jpg",
+          "papel": "Resistência Sthal"
+        },
+        {
+          "etapa": "18º Passo • Início da Trilogia",
+          "buscaTitulo": "O FAROL E A CANÇÃO",
+          "tituloFallback": "O FAROL E A CANÇÃO",
+          "capaFallback": "capas/BK-012.jpg",
+          "papel": "Início da Trilogia"
+        }
+      ]
+    },
+    {
+      "tag": "Frente Fantasia • Travessias, Política Universal & Gabriel",
+      "titulo": "Portais, Reinos & Academia",
+      "descricao": "Mundos interligados por portais, formação na Academia e a jornada de Gabriel entre reinos.",
+      "corDestaque": "#9D4EDD",
+      "passos": [
+        {
+          "etapa": "1º Passo • Início dos Reinos",
+          "buscaTitulo": "A UNIÃO DE REINOS",
+          "tituloFallback": "A UNIÃO DE REINOS",
+          "capaFallback": "capas/BK-015.jpg",
+          "papel": "Início dos Reinos"
+        },
+        {
+          "etapa": "2º Passo • Início da Academia",
+          "buscaTitulo": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+          "tituloFallback": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+          "capaFallback": "capas/BK-002.jpg",
+          "papel": "Início da Academia"
+        },
+        {
+          "etapa": "3º Passo • Retorno de Drak",
+          "buscaTitulo": "DRAKVORN: O RETORNO DE DRAK",
+          "tituloFallback": "DRAKVORN: O RETORNO DE DRAK",
+          "capaFallback": "capas/BK-017.jpg",
+          "papel": "Retorno de Drak"
+        }
+      ]
+    },
+    {
+      "tag": "Frente Bastidores • Infiltração, Falhas & Resistência",
+      "titulo": "Vendo a I.R. por Dentro",
+      "descricao": "O sistema observado de dentro: vulnerabilidades técnicas, dilemas psicológicos e operações ocultas.",
+      "corDestaque": "#F59E0B",
+      "passos": [
+        {
+          "etapa": "1º Passo • Bastidores da I.R.",
+          "buscaTitulo": "DRAKVORN: O RETORNO DE DRAK",
+          "tituloFallback": "DRAKVORN: O RETORNO DE DRAK",
+          "capaFallback": "capas/BK-017.jpg",
+          "papel": "Bastidores da I.R."
+        },
+        {
+          "etapa": "2º Passo • Bastidores da I.R.",
+          "buscaTitulo": "O ÚLTIMO METRO",
+          "tituloFallback": "O ÚLTIMO METRO",
+          "capaFallback": "capas/BK-020.jpg",
+          "papel": "Bastidores da I.R."
+        }
+      ]
+    },
+    {
+      "tag": "Frente Humana • Humor, Afeto & Ceará",
+      "titulo": "Comédias, Romance & Raízes",
+      "descricao": "Sátira social, calor humano, romance e histórias enraizadas no cotidiano cearense.",
+      "corDestaque": "#10B981",
+      "passos": [
+        {
+          "etapa": "1º Passo • Ceará e Isolamento",
+          "buscaTitulo": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+          "tituloFallback": "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
+          "capaFallback": "capas/BK-002.jpg",
+          "papel": "Ceará e Isolamento"
+        },
+        {
+          "etapa": "2º Passo • Raízes Cearenses",
+          "buscaTitulo": "AMANCIA A MANCA",
+          "tituloFallback": "AMANCIA A MANCA",
+          "capaFallback": "capas/BK-004.jpg",
+          "papel": "Raízes Cearenses"
+        },
+        {
+          "etapa": "3º Passo • Romance Cearense",
+          "buscaTitulo": "O FAROL E A CANÇÃO",
+          "tituloFallback": "O FAROL E A CANÇÃO",
+          "capaFallback": "capas/BK-012.jpg",
+          "papel": "Romance Cearense"
+        }
+      ]
+    }
+  ],
   "radio": {
     "playlist_embed": "https://youtube.com/embed/f2F5gKj2qf8?list=PLNWYqHmKjJxU",
     "playlist_url": "https://www.youtube.com/watch?v=f2F5gKj2qf8&list=PLNWYqHmKjJxU",

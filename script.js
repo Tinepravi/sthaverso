@@ -4,6 +4,7 @@ let giscusCarregado = false;
 let universoExtra = {
     obras_desenvolvimento: [],
     motivacoes: [],
+    trilhas_leitura: [],
     radio: { playlist_embed: "", playlist_url: "", faixas: [] }
 };
 
@@ -170,7 +171,6 @@ function normalizarEmbedYoutube(url) {
     const baseEmbed = "https://youtube.com" + "/embed/";
     let limpo = url.trim();
 
-    // Corrige automaticamente se o JSON antigo ainda tiver "youtube.comvideoseries" ou "youtube.comID"
     limpo = limpo.replace(/^https?:\/\/(www\.)?youtube\.com(?!\/)/i, baseEmbed);
 
     if (limpo.includes("/embed/")) return limpo;
@@ -209,7 +209,6 @@ function normalizarEmbedYoutube(url) {
 
     return limpo;
 }
-
 
 function gerarSlugObra(titulo) {
     return normalizarTextoBusca(titulo)
@@ -259,7 +258,6 @@ function configurarBotaoCurtir(btn, tituloObra) {
 
     atualizarVisual(jaCurtiu, jaCurtiu ? 1 : 0);
 
-    // 1. Consulta a contagem global atual
     fetch(`${baseUrl}/get/${namespace}/${slug}`)
         .then(r => (r.ok ? r.json() : null))
         .then(data => {
@@ -269,7 +267,6 @@ function configurarBotaoCurtir(btn, tituloObra) {
         })
         .catch(() => {});
 
-    // 2. Alterna entre Curtir (+1) e Descurtir (-1) no servidor global
     btn.addEventListener("click", (e) => {
         e.stopPropagation();
         const atual = parseInt(contadorEl.textContent || "0", 10) || 0;
@@ -304,8 +301,6 @@ function configurarBotaoCurtir(btn, tituloObra) {
     });
 }
 
-
-
 function encontrarObraPorTitulo(termo) {
     const alvo = normalizarTextoBusca(termo);
     const pool = [...todasObras, ...(universoExtra.obras_desenvolvimento || [])];
@@ -317,9 +312,16 @@ function renderizarGuiaLeitura() {
     if (!container) return;
     container.innerHTML = "";
 
-    TRILHAS_LEITURA.forEach(trilha => {
+    const listaTrilhas = (universoExtra.trilhas_leitura && universoExtra.trilhas_leitura.length > 0)
+        ? universoExtra.trilhas_leitura
+        : TRILHAS_LEITURA;
+
+    listaTrilhas.forEach(trilha => {
         const bloco = document.createElement("section");
         bloco.className = "bloco-trilha";
+        if (trilha.corDestaque) {
+            bloco.style.borderColor = trilha.corDestaque;
+        }
 
         const header = document.createElement("div");
         header.className = "trilha-header";
@@ -336,7 +338,9 @@ function renderizarGuiaLeitura() {
         trilha.passos.forEach(passo => {
             const obraReal = encontrarObraPorTitulo(passo.buscaTitulo);
             const tituloExibir = obraReal ? obraReal.titulo : passo.tituloFallback;
-            const capaExibir = obraReal && obraReal.capa_url ? obraReal.capa_url : "capas/padrao.jpg";
+            const capaExibir = (obraReal && obraReal.capa_url)
+                ? obraReal.capa_url
+                : (passo.capaFallback || "capas/padrao.jpg");
 
             const card = document.createElement("article");
             card.className = "card-passo";
