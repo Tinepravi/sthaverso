@@ -6,8 +6,15 @@
   "entidades_ocultas": [
     "Aldiniego"
   ],
-  "youtube_playlist_url": "https://www.youtube.com/watch?v=l5NKl8H_kH8&list=PLNWYqHmKjJxU",
-  "faixas_extras": [],
+  "youtube_playlist_url": "https://www.youtube.com/watch?v=--SWbN_b80Q&list=PLNWYqHmKjJxU",
+  "faixas_extras": [
+    {
+      "titulo": "O Último Beijo",
+      "obra": "Cinza e Chão",
+      "tema": "Luto emocional",
+      "link": "https://youtu.be/--SWbN_b80Q"
+    }
+  ],
   "links_cinza_e_chao": {
     "A Ilha Não Deixa Fugir": "https://www.youtube.com/watch?v=uz7HN1y_GVg"
   }

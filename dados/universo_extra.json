@@ -231,8 +231,8 @@
     }
   ],
   "radio": {
-    "playlist_embed": "https://youtube.com/embed/l5NKl8H_kH8?list=PLNWYqHmKjJxU",
-    "playlist_url": "https://www.youtube.com/watch?v=l5NKl8H_kH8&list=PLNWYqHmKjJxU",
+    "playlist_embed": "https://youtube.com/embed/--SWbN_b80Q?list=PLNWYqHmKjJxU",
+    "playlist_url": "https://www.youtube.com/watch?v=--SWbN_b80Q&list=PLNWYqHmKjJxU",
     "faixas": [
       {
         "titulo": "A Ilha Não Deixa Fugir",
@@ -317,6 +317,12 @@
         "tema": "Escolha, sacrifício, sistema vs. humanidade, Ravkan",
         "obra": "Matriz Sonora — Cinza e Chão",
         "link": ""
+      },
+      {
+        "titulo": "O Último Beijo",
+        "obra": "Cinza e Chão",
+        "tema": "Luto emocional",
+        "link": "https://youtu.be/--SWbN_b80Q"
       },
       {
         "titulo": "Tema Oficial — A MÁSCARA DE ALDINIZIA",
