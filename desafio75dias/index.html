@@ -29,6 +29,9 @@
     .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
     .btn-primary:hover { filter: brightness(0.95); }
     .msg-erro { background: var(--vermelho); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
+    .msg-sucesso { background: var(--verde); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
+    .link-esqueci { display: block; text-align: right; font-size: 13px; color: #0984E3; text-decoration: none; margin: -6px 0 14px; cursor: pointer; font-weight: 600; }
+    .link-esqueci:hover { text-decoration: underline; }
 
     /* Header & Painel */
     header { background: var(--topo); color: white; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
@@ -77,27 +80,28 @@
 </head>
 <body>
 
-<!-- TELA DE LOGIN / CADASTRO -->
+<!-- TELA DE LOGIN / CADASTRO / RECUPERAÇÃO -->
 <div id="telaLogin" class="login-wrapper">
     <div class="login-box">
         <h1>🌟 Desafio 75 Dias</h1>
         <p style="text-align:center; color:#57606F; margin-top:0;">Bolão R$ 50,00 • Disciplina é Liberdade</p>
-        <div id="erroAuth" class="msg-erro hidden"></div>
+        <div id="msgAuth" class="msg-erro hidden"></div>
 
         <div class="tabs">
             <div id="tabEntrar" class="tab active" onclick="alternarAba('login')">Entrar</div>
             <div id="tabCriar" class="tab" onclick="alternarAba('cadastro')">Criar Conta</div>
         </div>
 
-        <form id="formLogin" onsubmit="fazerLogin(event)">
+        <form id="formLogin">
             <label>E-mail</label>
             <input type="email" id="loginEmail" placeholder="seu@email.com" required>
             <label>Senha</label>
             <input type="password" id="loginSenha" placeholder="Sua senha" required>
-            <button type="submit" class="btn-primary">Entrar no Desafio 🚀</button>
+            <a class="link-esqueci" onclick="alternarAba('recuperar')">Esqueci minha senha</a>
+            <button type="submit" id="btnEntrar" class="btn-primary">Entrar no Desafio 🚀</button>
         </form>
 
-        <form id="formCadastro" class="hidden" onsubmit="fazerCadastro(event)">
+        <form id="formCadastro" class="hidden">
             <label>Seu Nome (aparece no Ranking)</label>
             <input type="text" id="cadNome" placeholder="Ex: Ana Silva" required>
             <label>E-mail</label>
@@ -107,6 +111,14 @@
             <label>Foto de Perfil (Opcional)</label>
             <input type="file" id="cadAvatar" accept="image/*">
             <button type="submit" id="btnCriarConta" class="btn-primary" style="background:var(--azul);">Participar do Bolão ✨</button>
+        </form>
+
+        <form id="formRecuperar" class="hidden">
+            <p style="font-size:13px; color:#57606F; margin-top:0;">Digite o e-mail cadastrado para receber o link de redefinição de senha:</p>
+            <label>E-mail</label>
+            <input type="email" id="recEmail" placeholder="seu@email.com" required>
+            <button type="submit" id="btnRecuperar" class="btn-primary" style="background:#0984E3;">Enviar Link de Recuperação 📩</button>
+            <a class="link-esqueci" style="text-align:center; margin-top:14px;" onclick="alternarAba('login')">⬅ Voltar para o Login</a>
         </form>
     </div>
 </div>
@@ -188,30 +200,32 @@
     </div>
 </div>
 
-<!-- Script clássico para troca de abas funcionar imediatamente -->
 <script>
 function alternarAba(aba) {
     document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
     document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
+    document.getElementById("formRecuperar").classList.toggle("hidden", aba !== "recuperar");
     document.getElementById("tabEntrar").classList.toggle("active", aba === "login");
     document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
-    document.getElementById("erroAuth").classList.add("hidden");
+    document.getElementById("msgAuth").classList.add("hidden");
 }
 
-function mostrarErro(msg) {
-    const el = document.getElementById("erroAuth");
+function mostrarAviso(msg, sucesso = false) {
+    const el = document.getElementById("msgAuth");
     el.innerText = msg;
+    el.className = sucesso ? "msg-sucesso" : "msg-erro";
     el.classList.remove("hidden");
 }
 </script>
 
-<!-- Módulo Firebase apontando para ./config.js -->
 <script type="module">
-const CDN = "https://gstatic.com";
-const { initializeApp } = await import(`${CDN}/firebase-app.js`);
-const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } = await import(`${CDN}/firebase-auth.js`);
-const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } = await import(`${CDN}/firebase-firestore.js`);
 import { firebaseConfig } from "./config.js";
+
+// Monta a URL em partes curtas para o navegador carregar sem nenhum corte
+const BASE_SDK = "https://" + "gstatic.com" + "/firebasejs/10.12.2/";
+const { initializeApp } = await import(BASE_SDK + "firebase-app.js");
+const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut } = await import(BASE_SDK + "firebase-auth.js");
+const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } = await import(BASE_SDK + "firebase-firestore.js");
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -255,8 +269,12 @@ function comprimirImagemBase64(file) {
     });
 }
 
-window.fazerLogin = async (e) => {
+// LOGIN
+document.getElementById("formLogin").addEventListener("submit", async (e) => {
     e.preventDefault();
+    const btn = document.getElementById("btnEntrar");
+    btn.disabled = true;
+    btn.innerText = "⏳ Entrando...";
     try {
         await signInWithEmailAndPassword(
             auth,
@@ -264,11 +282,31 @@ window.fazerLogin = async (e) => {
             document.getElementById("loginSenha").value
         );
     } catch (err) {
-        mostrarErro("E-mail ou senha inválidos!");
+        mostrarAviso("E-mail ou senha inválidos (ou conta ainda não criada)!");
+        btn.disabled = false;
+        btn.innerText = "Entrar no Desafio 🚀";
     }
-};
+});
 
-window.fazerCadastro = async (e) => {
+// RECUPERAÇÃO DE SENHA
+document.getElementById("formRecuperar").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById("btnRecuperar");
+    const email = document.getElementById("recEmail").value.trim();
+    btn.disabled = true;
+    btn.innerText = "⏳ Enviando...";
+    try {
+        await sendPasswordResetEmail(auth, email);
+        mostrarAviso("✅ Link enviado! Verifique sua caixa de entrada e o Spam.", true);
+    } catch (err) {
+        mostrarAviso("Erro ao enviar e-mail: verifique se o endereço está correto.");
+    }
+    btn.disabled = false;
+    btn.innerText = "Enviar Link de Recuperação 📩";
+});
+
+// CADASTRO
+document.getElementById("formCadastro").addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = document.getElementById("btnCriarConta");
     btn.disabled = true;
@@ -294,11 +332,11 @@ window.fazerCadastro = async (e) => {
             dias: {}
         });
     } catch (err) {
-        mostrarErro("Erro ao cadastrar: " + err.message);
+        mostrarAviso("Erro ao cadastrar: " + err.message);
         btn.disabled = false;
         btn.innerText = "Participar do Bolão ✨";
     }
-};
+});
 
 window.sair = () => signOut(auth);
 
@@ -312,6 +350,8 @@ onAuthStateChanged(auth, async (user) => {
         usuarioLogado = null;
         document.getElementById("telaLogin").classList.remove("hidden");
         document.getElementById("telaApp").classList.add("hidden");
+        const btn = document.getElementById("btnEntrar");
+        if (btn) { btn.disabled = false; btn.innerText = "Entrar no Desafio 🚀"; }
     }
 });
 
@@ -396,11 +436,11 @@ async function carregarPainel() {
     const container = document.getElementById("listaRanking");
     container.innerHTML = "";
 
+    const AVATAR_URL = "https://" + "ui-avatars.com" + "/api/?name=";
+
     todosUsuarios.forEach((p, idx) => {
         const medalha = idx === 0 ? "🥇" : idx === 1 ? "🥈" : idx === 2 ? "🥉" : `#${idx + 1}`;
-        const avatarBase = "https://ui-avatars.com";
-        const fotoSrc = p.ultimaFoto || `${avatarBase}${encodeURIComponent(p.nome)}&background=FF6B6B&color=fff&size=128`;
-
+        const fotoSrc = p.ultimaFoto || `${AVATAR_URL}${encodeURIComponent(p.nome)}&background=FF6B6B&color=fff&size=128`;
         const badgePago = p.pago
             ? `<span class="badge-pago pago-sim">💲 R$ 50 Pago</span>`
             : `<span class="badge-pago pago-nao">⏳ Pagamento Pendente</span>`;
