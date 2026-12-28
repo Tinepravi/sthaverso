@@ -135,7 +135,6 @@
     "tipo": "Personagem",
     "descricao": "Figura central ligada aos mistérios de Juarópolis e à resistência contra a ofensiva Sthal, atravessando diferentes momentos da linha temporal do Sthaverso.",
     "obras": [
-      "AMANCIA A MANCA",
       "GATOS E A SUPERLUA AZUL DE SANGUE",
       "O ÚLTIMO METRO",
       "PARADOXO DO 100%"
@@ -188,14 +187,6 @@
     "descricao": "",
     "obras": [
       "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Amancia",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como Manca. protagonista",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -305,17 +296,8 @@
     "descricao": "",
     "obras": [
       "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
       "O FAROL E A CANÇÃO",
       "PARADOXO DO 100%"
-    ]
-  },
-  {
-    "nome": "Arquivo Municipal de Maracanaú",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -361,27 +343,11 @@
     ]
   },
   {
-    "nome": "Beto",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como bobó. deuteragonista",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Beto Souza",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A MENINA DO SERVIDOR"
-    ]
-  },
-  {
-    "nome": "Bituco",
-    "tipo": "Animal",
-    "descricao": "Conhecido(a) como vira-lata mal-agradecido.",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -415,7 +381,6 @@
     "descricao": "",
     "obras": [
       "A UNIÃO DE REINOS",
-      "AMANCIA A MANCA",
       "DRAKVORN E O CORAÇÃO DE FERRO",
       "SOCIEDADE SECRETA – LIVRO 3: A ORIGEM",
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
@@ -625,14 +590,6 @@
     ]
   },
   {
-    "nome": "Cícero",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Despensa",
     "tipo": "Local",
     "descricao": "",
@@ -654,14 +611,6 @@
     "descricao": "velha, pele fina como papel amassado, olhos gastos demais para guardar ilusões",
     "obras": [
       "A MÁSCARA DE ALDINIZIA"
-    ]
-  },
-  {
-    "nome": "Dona Zefa",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -861,14 +810,6 @@
     "descricao": "Conhecido(a) como Luthar. Comandante militar brasileiro de linhagem germânica do Sul do Brasil que lidera frentes estratégicas humanas na Trilogia do Portal.",
     "obras": [
       "A SIMULAÇÃO DO MEDO"
-    ]
-  },
-  {
-    "nome": "Geraldo",
-    "tipo": "Personagem",
-    "descricao": "Conhecido(a) como capeta em forma de menino.",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1087,21 +1028,12 @@
     ]
   },
   {
-    "nome": "João",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "João da manutenção",
     "tipo": "Personagem",
     "descricao": "",
     "obras": [
       "A SIMULAÇÃO DO MEDO",
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
       "GATOS E A SUPERLUA AZUL DE SANGUE",
       "O FAROL E A CANÇÃO"
     ]
@@ -1114,7 +1046,6 @@
       "A MÁSCARA DE ALDINIZIA",
       "A SIMULAÇÃO DO MEDO",
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
       "DRAKVORN E O CORAÇÃO DE FERRO",
       "DRAKVORN: O RETORNO DE DRAK",
       "GATOS E A SUPERLUA AZUL DE SANGUE",
@@ -1269,16 +1200,7 @@
     "descricao": "",
     "obras": [
       "A SIMULAÇÃO DO MEDO",
-      "AMANCIA A MANCA",
       "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Maracanaú",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1429,14 +1351,6 @@
     "obras": [
       "A SIMULAÇÃO DO MEDO",
       "O FAROL E A CANÇÃO"
-    ]
-  },
-  {
-    "nome": "Nonato",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1596,7 +1510,6 @@
     "tipo": "Fundida",
     "descricao": "",
     "obras": [
-      "AMANCIA A MANCA",
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
     ]
   },
@@ -1847,17 +1760,8 @@
     "descricao": "Conhecido(a) como Seu Zé. Com poeira cobrindo seus passos",
     "obras": [
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
       "DRAKVORN E O CORAÇÃO DE FERRO",
       "GATOS E A SUPERLUA AZUL DE SANGUE"
-    ]
-  },
-  {
-    "nome": "Seu Zé de Assis",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -1913,14 +1817,6 @@
     ]
   },
   {
-    "nome": "Sossego do Sal",
-    "tipo": "Local",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Sotelo",
     "tipo": "Personagem",
     "descricao": "",
@@ -1937,7 +1833,6 @@
       "A SAGA DOS PORTADORES – A QUEDA E O RENASCER",
       "A SIMULAÇÃO DO MEDO",
       "ACADEMIA DO TERROR — MUSCULAÇÃO DA MORTE",
-      "AMANCIA A MANCA",
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
       "O FAROL E A CANÇÃO",
       "PARADOXO DO 100%"
@@ -2019,14 +1914,6 @@
     ]
   },
   {
-    "nome": "Teca",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
-    ]
-  },
-  {
     "nome": "Terra",
     "tipo": "Fundida",
     "descricao": "",
@@ -2057,14 +1944,6 @@
     "descricao": "",
     "obras": [
       "CODIFICAÇÃO SECRETA: A ORIGEM FINAL"
-    ]
-  },
-  {
-    "nome": "Tia Lourdes",
-    "tipo": "Personagem",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {
@@ -2185,14 +2064,6 @@
     "descricao": "",
     "obras": [
       "SOCIEDADE SECRETA: A ENTREGA (Livro 1)"
-    ]
-  },
-  {
-    "nome": "passarinhos",
-    "tipo": "Animal",
-    "descricao": "",
-    "obras": [
-      "AMANCIA A MANCA"
     ]
   },
   {

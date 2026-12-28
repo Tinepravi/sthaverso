@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌟 Desafio 75 Dias - Ranking & Bolão</title>
+<style>
+    :root {
+        --fundo: #FFF9E6;
+        --topo: #FF6B6B;
+        --verde: #2ECC71;
+        --vermelho: #FF4757;
+        --amarelo: #FFE66D;
+        --azul: #4ECDC4;
+        --texto: #2F3542;
+    }
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--fundo); margin: 0; color: var(--texto); }
+    .hidden { display: none !important; }
+
+    /* Tela de Login */
+    .login-wrapper { display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 15px; }
+    .login-box { background: #FFF; padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 420px; border-top: 8px solid var(--topo); }
+    .login-box h1 { text-align: center; color: var(--topo); margin: 0 0 5px; }
+    .tabs { display: flex; margin: 20px 0; border-bottom: 2px solid #F1F2F6; }
+    .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; color: #747D8C; }
+    .tab.active { color: var(--topo); border-bottom: 3px solid var(--topo); }
+    input { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; }
+    .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
+    .btn-primary:hover { filter: brightness(0.95); }
+    .msg-erro { background: var(--vermelho); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
+
+    /* Header & Painel */
+    header { background: var(--topo); color: white; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header h1 { margin: 0; font-size: 20px; }
+    .btn-header { border: none; padding: 8px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+
+    .painel-topo { max-width: 1100px; margin: 20px auto; padding: 0 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 15px; }
+    .card-info { background: white; padding: 18px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-left: 6px solid var(--azul); }
+    .card-bolao { border-left-color: var(--verde); background: linear-gradient(135deg, #ffffff 0%, #eafff2 100%); }
+    .valor-bolao { font-size: 28px; font-weight: 900; color: #27AE60; margin: 5px 0; }
+
+    /* Fichas / Ranking */
+    .container { max-width: 1100px; margin: 10px auto 40px; padding: 0 15px; }
+    .ficha-integrante { background: white; border-radius: 16px; padding: 16px; margin-bottom: 14px; display: flex; align-items: center; gap: 18px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); cursor: pointer; transition: transform 0.15s; border: 2px solid transparent; }
+    .ficha-integrante:hover { transform: translateY(-2px); border-color: var(--azul); }
+    .posicao { font-size: 24px; font-weight: 900; width: 42px; text-align: center; color: var(--topo); }
+    .foto-box img { width: 82px; height: 82px; border-radius: 14px; object-fit: cover; border: 3px solid var(--amarelo); background: #EEE; display: block; }
+    .dados-ficha { flex: 1; }
+    .dados-ficha h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .badge-pago { font-size: 12px; padding: 3px 9px; border-radius: 20px; color: white; font-weight: bold; }
+    .pago-sim { background: var(--verde); }
+    .pago-nao { background: var(--vermelho); }
+    .barra-bg { background: #F1F2F6; height: 14px; border-radius: 10px; overflow: hidden; margin-top: 8px; }
+    .barra-fill { background: var(--verde); height: 100%; transition: width 0.3s; }
+
+    /* Modal 75 Dias */
+    .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 1000; overflow-y: auto; padding: 15px; }
+    .modal-content { background: var(--fundo); max-width: 960px; margin: 15px auto; border-radius: 18px; padding: 22px; position: relative; box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+    .fechar-modal { position: absolute; right: 20px; top: 15px; font-size: 28px; font-weight: bold; cursor: pointer; color: var(--vermelho); }
+    .grid-layout { display: grid; grid-template-columns: 300px 1fr; gap: 20px; margin-top: 15px; }
+    @media (max-width: 780px) { .grid-layout { grid-template-columns: 1fr; } }
+
+    .mapa-75 { background: white; padding: 14px; border-radius: 12px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; align-content: start; }
+    .btn-dia { padding: 8px 0; border: none; border-radius: 6px; font-weight: bold; color: white; cursor: pointer; font-size: 12px; }
+    .dia-verde { background: var(--verde); }
+    .dia-vermelho { background: var(--vermelho); }
+    .dia-selecionado { outline: 3px solid #2F3542; background: var(--amarelo) !important; color: #2F3542 !important; }
+
+    .painel-dia { background: white; padding: 20px; border-radius: 12px; }
+    .btn-check { width: 100%; text-align: left; padding: 12px 14px; margin-bottom: 8px; border: none; border-radius: 10px; color: white; font-weight: bold; font-size: 14px; cursor: pointer; }
+    .check-ok { background: var(--verde); }
+    .check-no { background: var(--vermelho); }
+    .btn-salvar { background: var(--azul); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: bold; font-size: 15px; cursor: pointer; width: 100%; margin-top: 8px; }
+    .foto-preview { max-width: 100%; max-height: 240px; border-radius: 10px; margin-top: 10px; border: 2px solid #EEE; }
+</style>
+</head>
+<body>
+
+<!-- TELA DE LOGIN / CADASTRO -->
+<div id="telaLogin" class="login-wrapper">
+    <div class="login-box">
+        <h1>🌟 Desafio 75 Dias</h1>
+        <p style="text-align:center; color:#57606F; margin-top:0;">Bolão R$ 50,00 • Disciplina é Liberdade</p>
+        <div id="erroAuth" class="msg-erro hidden"></div>
+
+        <div class="tabs">
+            <div id="tabEntrar" class="tab active" onclick="alternarAba('login')">Entrar</div>
+            <div id="tabCriar" class="tab" onclick="alternarAba('cadastro')">Criar Conta</div>
+        </div>
+
+        <form id="formLogin" onsubmit="fazerLogin(event)">
+            <label>E-mail</label>
+            <input type="email" id="loginEmail" placeholder="seu@email.com" required>
+            <label>Senha</label>
+            <input type="password" id="loginSenha" placeholder="Sua senha" required>
+            <button type="submit" class="btn-primary">Entrar no Desafio 🚀</button>
+        </form>
+
+        <form id="formCadastro" class="hidden" onsubmit="fazerCadastro(event)">
+            <label>Seu Nome (aparece no Ranking)</label>
+            <input type="text" id="cadNome" placeholder="Ex: Ana Silva" required>
+            <label>E-mail</label>
+            <input type="email" id="cadEmail" placeholder="seu@email.com" required>
+            <label>Senha (mínimo 6 caracteres)</label>
+            <input type="password" id="cadSenha" placeholder="Crie uma senha" minlength="6" required>
+            <label>Foto de Perfil (Opcional)</label>
+            <input type="file" id="cadAvatar" accept="image/*">
+            <button type="submit" class="btn-primary" style="background:var(--azul);">Participar do Bolão ✨</button>
+        </form>
+    </div>
+</div>
+
+<!-- PAINEL PRINCIPAL (SÓ VISÍVEL LOGADO) -->
+<div id="telaApp" class="hidden">
+    <header>
+        <h1 id="boasVindas">🌟 Desafio 75 Dias</h1>
+        <div>
+            <button class="btn-header" style="background:var(--amarelo); color:var(--texto); margin-right:8px;" onclick="abrirMinhaFicha()">📋 Minha Ficha</button>
+            <button class="btn-header" style="background:rgba(0,0,0,0.2); color:white;" onclick="sair()">Sair</button>
+        </div>
+    </header>
+
+    <div class="painel-topo">
+        <div class="card-info card-bolao">
+            <div style="font-weight:bold; color:#57606F;">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
+            <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
+            <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
+        </div>
+
+        <div class="card-info">
+            <div style="font-weight:bold; color:#57606F;">📅 CRONOGRAMA DO DESAFIO</div>
+            <div style="margin: 8px 0; font-size: 15px;" id="txtCronograma">
+                🚀 <strong>Início:</strong> 04/01/2027<br>
+                🏁 <strong>Término (75º dia):</strong> 19/03/2027
+            </div>
+            <div id="boxAdminData" class="hidden" style="display:flex; gap:6px; margin-top:8px;">
+                <input type="date" id="inputDataInicio" style="margin:0; padding:6px;">
+                <button onclick="salvarDataInicio()" style="background:var(--topo); color:white; border:none; padding:6px 12px; border-radius:8px; cursor:pointer; font-weight:bold;">Alterar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>🏆 Ranking & Fichas das Integrantes (Clique para abrir)</h2>
+        <div id="listaRanking">Carregando participantes...</div>
+    </div>
+</div>
+
+<!-- MODAL DE PROGRESSO INDIVIDUAL -->
+<div id="modalFicha" class="modal hidden">
+    <div class="modal-content">
+        <span class="fechar-modal" onclick="fecharModal()">&times;</span>
+        <h2 id="modalNome" style="margin:0; color:var(--topo);">Ficha de Progresso</h2>
+        <p id="modalSubtitulo" style="margin:4px 0 10px; color:#57606F;"></p>
+
+        <div class="grid-layout">
+            <div>
+                <div style="font-weight:bold; margin-bottom:8px;">📅 Mapa dos 75 Dias (Verde = 100% | Vermelho = Falta):</div>
+                <div id="mapa75" class="mapa-75"></div>
+            </div>
+
+            <div class="painel-dia">
+                <h3 id="tituloDia" style="margin-top:0; color:#0984E3;">Dia 1</h3>
+                <div id="listaChecks"></div>
+
+                <hr style="border:none; border-top:1px solid #EEE; margin:15px 0;">
+
+                <label><strong>⚖️ Peso / Medida:</strong></label>
+                <input type="text" id="inputPeso" placeholder="Ex: 68,5 kg">
+
+                <label><strong>📚 Livro / Páginas lidas:</strong></label>
+                <input type="text" id="inputLivro" placeholder="Ex: Hábitos Atômicos - pág. 10 a 20">
+
+                <label><strong>💬 Como foi o dia:</strong></label>
+                <input type="text" id="inputNota" placeholder="Resumo do dia...">
+
+                <div id="areaUpload">
+                    <label><strong>📸 Foto do Dia (Progresso):</strong></label>
+                    <input type="file" id="inputFoto" accept="image/*">
+                </div>
+
+                <div id="boxFotoAtual"></div>
+
+                <button id="btnSalvarDia" class="btn-salvar" onclick="salvarDia()">💾 Salvar Progresso do Dia</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://gstatic.com";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://gstatic.com";
+import { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } from "https://gstatic.com";
+
+// =========================================================================
+// COLE AQUI A CONFIGURAÇÃO DO SEU PROJETO FIREBASE:
+const firebaseConfig = {
+    apiKey: "SUA_API_KEY",
+    authDomain: "SEU_firebaseapp.com",
+    projectId: "SEU_PROJETO",
+    storageBucket: "SEU_appspot.com",
+    messagingSenderId: "000000000000",
+    appId: "1:000000000000:web:000000000000"
+};
+// =========================================================================
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const VALOR_COTA = 50;
+const METAS_TEXTO = [
+    "🥗 Dieta — Sem dias off, sem álcool e sem trapacear",
+    "🏃 Exercício — 45 min de exercícios físicos (parte ao ar livre)",
+    "💧 Água — Beber pelo menos 1,5L de água",
+    "📖 Leitura — Ler 10 páginas de um livro",
+    "📸 Foto — Tirar uma foto sua para acompanhar o progresso"
+];
+
+let usuarioLogado = null;
+let perfilLogado = null;
+let dataInicioGlobal = "2027-01-04";
+let todosUsuarios = [];
+let fichaAbertaUser = null;
+let diaSelecionado = 1;
+
+// Redimensiona e comprime imagem no navegador (evita custo de Storage e mantém rápido)
+function comprimirImagemBase64(file) {
+    return new Promise((resolve) => {
+        if (!file) return resolve("");
+        const reader = new FileReader();
+        reader.onload = (e) => {
+            const img = new Image();
+            img.onload = () => {
+                const canvas = document.createElement("canvas");
+                const MAX_WIDTH = 480;
+                const scale = Math.min(1, MAX_WIDTH / img.width);
+                canvas.width = img.width * scale;
+                canvas.height = img.height * scale;
+                const ctx = canvas.getContext("2d");
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                resolve(canvas.toDataURL("image/jpeg", 0.72));
+            };
+            img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+    });
+}
+
+window.alternarAba = (aba) => {
+    document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
+    document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
+    document.getElementById("tabEntrar").classList.toggle("active", aba === "login");
+    document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
+    document.getElementById("erroAuth").classList.add("hidden");
+};
+
+function mostrarErro(msg) {
+    const el = document.getElementById("erroAuth");
+    el.innerText = msg;
+    el.classList.remove("hidden");
+}
+
+window.fazerLogin = async (e) => {
+    e.preventDefault();
+    try {
+        await signInWithEmailAndPassword(auth, document.getElementById("loginEmail").value, document.getElementById("loginSenha").value);
+    } catch (err) {
+        mostrarErro("E-mail ou senha inválidos!");
+    }
+};
+
+window.fazerCadastro = async (e) => {
+    e.preventDefault();
+    const nome = document.getElementById("cadNome").value.trim();
+    const email = document.getElementById("cadEmail").value.trim();
+    const senha = document.getElementById("cadSenha").value;
+    const file = document.getElementById("cadAvatar").files[0];
+
+    try {
+        const cred = await createUserWithEmailAndPassword(auth, email, senha);
+        const snapExistentes = await getDocs(collection(db, "usuarios"));
+        const isAdmin = snapExistentes.empty; // Primeiro cadastro vira Admin automaticamente
+        const avatarBase64 = await comprimirImagemBase64(file);
+
+        await setDoc(doc(db, "usuarios", cred.user.uid), {
+            nome,
+            email,
+            avatar: avatarBase64,
+            pago: false,
+            isAdmin,
+            dias: {}
+        });
+    } catch (err) {
+        mostrarErro("Erro ao cadastrar: " + err.message);
+    }
+};
+
+window.sair = () => signOut(auth);
+
+onAuthStateChanged(auth, async (user) => {
+    if (user) {
+        usuarioLogado = user;
+        document.getElementById("telaLogin").classList.add("hidden");
+        document.getElementById("telaApp").classList.remove("hidden");
+        await carregarPainel();
+    } else {
+        usuarioLogado = null;
+        document.getElementById("telaLogin").classList.remove("hidden");
+        document.getElementById("telaApp").classList.add("hidden");
+    }
+});
+
+function formatarDataBR(isoStr) {
+    const [y, m, d] = isoStr.split("-");
+    return `${d}/${m}/${y}`;
+}
+
+function calcularDataDia(numeroDia) {
+    const [y, m, d] = dataInicioGlobal.split("-").map(Number);
+    const dt = new Date(y, m - 1, d + (numeroDia - 1));
+    const diasSem = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+    const dd = String(dt.getDate()).padStart(2, "0");
+    const mm = String(dt.getMonth() + 1).padStart(2, "0");
+    return `${dd}/${mm}/${dt.getFullYear()} (${diasSem[dt.getDay()]})`;
+}
+
+async function carregarPainel() {
+    // 1. Carrega data de início global
+    const configRef = doc(db, "config", "geral");
+    const configSnap = await getDoc(configRef);
+    if (configSnap.exists()) {
+        dataInicioGlobal = configSnap.data().dataInicio || "2027-01-04";
+    } else {
+        await setDoc(configRef, { dataInicio: "2027-01-04" });
+    }
+
+    const [y, m, d] = dataInicioGlobal.split("-").map(Number);
+    const dtFim = new Date(y, m - 1, d + 74);
+    const fimStr = `${String(dtFim.getDate()).padStart(2, "0")}/${String(dtFim.getMonth() + 1).padStart(2, "0")}/${dtFim.getFullYear()}`;
+
+    document.getElementById("txtCronograma").innerHTML = `
+        🚀 <strong>Início:</strong> ${formatarDataBR(dataInicioGlobal)}<br>
+        🏁 <strong>Término (75º dia):</strong> ${fimStr}
+    `;
+    document.getElementById("inputDataInicio").value = dataInicioGlobal;
+
+    // 2. Carrega todos os participantes
+    const snapUsers = await getDocs(collection(db, "usuarios"));
+    todosUsuarios = [];
+    let pagantes = 0;
+
+    snapUsers.forEach((docSnap) => {
+        const u = { uid: docSnap.id, ...docSnap.data() };
+        if (u.uid === usuarioLogado.uid) perfilLogado = u;
+        if (u.pago) pagantes++;
+
+        let diasCompletos = 0;
+        let totalChecks = 0;
+        let ultimaFoto = u.avatar || "";
+
+        for (let i = 1; i <= 75; i++) {
+            const reg = (u.dias && u.dias[i]) ? u.dias[i] : null;
+            if (reg && reg.checks) {
+                const soma = reg.checks.filter(Boolean).length;
+                totalChecks += soma;
+                if (soma === 5) diasCompletos++;
+            }
+            if (reg && reg.foto) ultimaFoto = reg.foto;
+        }
+
+        u.diasCompletos = diasCompletos;
+        u.totalChecks = totalChecks;
+        u.ultimaFoto = ultimaFoto;
+        u.percentual = ((diasCompletos / 75) * 100).toFixed(1);
+        todosUsuarios.push(u);
+    });
+
+    if (perfilLogado) {
+        document.getElementById("boasVindas").innerText = `🌟 Desafio 75 Dias — Olá, ${perfilLogado.nome}!`;
+        document.getElementById("boxAdminData").classList.toggle("hidden", !perfilLogado.isAdmin);
+    }
+
+    // 3. Atualiza Bolão
+    const atual = (pagantes * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    const potencial = (todosUsuarios.length * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    document.getElementById("txtMontanteAtual").innerText = atual;
+    document.getElementById("txtDetalhesBolao").innerHTML = `
+        ✅ ${pagantes} de ${todosUsuarios.length} pagantes confirmados<br>
+        🎯 Potencial total do grupo: <strong>${potencial}</strong>
+    `;
+
+    // 4. Ordena e renderiza Ranking
+    todosUsuarios.sort((a, b) => (b.diasCompletos - a.diasCompletos) || (b.totalChecks - a.totalChecks));
+
+    const container = document.getElementById("listaRanking");
+    container.innerHTML = "";
+
+    todosUsuarios.forEach((p, idx) => {
+        const medalha = idx === 0 ? "🥇" : idx === 1 ? "🥈" : idx === 2 ? "🥉" : `#${idx + 1}`;
+        const fotoSrc = p.ultimaFoto || `https://ui-avatars.com{encodeURIComponent(p.nome)}&background=FF6B6B&color=fff&size=128`;
+        const badgePago = p.pago
+            ? `<span class="badge-pago pago-sim">💲 R$ 50 Pago</span>`
+            : `<span class="badge-pago pago-nao">⏳ Pagamento Pendente</span>`;
+
+        const btnAdminPago = (perfilLogado && perfilLogado.isAdmin)
+            ? `<button onclick="event.stopPropagation(); alternarPagamento('${p.uid}', ${!p.pago})" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #CCC; cursor:pointer;">${p.pago ? "Desmarcar Pago" : "Confirmar R$ 50"}</button>`
+            : "";
+
+        const card = document.createElement("div");
+        card.className = "ficha-integrante";
+        card.onclick = () => abrirFicha(p.uid);
+        card.innerHTML = `
+            <div class="posicao">${medalha}</div>
+            <div class="foto-box"><img src="${fotoSrc}" alt="Foto"></div>
+            <div class="dados-ficha">
+                <h3>${p.nome} ${badgePago} ${btnAdminPago}</h3>
+                <div style="font-size:14px; color:#57606F;">
+                    <strong>${p.diasCompletos}/75 dias completos</strong> (${p.percentual}%) • ${p.totalChecks} metas concluídas
+                </div>
+                <div class="barra-bg"><div class="barra-fill" style="width:${p.percentual}%"></div></div>
+            </div>
+        `;
+        container.appendChild(card);
+    });
+}
+
+window.salvarDataInicio = async () => {
+    const nova = document.getElementById("inputDataInicio").value;
+    if (!nova) return;
+    await setDoc(doc(db, "config", "geral"), { dataInicio: nova });
+    await carregarPainel();
+    alert("📅 Data de início atualizada!");
+};
+
+window.alternarPagamento = async (uidAlvo, novoStatus) => {
+    await updateDoc(doc(db, "usuarios", uidAlvo), { pago: novoStatus });
+    await carregarPainel();
+};
+
+window.abrirMinhaFicha = () => {
+    if (usuarioLogado) abrirFicha(usuarioLogado.uid);
+};
+
+window.abrirFicha = (uid) => {
+    fichaAbertaUser = todosUsuarios.find((u) => u.uid === uid);
+    if (!fichaAbertaUser) return;
+
+    const podeEditar = (uid === usuarioLogado.uid);
+    document.getElementById("modalNome").innerText = `📋 Ficha de ${fichaAbertaUser.nome}`;
+    document.getElementById("modalSubtitulo").innerText = podeEditar
+        ? "Modo Edição: Clique nas metas para deixar VERDE e salve."
+        : "Modo Visualização: Acompanhando o desempenho do integrante.";
+
+    document.getElementById("btnSalvarDia").classList.toggle("hidden", !podeEditar);
+    document.getElementById("areaUpload").classList.toggle("hidden", !podeEditar);
+
+    // Encontra o primeiro dia incompleto
+    diaSelecionado = 1;
+    for (let i = 1; i <= 75; i++) {
+        const reg = fichaAbertaUser.dias && fichaAbertaUser.dias[i];
+        const feitos = reg && reg.checks ? reg.checks.filter(Boolean).length : 0;
+        if (feitos < 5) { diaSelecionado = i; break; }
+    }
+
+    renderizarMapa();
+    renderizarDia();
+    document.getElementById("modalFicha").classList.remove("hidden");
+};
+
+window.fecharModal = async () => {
+    document.getElementById("modalFicha").classList.add("hidden");
+    await carregarPainel();
+};
+
+function obterDadosDia(dia) {
+    if (!fichaAbertaUser.dias) fichaAbertaUser.dias = {};
+    if (!fichaAbertaUser.dias[dia]) {
+        fichaAbertaUser.dias[dia] = { checks: [false, false, false, false, false], peso: "", livro: "", nota: "", foto: "" };
+    }
+    return fichaAbertaUser.dias[dia];
+}
+
+function renderizarMapa() {
+    const mapa = document.getElementById("mapa75");
+    mapa.innerHTML = "";
+    for (let d = 1; d <= 75; d++) {
+        const info = obterDadosDia(d);
+        const completo = info.checks.filter(Boolean).length === 5;
+        const btn = document.createElement("button");
+        btn.innerText = d;
+        btn.className = `btn-dia ${completo ? "dia-verde" : "dia-vermelho"} ${d === diaSelecionado ? "dia-selecionado" : ""}`;
+        btn.onclick = () => { diaSelecionado = d; renderizarMapa(); renderizarDia(); };
+        mapa.appendChild(btn);
+    }
+}
+
+function renderizarDia() {
+    const info = obterDadosDia(diaSelecionado);
+    const podeEditar = (fichaAbertaUser.uid === usuarioLogado.uid);
+
+    document.getElementById("tituloDia").innerText = `🔥 DIA ${diaSelecionado} — ${calcularDataDia(diaSelecionado)}`;
+
+    const lista = document.getElementById("listaChecks");
+    lista.innerHTML = "";
+    METAS_TEXTO.forEach((texto, idx) => {
+        const marcado = Boolean(info.checks[idx]);
+        const btn = document.createElement("button");
+        btn.className = `btn-check ${marcado ? "check-ok" : "check-no"}`;
+        btn.innerText = `${marcado ? "✔" : "✖"}  ${texto}`;
+        if (podeEditar) {
+            btn.onclick = () => {
+                info.checks[idx] = !marcado;
+                renderizarDia();
+                renderizarMapa();
+            };
+        }
+        lista.appendChild(btn);
+    });
+
+    const p = document.getElementById("inputPeso");
+    const l = document.getElementById("inputLivro");
+    const n = document.getElementById("inputNota");
+    p.value = info.peso || "";
+    l.value = info.livro || "";
+    n.value = info.nota || "";
+    p.disabled = l.disabled = n.disabled = !podeEditar;
+
+    const boxFoto = document.getElementById("boxFotoAtual");
+    boxFoto.innerHTML = info.foto
+        ? `<p style="margin:8px 0 4px;"><strong>Foto registrada neste dia:</strong></p><img src="${info.foto}" class="foto-preview">`
+        : "";
+}
+
+window.salvarDia = async () => {
+    const btn = document.getElementById("btnSalvarDia");
+    btn.innerText = "⏳ Salvando...";
+    btn.disabled = true;
+
+    const info = obterDadosDia(diaSelecionado);
+    info.peso = document.getElementById("inputPeso").value.trim();
+    info.livro = document.getElementById("inputLivro").value.trim();
+    info.nota = document.getElementById("inputNota").value.trim();
+
+    const fileInput = document.getElementById("inputFoto");
+    if (fileInput.files.length > 0) {
+        info.foto = await comprimirImagemBase64(fileInput.files[0]);
+        fileInput.value = "";
+    }
+
+    await updateDoc(doc(db, "usuarios", usuarioLogado.uid), {
+        [`dias.${diaSelecionado}`]: info
+    });
+
+    renderizarDia();
+    btn.innerText = "💾 Salvar Progresso do Dia";
+    btn.disabled = false;
+    alert(`✅ Progresso do Dia ${diaSelecionado} salvo online!`);
+};
+</script>
+</body>
+</html>

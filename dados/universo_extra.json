@@ -1,11 +1,22 @@
 {
   "obras_desenvolvimento": [
     {
+      "id": "BK-004",
+      "titulo": "AMANCIA A MANCA",
+      "saga": "Sthaverso",
+      "genero": "",
+      "status": "auditado_carrasco",
+      "sinopse": "Obra atualmente em fase de escrita e refinamento no Sthaverso.",
+      "motivacao": "",
+      "capa_url": "capas/BK-004.jpg",
+      "link_musica": "https://youtu.be/nbWwVo-sMOg"
+    },
+    {
       "id": "BK-019",
       "titulo": "O AVANÇO DOS STHALS – A RESISTÊNCIA",
       "saga": "Sthaverso",
       "genero": "",
-      "status": "extraido",
+      "status": "auditado_carrasco",
       "sinopse": "Obra atualmente em fase de escrita e refinamento no Sthaverso.",
       "motivacao": "",
       "capa_url": "capas/BK-019.jpg",
@@ -350,12 +361,6 @@
         "link": "https://www.youtube.com/watch?v=f2F5gKj2qf8"
       },
       {
-        "titulo": "Tema Oficial — AMANCIA A MANCA",
-        "tema": "Música temática oficial do livro AMANCIA A MANCA",
-        "obra": "AMANCIA A MANCA",
-        "link": "https://youtu.be/nbWwVo-sMOg"
-      },
-      {
         "titulo": "Tema Oficial — PARADOXO DO 100%",
         "tema": "Música temática oficial do livro PARADOXO DO 100%",
         "obra": "PARADOXO DO 100%",
@@ -378,6 +383,12 @@
         "tema": "Música temática oficial do livro CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
         "obra": "CODIFICAÇÃO SECRETA: A ORIGEM FINAL",
         "link": "https://youtu.be/ZrOdvpIYVxo"
+      },
+      {
+        "titulo": "Tema Oficial — AMANCIA A MANCA",
+        "tema": "Música temática oficial do livro AMANCIA A MANCA",
+        "obra": "AMANCIA A MANCA",
+        "link": "https://youtu.be/nbWwVo-sMOg"
       }
     ]
   }
