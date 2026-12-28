@@ -696,7 +696,8 @@ async function carregarPainel() {
         (b.notaFinal - a.notaFinal) ||
         (b.diasCompletos - a.diasCompletos) ||
         (b.totalChecks - a.totalChecks) ||
-        (b.variacaoValida - a.variacaoValida)
+        (b.variacaoValida - a.variacaoValida) ||
+        a.nome.localeCompare(b.nome, "pt-BR")
     );
 
     const container = document.getElementById("listaRanking");
