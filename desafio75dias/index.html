@@ -240,7 +240,7 @@ function mostrarAviso(msg, sucesso = false) {
 <script type="module">
 import { firebaseConfig } from "./config.js";
 
-const BASE_SDK = "https://" + "gstatic.com" + "/firebasejs/10.12.2/";
+const BASE_SDK = "//" + "gstatic.com" + "/firebasejs/10.12.2/";
 const { initializeApp } = await import(BASE_SDK + "firebase-app.js");
 const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut } = await import(BASE_SDK + "firebase-auth.js");
 const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } = await import(BASE_SDK + "firebase-firestore.js");
