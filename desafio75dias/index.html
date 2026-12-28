@@ -242,19 +242,20 @@
             <h3>1️⃣ As 5 Metas Diárias Obrigatórias (75 Dias seguidos)</h3>
             <ul>
                 <li><strong>🥗 Dieta:</strong> Seguir o plano alimentar definido — sem dias off, sem álcool e sem trapacear.</li>
-                <li><strong>🏃 Exercício Físico:</strong> 45 minutos de atividade física diária (pelo menos uma parte ao ar livre).</li>
+                <li><strong>🏃 Exercício Físico (Comprovado com Foto):</strong> 45 minutos de atividade física diária (pelo menos uma parte ao ar livre). <strong>Exige foto diária anexada</strong> para liberar o check do treino e da foto.</li>
                 <li><strong>💧 Hidratação:</strong> Beber pelo menos 1,5 litro de água por dia.</li>
                 <li><strong>📖 Leitura:</strong> Ler 10 páginas de um livro todos os dias.</li>
-                <li><strong>📸 Foto de Progresso:</strong> Tirar 1 foto diária e registrar seu peso no início (Dias 1 a 5) e no fim (Dias 71 a 75).</li>
+                <li><strong>📸 Foto Diária & Pesagem:</strong> Postar 1 foto por dia para comprovar o treino/progresso e registrar seu peso no início (Dias 1 a 5) e no fim (Dias 71 a 75).</li>
             </ul>
         </div>
 
         <div class="regra-bloco" style="border-left-color: var(--verde);">
-            <h3>2️⃣ Pontuação & Regras Antifraude (Modalidade e Pesagem)</h3>
+            <h3>2️⃣ Pontuação & Regras Antifraude (Foto, Modalidade e Pesagem)</h3>
             <p style="font-size:14px; margin:4px 0 8px;">Cada participante escolhe seu objetivo (<strong>📉 Perder Peso</strong> como padrão ou <strong>📈 Ganhar Peso</strong>). A Nota Final soma <strong>Assiduidade</strong> + <strong>Variação de Peso Conquistada</strong>:</p>
             <ul>
+                <li><strong>📸 Trava de Foto Diária (Comprovação de Treino):</strong> Os botões de <strong>Exercício</strong> e <strong>Foto</strong> só podem ser marcados como concluídos após anexar a foto do dia, garantindo transparência no histórico diário.</li>
                 <li><strong>🔒 Trava da Modalidade:</strong> Você pode alterar seu objetivo livremente <strong>antes do início do desafio</strong>. A partir do <strong>Dia 1</strong>, a modalidade fica bloqueada na ficha do participante (evitando trocas de última hora) e só pode ser alterada pela <strong>Administração</strong> em caso de erro legítimo.</li>
-                <li><strong>⚖️ Pesagem Obrigatória (Início e Fim) & Auditoria Visual:</strong> No dia a dia o peso é opcional, mas registrar um peso válido no <strong>Início (Dias 1 a 5)</strong> e no <strong>Fim (Dias 71 a 75)</strong> é obrigatório. Quem omitir o peso inicial ou final sofre <strong>penalidade de -50% na Nota de Assiduidade</strong> e zera os pontos de peso. Além disso, as <strong>3 fotos comparativas (Início, Meio e Final)</strong> ficam visíveis na ficha para auditoria do grupo contra fraudes.</li>
+                <li><strong>⚖️ Pesagem Obrigatória (Início e Fim) & Auditoria Visual:</strong> No dia a dia o peso é opcional, mas registrar um peso válido no <strong>Início (Dias 1 a 5)</strong> e no <strong>Fim (Dias 71 a 75)</strong> é obrigatório. Quem omitir o peso inicial ou final sofre <strong>penalidade de -50% na Nota de Assiduidade</strong> e zera os pontos de peso.</li>
                 <li><strong>Nota de Assiduidade (0 a 10 pontos):</strong> Cada <strong>10%</strong> de dias 100% completos (5 de 5 metas) vale <strong>1 ponto inteiro</strong> (sem fração). Ex.: 100% = 10 pts | 85% = 8 pts | 50% = 5 pts.</li>
                 <li><strong>Nota de Evolução de Peso (0 ou mais pontos):</strong> O sistema compara seu <strong>primeiro peso</strong> com o seu <strong>último peso registrado</strong> conforme o seu objetivo e multiplica pela sua assiduidade:
                     <div class="formula-box">Pontos de Peso = Quilos Conquistados (Perdidos ou Ganhos) × (Dias Completos ÷ 75)</div>
@@ -384,6 +385,11 @@
 
                 <hr style="border:none; border-top:1px solid #EEE; margin:15px 0;">
 
+                <div id="areaUpload">
+                    <label><strong>📸 Foto do Dia (Obrigatória para comprovar Exercício e Foto):</strong></label>
+                    <input type="file" id="inputFoto" accept="image/*">
+                </div>
+
                 <label><strong>⚖️ Peso Atual (kg) — Obrigatório no Início (Dias 1–5) e Fim (Dias 71–75):</strong></label>
                 <input type="text" id="inputPeso" placeholder="Ex: 68,5 kg">
 
@@ -392,11 +398,6 @@
 
                 <label><strong>💬 Como foi o dia (opcional — gera resumo automático se deixar vazio):</strong></label>
                 <input type="text" id="inputNota" placeholder="Deixe vazio para resumo automático das metas...">
-
-                <div id="areaUpload">
-                    <label><strong>📸 Foto do Dia (Progresso):</strong></label>
-                    <input type="file" id="inputFoto" accept="image/*">
-                </div>
 
                 <div id="boxFotoAtual"></div>
 
@@ -443,10 +444,10 @@ const db = getFirestore(app);
 const VALOR_COTA = 50;
 const METAS_TEXTO = [
     "🥗 Dieta — Sem dias off, sem álcool e sem trapacear",
-    "🏃 Exercício — 45 min de exercícios físicos (parte ao ar livre)",
+    "🏃 Exercício — 45 min de exercícios físicos (Exige foto hoje)",
     "💧 Água — Beber pelo menos 1,5L de água",
     "📖 Leitura — Ler 10 páginas de um livro",
-    "📸 Foto — Tirar uma foto sua para acompanhar o progresso"
+    "📸 Foto — Postar foto diária de comprovação (Exige foto hoje)"
 ];
 
 let usuarioLogado = null;
@@ -538,6 +539,21 @@ function comprimirImagemBase64(file) {
         reader.readAsDataURL(file);
     });
 }
+
+// AO ANEXAR FOTO NO DIA DE HOJE: JÁ COMPRIME, EXIBE PRÉVIA E LIBERA EXERCÍCIO + FOTO
+document.getElementById("inputFoto").addEventListener("change", async (e) => {
+    const file = e.target.files[0];
+    if (!file || !fichaAbertaUser) return;
+    const info = obterDadosDia(diaSelecionado);
+    const base64 = await comprimirImagemBase64(file);
+    if (base64) {
+        info.foto = base64;
+        info.checks[1] = true; // Libera e marca Exercício
+        info.checks[4] = true; // Libera e marca Foto
+        renderizarDia();
+        renderizarMapa();
+    }
+});
 
 // LOGIN
 document.getElementById("formLogin").addEventListener("submit", async (e) => {
@@ -755,7 +771,10 @@ async function carregarPainel() {
         for (let i = 1; i <= 75; i++) {
             const reg = (u.dias && u.dias[i]) ? u.dias[i] : null;
             if (reg && reg.checks) {
-                const soma = reg.checks.filter(Boolean).length;
+                const temFotoReg = Boolean(reg.foto && reg.foto.length > 0);
+                // Garante que Exercício (idx 1) e Foto (idx 4) só contam se houver foto no dia
+                const checksValidos = reg.checks.map((val, idx) => ((idx === 1 || idx === 4) ? (val && temFotoReg) : Boolean(val)));
+                const soma = checksValidos.filter(Boolean).length;
                 totalChecks += soma;
                 if (soma === 5) diasCompletos++;
             }
@@ -1042,7 +1061,7 @@ window.aplicarModeloEmail = (tipo) => {
 💰 Montante real acumulado no prêmio: ${totalBolao}
 ⚠️ Regra do Bolão: Todos podem participar gratuitamente, mas somente quem quitar a cota de R$ 50,00 até o último dia (${dataLimiteFormatada}) poderá receber o prêmio. Se o 1º colocado não tiver pago, o prêmio vai para o pagante mais bem rankeado!
 
-📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso — a troca trava após o Dia 1!) e registrar seu Peso Inicial obrigatório nos Dias 1 a 5!
+📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso — a troca trava após o Dia 1!), registrar seu Peso Inicial obrigatório nos Dias 1 a 5 e postar sua foto diária para validar o exercício!
 
 Acesse amanhã para registrar seu Dia 1:
 ${linkSite}
@@ -1275,7 +1294,9 @@ function renderizarMapa() {
 
     for (let d = 1; d <= 75; d++) {
         const info = obterDadosDia(d);
-        const completo = info.checks.filter(Boolean).length === 5;
+        const temFotoDia = Boolean(info.foto && info.foto.length > 0);
+        const checksValidos = info.checks.map((val, idx) => ((idx === 1 || idx === 4) ? (val && temFotoDia) : Boolean(val)));
+        const completo = checksValidos.filter(Boolean).length === 5;
         const btn = document.createElement("button");
         btn.innerText = d;
 
@@ -1298,6 +1319,7 @@ function renderizarDia() {
     const ehDono = (fichaAbertaUser.uid === usuarioLogado.uid);
     const diaHoje = obterDiaAtualReal();
     const podeEditarHoje = ehDono && (configCampanha.status === "ativa") && (diaSelecionado === diaHoje);
+    const temFotoHoje = Boolean(info.foto && info.foto.length > 0);
 
     document.getElementById("tituloDia").innerText = `🔥 DIA ${diaSelecionado} — ${calcularDataDia(diaSelecionado)}`;
 
@@ -1327,13 +1349,19 @@ function renderizarDia() {
     const lista = document.getElementById("listaChecks");
     lista.innerHTML = "";
     METAS_TEXTO.forEach((texto, idx) => {
-        const marcado = Boolean(info.checks[idx]);
+        const exigeFoto = (idx === 1 || idx === 4);
+        const marcado = exigeFoto ? (Boolean(info.checks[idx]) && temFotoHoje) : Boolean(info.checks[idx]);
         const btn = document.createElement("button");
         btn.className = `btn-check ${marcado ? "check-ok" : "check-no"}`;
         btn.innerText = `${marcado ? "✔" : "✖"}  ${texto}`;
         btn.disabled = !podeEditarHoje;
         if (podeEditarHoje) {
             btn.onclick = () => {
+                if (exigeFoto && !temFotoHoje) {
+                    alert("📸 Foto obrigatória! Anexe primeiro a foto de hoje no campo abaixo para comprovar a atividade física e liberar este check.");
+                    document.getElementById("inputFoto").focus();
+                    return;
+                }
                 info.checks[idx] = !marcado;
                 renderizarDia();
                 renderizarMapa();
@@ -1368,6 +1396,18 @@ window.salvarDia = async () => {
     btn.disabled = true;
 
     const info = obterDadosDia(diaSelecionado);
+    const fileInput = document.getElementById("inputFoto");
+    if (fileInput.files.length > 0) {
+        info.foto = await comprimirImagemBase64(fileInput.files[0]);
+        fileInput.value = "";
+    }
+
+    const temFoto = Boolean(info.foto && info.foto.length > 0);
+    if (!temFoto) {
+        info.checks[1] = false;
+        info.checks[4] = false;
+    }
+
     info.peso = document.getElementById("inputPeso").value.trim();
     info.livro = document.getElementById("inputLivro").value.trim();
 
@@ -1382,18 +1422,13 @@ window.salvarDia = async () => {
             : `📋 ${feitas}/5 metas concluídas (Faltou: ${faltam.join(", ")})`;
     }
 
-    const fileInput = document.getElementById("inputFoto");
-    if (fileInput.files.length > 0) {
-        info.foto = await comprimirImagemBase64(fileInput.files[0]);
-        fileInput.value = "";
-    }
-
     await updateDoc(doc(db, "usuarios", usuarioLogado.uid), {
         [`dias.${diaSelecionado}`]: info
     });
 
     renderizarGaleriaComparativa();
     renderizarDia();
+    renderizarMapa();
     btn.innerText = "💾 Salvar Progresso do Dia";
     btn.disabled = false;
     alert(`✅ Progresso do Dia ${diaSelecionado} salvo online!`);
