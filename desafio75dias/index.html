@@ -207,9 +207,10 @@ function mostrarErro(msg) {
 
 <!-- Módulo Firebase apontando para ./config.js -->
 <script type="module">
-import { initializeApp } from "https://gstatic.com";
-import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://gstatic.com";
-import { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } from "https://gstatic.com";
+const CDN = "https://gstatic.com";
+const { initializeApp } = await import(`${CDN}/firebase-app.js`);
+const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } = await import(`${CDN}/firebase-auth.js`);
+const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } = await import(`${CDN}/firebase-firestore.js`);
 import { firebaseConfig } from "./config.js";
 
 const app = initializeApp(firebaseConfig);
@@ -397,7 +398,9 @@ async function carregarPainel() {
 
     todosUsuarios.forEach((p, idx) => {
         const medalha = idx === 0 ? "🥇" : idx === 1 ? "🥈" : idx === 2 ? "🥉" : `#${idx + 1}`;
-        const fotoSrc = p.ultimaFoto || `https://ui-avatars.com{encodeURIComponent(p.nome)}&background=FF6B6B&color=fff&size=128`;
+        const avatarBase = "https://ui-avatars.com";
+        const fotoSrc = p.ultimaFoto || `${avatarBase}${encodeURIComponent(p.nome)}&background=FF6B6B&color=fff&size=128`;
+
         const badgePago = p.pago
             ? `<span class="badge-pago pago-sim">💲 R$ 50 Pago</span>`
             : `<span class="badge-pago pago-nao">⏳ Pagamento Pendente</span>`;
