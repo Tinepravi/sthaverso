@@ -194,7 +194,7 @@
             <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
             <button id="btnAbrirPixParticipante" class="hidden" onclick="abrirModalPixParticipante()" style="margin-top:10px; background:var(--verde); color:white; border:none; padding:9px 14px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:13px; width:100%;">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
             <div class="regra-saude">
-                ⚠️ <strong>Regra do Prêmio:</strong> Todos podem participar gratuitamente, mas <strong>somente quem pagar os R$ 50,00 até o último dia (<span id="spanDataLimiteCard">19/03/2027</span>)</strong> leva o bolão. Se o 1º lugar não pagar, o prêmio passa para o pagante melhor rankeado!<br>
+                ⚠️ <strong>Regra do Prêmio:</strong> Todos podem participar gratuitamente, mas <strong>somente quem pagar os R$ 50,00 até o último dia (<span id="spanDataLimiteCard">75º dia do desafio</span>)</strong> leva o bolão. Se o 1º lugar não pagar, o prêmio passa para o pagante melhor rankeado!<br>
                 💚 Foco na saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente.
             </div>
         </div>
@@ -250,9 +250,10 @@
         </div>
 
         <div class="regra-bloco" style="border-left-color: var(--verde);">
-            <h3>2️⃣ Como Funciona a Pontuação (Cálculo Automático)</h3>
+            <h3>2️⃣ Como Funciona a Pontuação & Trava Antifraude de Modalidade</h3>
             <p style="font-size:14px; margin:4px 0 8px;">Cada participante escolhe seu objetivo (<strong>📉 Perder Peso</strong> como padrão ou <strong>📈 Ganhar Peso</strong>). A Nota Final soma <strong>Assiduidade</strong> + <strong>Variação de Peso Conquistada</strong>:</p>
             <ul>
+                <li><strong>🔒 Trava da Modalidade (Antifraude):</strong> Você pode alterar seu objetivo livremente <strong>antes do início do desafio</strong>. A partir do <strong>Dia 1</strong>, a modalidade fica bloqueada na ficha do participante (evitando trocas de última hora) e só pode ser alterada pela <strong>Administração</strong> em caso de erro legítimo.</li>
                 <li><strong>Nota de Assiduidade (0 a 10 pontos):</strong> Cada <strong>10%</strong> de dias 100% completos (5 de 5 metas) vale <strong>1 ponto inteiro</strong> (sem fração). Ex.: 100% = 10 pts | 85% = 8 pts | 50% = 5 pts.</li>
                 <li><strong>Nota de Evolução de Peso (0 ou mais pontos):</strong> O sistema compara seu <strong>primeiro peso</strong> com o seu <strong>último peso registrado</strong> conforme o seu objetivo e multiplica pela sua assiduidade:
                     <div class="formula-box">Pontos de Peso = Quilos Conquistados (Perdidos ou Ganhos) × (Dias Completos ÷ 75)</div>
@@ -264,13 +265,13 @@
         <div class="regra-bloco" style="border-left-color: #0984E3;">
             <h3>3️⃣ Critérios de Desempate & Regra Obrigatória do Prêmio (Bolão)</h3>
             <ul>
-                <li><strong>Participação Livre vs. Direito ao Prêmio:</strong> Todos podem participar e aparecer no ranking normalmente sem pagar nada. Porém, <strong>apenas quem tiver pago a cota de R$ 50,00 até o último dia do desafio (<span id="spanDataLimiteRegra">19/03/2027</span>) pode receber o valor acumulado do bolão</strong>.</li>
-                <li><strong>Repasse Automático se o Líder Não Pagar:</strong> Mesmo que o(a) 1º colocado(a) dispare na liderança e seja o campeão moral do ranking, caso não tenha feito o depósito dos R$ 50,00 até o último dia (<span id="spanDataLimiteRegra2">19/03/2027</span>), <strong>o prêmio em dinheiro será entregue ao participante pagante mais bem rankeado</strong> logo abaixo.</li>
+                <li><strong>Participação Livre vs. Direito ao Prêmio:</strong> Todos podem participar e aparecer no ranking normalmente sem pagar nada. Porém, <strong>apenas quem tiver pago a cota de R$ 50,00 até o último dia do desafio (<span id="spanDataLimiteRegra">75º dia do desafio</span>) pode receber o valor acumulado do bolão</strong>.</li>
+                <li><strong>Repasse Automático se o Líder Não Pagar:</strong> Mesmo que o(a) 1º colocado(a) dispare na liderança e seja o campeão moral do ranking, caso não tenha feito o depósito dos R$ 50,00 até o último dia (<span id="spanDataLimiteRegra2">75º dia do desafio</span>), <strong>o prêmio em dinheiro será entregue ao participante pagante mais bem rankeado</strong> logo abaixo.</li>
                 <li><strong>Desempate no Ranking:</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg); 4º) Ordem alfabética.</li>
                 <li><strong>Regra de Saúde e Reembolso:</strong> Como o foco principal é saúde, quem pagar a cota e precisar desistir no meio do caminho recebe o reembolso integral dos R$ 50,00.</li>
             </ul>
             <div class="alerta-regra-premio">
-                ⏰ <strong>Atenção ao Prazo Final:</strong> O pagamento da cota de R$ 50,00 pode ser feito a qualquer momento durante o desafio, mas o prazo máximo encerra impreterivelmente no <strong>75º dia (<span id="spanDataLimiteRegra3">19/03/2027</span>)</strong>.
+                ⏰ <strong>Atenção ao Prazo Final:</strong> O pagamento da cota de R$ 50,00 pode ser feito a qualquer momento durante o desafio, mas o prazo máximo encerra impreterivelmente no <strong>75º dia (<span id="spanDataLimiteRegra3">75º dia do desafio</span>)</strong>.
             </div>
         </div>
     </div>
@@ -315,7 +316,7 @@
             <button class="btn-primary" onclick="copiarCodigoPix()">📋 Copiar Código Pix</button>
             <div id="msgCopiadoPix" style="font-size:12px; color:#27AE60; font-weight:bold; margin-top:8px;"></div>
             <p style="font-size:11px; color:#57606F; margin-top:10px; line-height:1.4;">
-                ⚠️ <strong>Prazo Limite:</strong> O depósito pode ser feito até o último dia (<strong id="spanDataLimitePix">19/03/2027</strong>) para ter direito ao prêmio.<br>
+                ⚠️ <strong>Prazo Limite:</strong> O depósito pode ser feito até o último dia (<strong id="spanDataLimitePix">75º dia do desafio</strong>) para ter direito ao prêmio.<br>
                 💚 Após realizar o Pix, avise o administrador para confirmar sua cota no ranking. Caso precise desistir por saúde, devolvemos os R$ 50,00 integralmente!
             </p>
         </div>
@@ -356,12 +357,12 @@
         <p id="modalSubtitulo" style="margin:4px 0 10px; color:#57606F;"></p>
 
         <div id="boxObjetivoUsuario" class="hidden" style="background:white; padding:10px 14px; border-radius:10px; margin-bottom:10px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; border:1px solid #DFE4EA;">
-            <strong>🎯 Meu Objetivo:</strong>
+            <strong id="labelObjetivoFicha">🎯 Objetivo:</strong>
             <select id="selectObjetivoFicha" onchange="alterarObjetivoUsuario()" style="width:auto; margin:0; padding:6px 10px;">
                 <option value="perder">📉 Perder Peso (Padrão)</option>
                 <option value="ganhar">📈 Ganhar Peso (Massa Magra)</option>
             </select>
-            <span style="font-size:12px; color:#57606F;">(Define se você pontua por kg perdido ou kg ganho)</span>
+            <span id="avisoObjetivoTrava" style="font-size:12px; color:#57606F;">(Define se você pontua por kg perdido ou kg ganho)</span>
         </div>
 
         <div class="box-comparativo">
@@ -453,7 +454,7 @@ let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1, pix
 let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
-let dataLimiteFormatada = "19/03/2027";
+let dataLimiteFormatada = "75º dia do desafio";
 
 // GERADOR OFICIAL BR CODE PIX (EMV + CRC16)
 function gerarPayloadPix(chave, nome, cidade, valor) {
@@ -942,12 +943,24 @@ window.copiarCodigoPix = async () => {
     document.getElementById("msgCopiadoPix").innerText = "✅ Código Pix copiado! Abra o app do seu banco e cole na opção Pix Copia e Cola.";
 };
 
+// TRAVA ANTIFRAUDE DE MODALIDADE (LIVRE ANTES DO DIA 1; APENAS ADMIN APÓS INÍCIO)
 window.alterarObjetivoUsuario = async () => {
-    if (!fichaAbertaUser || fichaAbertaUser.uid !== usuarioLogado.uid) return;
+    if (!fichaAbertaUser) return;
+    const diaHoje = obterDiaAtualReal();
+    const ehDono = (fichaAbertaUser.uid === usuarioLogado.uid);
+    const ehAdmin = Boolean(perfilLogado && perfilLogado.isAdmin);
+    const antesDoInicio = (configCampanha.status === "aguardando" || diaHoje < 1);
+
+    if (!ehAdmin && !(ehDono && antesDoInicio)) {
+        alert("🔒 Bloqueado: Após o início do desafio, a modalidade só pode ser alterada pela Administração.");
+        document.getElementById("selectObjetivoFicha").value = fichaAbertaUser.objetivo || "perder";
+        return;
+    }
+
     const novoObj = document.getElementById("selectObjetivoFicha").value;
-    await updateDoc(doc(db, "usuarios", usuarioLogado.uid), { objetivo: novoObj });
+    await updateDoc(doc(db, "usuarios", fichaAbertaUser.uid), { objetivo: novoObj });
     fichaAbertaUser.objetivo = novoObj;
-    alert(`✅ Objetivo atualizado para: ${novoObj === "ganhar" ? "📈 Ganhar Peso" : "📉 Perder Peso"}!`);
+    alert(`✅ Objetivo de ${fichaAbertaUser.nome} atualizado para: ${novoObj === "ganhar" ? "📈 Ganhar Peso" : "📉 Perder Peso"}!`);
 };
 
 window.salvarDataInicio = async () => {
@@ -1007,7 +1020,7 @@ window.aplicarModeloEmail = (tipo) => {
 💰 Montante real acumulado no prêmio: ${totalBolao}
 ⚠️ Regra do Bolão: Todos podem participar gratuitamente, mas somente quem quitar a cota de R$ 50,00 até o último dia (${dataLimiteFormatada}) poderá receber o prêmio. Se o 1º colocado não tiver pago, o prêmio vai para o pagante mais bem rankeado!
 
-📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso) e registrar seu Peso Inicial amanhã no Dia 1!
+📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso — a troca trava após o Dia 1!) e registrar seu Peso Inicial amanhã no Dia 1!
 
 Acesse amanhã para registrar seu Dia 1:
 ${linkSite}
@@ -1051,7 +1064,7 @@ Em breve avisaremos por aqui quando abrir a próxima edição! 🌟`;
 📅 Data de início: ${dataIni}
 💰 Cota de participação no bolão: R$ 50,00 (prazo até o último dia do desafio para concorrer ao prêmio em dinheiro; participação no ranking é gratuita e há reembolso integral caso pague e precise desistir).
 
-Como você já tem cadastro, basta entrar com seu e-mail e senha para confirmar sua participação:
+Como você já tem cadastro, basta entrar com seu e-mail e senha para confirmar sua participação e revisar sua modalidade antes do Dia 1:
 ${linkSite}
 
 Bora juntos para mais 75 dias! 💪`;
@@ -1173,7 +1186,10 @@ window.abrirFicha = (uid) => {
     if (!fichaAbertaUser) return;
 
     const ehDono = (uid === usuarioLogado.uid);
+    const ehAdmin = Boolean(perfilLogado && perfilLogado.isAdmin);
     const diaHoje = obterDiaAtualReal();
+    const antesDoInicio = (configCampanha.status === "aguardando" || diaHoje < 1);
+    const podeTrocarObj = ehAdmin || (ehDono && antesDoInicio);
 
     document.getElementById("modalNome").innerText = `📋 Ficha de ${fichaAbertaUser.nome}`;
     document.getElementById("modalSubtitulo").innerText = ehDono
@@ -1181,9 +1197,27 @@ window.abrirFicha = (uid) => {
         : "Modo Visualização: Acompanhando o desempenho do integrante.";
 
     const boxObj = document.getElementById("boxObjetivoUsuario");
-    boxObj.classList.toggle("hidden", !ehDono);
-    if (ehDono) {
-        document.getElementById("selectObjetivoFicha").value = fichaAbertaUser.objetivo || "perder";
+    const selectObj = document.getElementById("selectObjetivoFicha");
+    const avisoObj = document.getElementById("avisoObjetivoTrava");
+
+    boxObj.classList.toggle("hidden", !(ehDono || ehAdmin));
+    if (ehDono || ehAdmin) {
+        selectObj.value = fichaAbertaUser.objetivo || "perder";
+        selectObj.disabled = !podeTrocarObj;
+        document.getElementById("labelObjetivoFicha").innerText = ehAdmin && !ehDono
+            ? `⚙️ Modalidade de ${fichaAbertaUser.nome} (Admin):`
+            : "🎯 Meu Objetivo:";
+
+        if (ehAdmin) {
+            avisoObj.innerText = "🔓 Como Administrador, você pode autorizar a troca caso necessário.";
+            avisoObj.style.color = "#27AE60";
+        } else if (antesDoInicio) {
+            avisoObj.innerText = "✅ Você pode alterar livremente antes do início. Após o Dia 1, fica bloqueado.";
+            avisoObj.style.color = "#57606F";
+        } else {
+            avisoObj.innerText = "🔒 Modalidade bloqueada após o início do desafio (para trocar, solicite à Administração).";
+            avisoObj.style.color = "#D63031";
+        }
     }
 
     if (diaHoje >= 1 && diaHoje <= 75) {
