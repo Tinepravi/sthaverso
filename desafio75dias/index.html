@@ -47,7 +47,7 @@
     .card-info { background: white; padding: 18px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-left: 6px solid var(--azul); }
     .card-bolao { border-left-color: var(--verde); background: linear-gradient(135deg, #ffffff 0%, #eafff2 100%); }
     .valor-bolao { font-size: 28px; font-weight: 900; color: #27AE60; margin: 5px 0; }
-    .regra-saude { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #B8E994; font-size: 12px; color: #218C74; font-weight: 600; }
+    .regra-saude { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #B8E994; font-size: 12px; color: #218C74; font-weight: 600; line-height: 1.45; }
 
     /* Painel Exclusivo Admin de Campanha */
     .painel-admin-box { max-width: 1100px; margin: 0 auto 15px; padding: 0 15px; }
@@ -117,6 +117,7 @@
     .regra-bloco h3 { margin: 0 0 8px; font-size: 16px; color: var(--topo); }
     .regra-bloco ul { margin: 0; padding-left: 18px; line-height: 1.6; font-size: 14px; }
     .formula-box { background: #F1F2F6; padding: 10px 12px; border-radius: 8px; font-family: monospace; font-size: 13px; margin: 8px 0; color: #2F3542; }
+    .alerta-regra-premio { background: #FFF3CD; border: 1px solid #FFEEBA; color: #856404; padding: 10px 12px; border-radius: 8px; margin-top: 8px; font-size: 13px; line-height: 1.5; }
 
     /* Pix QR Code Box */
     .pix-card { background: white; padding: 20px; border-radius: 14px; text-align: center; border: 2px solid var(--verde); }
@@ -192,7 +193,10 @@
             <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
             <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
             <button id="btnAbrirPixParticipante" class="hidden" onclick="abrirModalPixParticipante()" style="margin-top:10px; background:var(--verde); color:white; border:none; padding:9px 14px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:13px; width:100%;">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
-            <div class="regra-saude">💚 Objetivo é saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente!</div>
+            <div class="regra-saude">
+                ⚠️ <strong>Regra do Prêmio:</strong> Todos podem participar gratuitamente, mas <strong>somente quem pagar os R$ 50,00 até o último dia (<span id="spanDataLimiteCard">19/03/2027</span>)</strong> leva o bolão. Se o 1º lugar não pagar, o prêmio passa para o pagante melhor rankeado!<br>
+                💚 Foco na saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente.
+            </div>
         </div>
 
         <div class="card-info">
@@ -214,7 +218,7 @@
                 <div style="font-size:12px; color:#CED6E0;" id="subtituloAdminCampanha">Gerencie o ciclo das edições, chave Pix e avisos por e-mail.</div>
             </div>
             <div class="admin-btns">
-                <button class="btn-admin-acao" style="background:#9B59B6; color:white;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Inativo</span>)</button>
+                <button class="btn-admin-acao" style="background:#9B59B6; color:white;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Oculto</span>)</button>
                 <button class="btn-admin-acao" style="background:#F39C12; color:white;" onclick="colocarEmEspera()">⏸️ Encerrar / Aguardar Próxima</button>
                 <button class="btn-admin-acao" style="background:var(--verde); color:white;" onclick="iniciarNovaEdicao()">🔄 Resetar para Nova Edição</button>
                 <button class="btn-admin-acao" style="background:#0984E3; color:white;" onclick="abrirModalEmail()">📩 Disparar Aviso por E-mail</button>
@@ -258,12 +262,16 @@
         </div>
 
         <div class="regra-bloco" style="border-left-color: #0984E3;">
-            <h3>3️⃣ Critérios de Desempate & Prêmio do Bolão</h3>
+            <h3>3️⃣ Critérios de Desempate & Regra Obrigatória do Prêmio (Bolão)</h3>
             <ul>
-                <li><strong>Vencedor(a):</strong> Quem tiver a maior <strong>Nota Final</strong> ao término do 75º dia leva o montante acumulado do bolão.</li>
-                <li><strong>Desempate (se der exatamente a mesma nota):</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg); 4º) Ordem alfabética.</li>
-                <li><strong>Regra de Saúde e Reembolso:</strong> Cota de R$ 50,00 por participante. Como o foco principal é saúde, quem precisar desistir recebe o reembolso integral dos R$ 50,00.</li>
+                <li><strong>Participação Livre vs. Direito ao Prêmio:</strong> Todos podem participar e aparecer no ranking normalmente sem pagar nada. Porém, <strong>apenas quem tiver pago a cota de R$ 50,00 até o último dia do desafio (<span id="spanDataLimiteRegra">19/03/2027</span>) pode receber o valor acumulado do bolão</strong>.</li>
+                <li><strong>Repasse Automático se o Líder Não Pagar:</strong> Mesmo que o(a) 1º colocado(a) dispare na liderança e seja o campeão moral do ranking, caso não tenha feito o depósito dos R$ 50,00 até o último dia (<span id="spanDataLimiteRegra2">19/03/2027</span>), <strong>o prêmio em dinheiro será entregue ao participante pagante mais bem rankeado</strong> logo abaixo.</li>
+                <li><strong>Desempate no Ranking:</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg); 4º) Ordem alfabética.</li>
+                <li><strong>Regra de Saúde e Reembolso:</strong> Como o foco principal é saúde, quem pagar a cota e precisar desistir no meio do caminho recebe o reembolso integral dos R$ 50,00.</li>
             </ul>
+            <div class="alerta-regra-premio">
+                ⏰ <strong>Atenção ao Prazo Final:</strong> O pagamento da cota de R$ 50,00 pode ser feito a qualquer momento durante o desafio, mas o prazo máximo encerra impreterivelmente no <strong>75º dia (<span id="spanDataLimiteRegra3">19/03/2027</span>)</strong>.
+            </div>
         </div>
     </div>
 </div>
@@ -307,7 +315,8 @@
             <button class="btn-primary" onclick="copiarCodigoPix()">📋 Copiar Código Pix</button>
             <div id="msgCopiadoPix" style="font-size:12px; color:#27AE60; font-weight:bold; margin-top:8px;"></div>
             <p style="font-size:11px; color:#57606F; margin-top:10px; line-height:1.4;">
-                💚 Após realizar o Pix, avise o administrador para confirmar sua cota no ranking. Lembre-se: caso precise desistir por saúde, devolvemos os R$ 50,00 integralmente!
+                ⚠️ <strong>Prazo Limite:</strong> O depósito pode ser feito até o último dia (<strong id="spanDataLimitePix">19/03/2027</strong>) para ter direito ao prêmio.<br>
+                💚 Após realizar o Pix, avise o administrador para confirmar sua cota no ranking. Caso precise desistir por saúde, devolvemos os R$ 50,00 integralmente!
             </p>
         </div>
     </div>
@@ -444,6 +453,7 @@ let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1, pix
 let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
+let dataLimiteFormatada = "19/03/2027";
 
 // GERADOR OFICIAL BR CODE PIX (EMV + CRC16)
 function gerarPayloadPix(chave, nome, cidade, valor) {
@@ -688,6 +698,7 @@ async function carregarPainel() {
     const statusHojeEl = document.getElementById("txtStatusHoje");
 
     if (configCampanha.status === "aguardando" || !configCampanha.dataInicio) {
+        dataLimiteFormatada = "último dia do desafio";
         cronoEl.innerHTML = `
             ⏸️ <strong>Status:</strong> Aguardando próxima edição<br>
             🗓️ <strong>Próxima data:</strong> Ainda não definida
@@ -698,6 +709,7 @@ async function carregarPainel() {
         const [y, m, d] = configCampanha.dataInicio.split("-").map(Number);
         const dtFim = new Date(y, m - 1, d + 74);
         const fimStr = `${String(dtFim.getDate()).padStart(2, "0")}/${String(dtFim.getMonth() + 1).padStart(2, "0")}/${dtFim.getFullYear()}`;
+        dataLimiteFormatada = fimStr;
 
         cronoEl.innerHTML = `
             🚀 <strong>Início:</strong> ${formatarDataBR(configCampanha.dataInicio)}<br>
@@ -715,6 +727,11 @@ async function carregarPainel() {
             statusHojeEl.innerText = `🏆 ${configCampanha.edicao}ª Edição concluída! Aguardando abertura da próxima.`;
         }
     }
+
+    ["spanDataLimiteCard", "spanDataLimiteRegra", "spanDataLimiteRegra2", "spanDataLimiteRegra3", "spanDataLimitePix"].forEach((idSpan) => {
+        const el = document.getElementById(idSpan);
+        if (el) el.innerText = dataLimiteFormatada;
+    });
 
     const snapUsers = await getDocs(collection(db, "usuarios"));
     todosUsuarios = [];
@@ -807,8 +824,8 @@ async function carregarPainel() {
         const medalha = idx === 0 ? "🥇" : idx === 1 ? "🥈" : idx === 2 ? "🥉" : `#${idx + 1}`;
         const fotoSrc = p.ultimaFoto || `${AVATAR_URL}${encodeURIComponent(p.nome)}&background=FF6B6B&color=fff&size=128`;
         const badgePago = p.pago
-            ? `<span class="badge-pago pago-sim">💲 R$ 50 Pago</span>`
-            : `<span class="badge-pago pago-nao">⏳ Pagamento Pendente</span>`;
+            ? `<span class="badge-pago pago-sim">💲 R$ 50 Pago (Concorrendo ao Prêmio)</span>`
+            : `<span class="badge-pago pago-nao" title="Pague até ${dataLimiteFormatada} para ter direito ao prêmio">⏳ Não Pago (Prazo: ${dataLimiteFormatada})</span>`;
 
         const badgeObj = p.objetivo === "ganhar"
             ? `<span class="badge-obj">📈 Ganhar Peso</span>`
@@ -976,8 +993,8 @@ window.iniciarNovaEdicao = async () => {
 };
 
 window.aplicarModeloEmail = (tipo) => {
-    const pagantes = todosUsuarios.filter(u => u.pago).length;
-    const totalBolao = (pagantes * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    const pagantes = todosUsuarios.filter(u => u.pago);
+    const totalBolao = (pagantes.length * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
     const dataIni = formatarDataBR(configCampanha.dataInicio);
     const linkSite = window.location.href.split("#")[0];
 
@@ -986,8 +1003,10 @@ window.aplicarModeloEmail = (tipo) => {
         document.getElementById("emailMensagem").value =
 `Tudo pronto! Amanhã (${dataIni}) começa oficialmente o nosso Desafio 75 Dias! 🚀
 
-👥 Participantes inscritos: ${todosUsuarios.length} (${pagantes} cota(s) paga(s) até agora)
-💰 Montante real acumulado no prêmio: ${totalBolao} (o pagamento da cota de R$ 50,00 pode ser feito depois, e só entra no prêmio após confirmado!)
+👥 Participantes inscritos: ${todosUsuarios.length} (${pagantes.length} cota(s) paga(s) até agora)
+💰 Montante real acumulado no prêmio: ${totalBolao}
+⚠️ Regra do Bolão: Todos podem participar gratuitamente, mas somente quem quitar a cota de R$ 50,00 até o último dia (${dataLimiteFormatada}) poderá receber o prêmio. Se o 1º colocado não tiver pago, o prêmio vai para o pagante mais bem rankeado!
+
 📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso) e registrar seu Peso Inicial amanhã no Dia 1!
 
 Acesse amanhã para registrar seu Dia 1:
@@ -995,18 +1014,29 @@ ${linkSite}
 
 Foco na saúde e boa sorte a todos! 💪`;
     } else if (tipo === "final") {
-        const campeao = todosUsuarios.length > 0 ? todosUsuarios[0] : null;
-        const nomeCampeao = campeao ? campeao.nome : "A definir";
-        const scoreCampeao = campeao
-            ? `Nota Final: ${campeao.notaFinal.toFixed(2)} pts (${campeao.diasCompletos}/75 dias • ${campeao.variacaoValida.toFixed(1)} kg conquistados)`
-            : "";
+        const liderGeral = todosUsuarios.length > 0 ? todosUsuarios[0] : null;
+        const ganhadorPremio = pagantes.length > 0 ? pagantes[0] : null;
+
+        let textoVencedor = "";
+        if (ganhadorPremio && liderGeral && ganhadorPremio.uid !== liderGeral.uid) {
+            textoVencedor =
+`🏅 1º Lugar no Ranking Geral (Não Pagante): ${liderGeral.nome} (${liderGeral.notaFinal.toFixed(2)} pts)
+🥇 Ganhador(a) Oficial do Prêmio (Melhor Rankeado entre os Pagantes): ${ganhadorPremio.nome}
+📊 Desempenho do(a) Ganhador(a): Nota Final ${ganhadorPremio.notaFinal.toFixed(2)} pts (${ganhadorPremio.diasCompletos}/75 dias • ${ganhadorPremio.variacaoValida.toFixed(1)} kg conquistados)`;
+        } else if (ganhadorPremio) {
+            textoVencedor =
+`🥇 Ganhador(a) Oficial da ${configCampanha.edicao}ª Edição: ${ganhadorPremio.nome}
+📊 Desempenho: Nota Final ${ganhadorPremio.notaFinal.toFixed(2)} pts (${ganhadorPremio.diasCompletos}/75 dias • ${ganhadorPremio.variacaoValida.toFixed(1)} kg conquistados)`;
+        } else {
+            textoVencedor =
+`🏅 Líder do Ranking Geral: ${liderGeral ? liderGeral.nome : "A definir"} (nenhuma cota paga registrada até ${dataLimiteFormatada}).`;
+        }
 
         document.getElementById("emailAssunto").value = `🏆 Resultado Final — ${configCampanha.edicao}ª Edição do Desafio 75 Dias!`;
         document.getElementById("emailMensagem").value =
 `Parabéns a todos que chegaram até o final dos 75 dias de disciplina e saúde! 🎉
 
-🥇 Ganhador(a) da ${configCampanha.edicao}ª Edição: ${nomeCampeao}
-📊 Desempenho: ${scoreCampeao}
+${textoVencedor}
 💰 Total do Bolão: ${totalBolao}
 
 Confira o ranking completo e as fotos comparativas no painel:
@@ -1019,7 +1049,7 @@ Em breve avisaremos por aqui quando abrir a próxima edição! 🌟`;
 `A ${configCampanha.edicao}ª Edição do Desafio 75 Dias está aberta! 🌟
 
 📅 Data de início: ${dataIni}
-💰 Cota de participação: R$ 50,00 (com reembolso integral caso precise desistir — nosso foco é saúde!).
+💰 Cota de participação no bolão: R$ 50,00 (prazo até o último dia do desafio para concorrer ao prêmio em dinheiro; participação no ranking é gratuita e há reembolso integral caso pague e precise desistir).
 
 Como você já tem cadastro, basta entrar com seu e-mail e senha para confirmar sua participação:
 ${linkSite}
