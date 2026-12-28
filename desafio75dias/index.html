@@ -29,7 +29,7 @@
     .tabs { display: flex; margin: 20px 0; border-bottom: 2px solid #F1F2F6; }
     .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; color: #747D8C; user-select: none; }
     .tab.active { color: var(--topo); border-bottom: 3px solid var(--topo); }
-    input, textarea { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; font-family: inherit; }
+    input, textarea, select { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; font-family: inherit; background: white; }
     .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
     .btn-primary:hover { filter: brightness(0.95); }
     .msg-erro { background: var(--vermelho); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
@@ -66,10 +66,11 @@
     .badge-pago { font-size: 12px; padding: 3px 9px; border-radius: 20px; color: white; font-weight: bold; }
     .pago-sim { background: var(--verde); }
     .pago-nao { background: var(--vermelho); }
+    .badge-obj { font-size: 11px; padding: 3px 8px; border-radius: 20px; background: #F1F2F6; color: #2F3542; font-weight: bold; }
     .barra-bg { background: #F1F2F6; height: 14px; border-radius: 10px; overflow: hidden; margin-top: 8px; }
     .barra-fill { background: var(--verde); height: 100%; transition: width 0.3s; }
 
-    .caixa-nota-final { background: #FFF9E6; border: 2px solid var(--amarelo); border-radius: 12px; padding: 10px 14px; text-align: center; min-width: 135px; }
+    .caixa-nota-final { background: #FFF9E6; border: 2px solid var(--amarelo); border-radius: 12px; padding: 10px 14px; text-align: center; min-width: 140px; }
     .nota-valor { font-size: 24px; font-weight: 900; color: var(--topo); line-height: 1.1; }
     .nota-detalhe { font-size: 11px; color: #57606F; margin-top: 4px; line-height: 1.3; }
 
@@ -124,7 +125,7 @@
 <div id="telaLogin" class="login-wrapper">
     <div class="login-box">
         <h1>🌟 Desafio 75 Dias</h1>
-        <p style="text-align:center; color:#57606F; margin-top:0;">Foco na Saúde • Bolão R\$ 50,00 (Com Reembolso)</p>
+        <p style="text-align:center; color:#57606F; margin-top:0;">Foco na Saúde • Bolão R$ 50,00 (Com Reembolso)</p>
         <div id="msgAuth" class="msg-erro hidden"></div>
 
         <div class="tabs">
@@ -148,6 +149,11 @@
             <input type="email" id="cadEmail" placeholder="seu@email.com" required>
             <label>Senha (mínimo 6 caracteres)</label>
             <input type="password" id="cadSenha" placeholder="Crie uma senha" minlength="6" required>
+            <label>Seu Objetivo no Desafio</label>
+            <select id="cadObjetivo">
+                <option value="perder" selected>📉 Perder Peso (Padrão)</option>
+                <option value="ganhar">📈 Ganhar Peso (Massa Magra)</option>
+            </select>
             <label>Foto de Perfil (Opcional)</label>
             <input type="file" id="cadAvatar" accept="image/*">
             <button type="submit" id="btnCriarConta" class="btn-primary" style="background:var(--azul);">Participar do Desafio ✨</button>
@@ -177,10 +183,10 @@
 
     <div class="painel-topo">
         <div class="card-info card-bolao">
-            <div style="font-weight:bold; color:#57606F;" id="tituloEdicaoBolao">💰 MONTANTE DO BOLÃO (R\$ 50,00 / pessoa)</div>
-            <div class="valor-bolao" id="txtMontanteAtual">R\$ 0,00</div>
+            <div style="font-weight:bold; color:#57606F;" id="tituloEdicaoBolao">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
+            <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
             <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
-            <div class="regra-saude">💚 Objetivo é saúde: se precisar desistir, devolvemos seus R\$ 50,00 integralmente!</div>
+            <div class="regra-saude">💚 Objetivo é saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente!</div>
         </div>
 
         <div class="card-info">
@@ -210,7 +216,7 @@
     </div>
 
     <div class="container">
-        <h2>🏆 Ranking Oficial (Assiduidade + Peso Perdido)</h2>
+        <h2>🏆 Ranking Oficial (Assiduidade + Evolução de Peso)</h2>
         <div id="listaRanking">Carregando participantes...</div>
     </div>
 </div>
@@ -234,12 +240,12 @@
 
         <div class="regra-bloco" style="border-left-color: var(--verde);">
             <h3>2️⃣ Como Funciona a Pontuação (Cálculo Automático)</h3>
-            <p style="font-size:14px; margin:4px 0 8px;">A Nota Final de cada participante soma <strong>Assiduidade</strong> + <strong>Perda de Peso Proporcional</strong>:</p>
+            <p style="font-size:14px; margin:4px 0 8px;">Cada participante escolhe seu objetivo (<strong>📉 Perder Peso</strong> como padrão ou <strong>📈 Ganhar Peso</strong>). A Nota Final soma <strong>Assiduidade</strong> + <strong>Variação de Peso Conquistada</strong>:</p>
             <ul>
                 <li><strong>Nota de Assiduidade (0 a 10 pontos):</strong> Cada <strong>10%</strong> de dias 100% completos (5 de 5 metas) vale <strong>1 ponto inteiro</strong> (sem fração). Ex.: 100% = 10 pts | 85% = 8 pts | 50% = 5 pts.</li>
-                <li><strong>Nota de Peso Perdido (0 ou mais pontos):</strong> O sistema pega a diferença entre o seu <strong>primeiro peso</strong> e o seu <strong>último peso registrado</strong> e multiplica pela sua assiduidade:
-                    <div class="formula-box">Pontos de Peso = Quilos Perdidos × (Dias Completos ÷ 75)</div>
-                    <em>* Se você mantiver ou ganhar peso, a nota de peso fica em <strong>0,00</strong> (nunca negativa!), preservando seus pontos de assiduidade.</em>
+                <li><strong>Nota de Evolução de Peso (0 ou mais pontos):</strong> O sistema compara seu <strong>primeiro peso</strong> com o seu <strong>último peso registrado</strong> conforme o seu objetivo e multiplica pela sua assiduidade:
+                    <div class="formula-box">Pontos de Peso = Quilos Conquistados (Perdidos ou Ganhos) × (Dias Completos ÷ 75)</div>
+                    <em>* Se o resultado for contrário ao objetivo escolhido, a nota de peso fica em <strong>0,00</strong> (nunca negativa!), preservando seus pontos de assiduidade.</em>
                 </li>
             </ul>
         </div>
@@ -248,13 +254,12 @@
             <h3>3️⃣ Critérios de Desempate & Prêmio do Bolão</h3>
             <ul>
                 <li><strong>Vencedor(a):</strong> Quem tiver a maior <strong>Nota Final</strong> ao término do 75º dia leva o montante acumulado do bolão.</li>
-                <li><strong>Desempate (se der exatamente a mesma nota):</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior perda total de peso (kg).</li>
-                <li><strong>Regra de Saúde e Reembolso:</strong> Cota de R\$ 50,00 por participante. Como o foco principal é saúde, quem precisar desistir recebe o reembolso integral dos R\$ 50,00.</li>
+                <li><strong>Desempate (se der exatamente a mesma nota):</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg).</li>
+                <li><strong>Regra de Saúde e Reembolso:</strong> Cota de R$ 50,00 por participante. Como o foco principal é saúde, quem precisar desistir recebe o reembolso integral dos R$ 50,00.</li>
             </ul>
         </div>
     </div>
 </div>
-
 <!-- MODAL DISPARAR AVISO POR E-MAIL (ADMIN) -->
 <div id="modalEmail" class="modal hidden">
     <div class="modal-content" style="max-width:580px;">
@@ -287,6 +292,15 @@
         <span class="fechar-modal" onclick="fecharModal()">&times;</span>
         <h2 id="modalNome" style="margin:0; color:var(--topo);">Ficha de Progresso</h2>
         <p id="modalSubtitulo" style="margin:4px 0 10px; color:#57606F;"></p>
+
+        <div id="boxObjetivoUsuario" class="hidden" style="background:white; padding:10px 14px; border-radius:10px; margin-bottom:10px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; border:1px solid #DFE4EA;">
+            <strong>🎯 Meu Objetivo:</strong>
+            <select id="selectObjetivoFicha" onchange="alterarObjetivoUsuario()" style="width:auto; margin:0; padding:6px 10px;">
+                <option value="perder">📉 Perder Peso (Padrão)</option>
+                <option value="ganhar">📈 Ganhar Peso (Massa Magra)</option>
+            </select>
+            <span style="font-size:12px; color:#57606F;">(Define se você pontua por kg perdido ou kg ganho)</span>
+        </div>
 
         <div class="box-comparativo">
             <h3>📸 Comparativo de Evolução (Início • Meio • Final)</h3>
@@ -469,6 +483,7 @@ document.getElementById("formCadastro").addEventListener("submit", async (e) => 
     const nome = document.getElementById("cadNome").value.trim();
     const email = document.getElementById("cadEmail").value.trim();
     const senha = document.getElementById("cadSenha").value;
+    const objetivo = document.getElementById("cadObjetivo").value || "perder";
     const file = document.getElementById("cadAvatar").files[0];
 
     try {
@@ -481,6 +496,7 @@ document.getElementById("formCadastro").addEventListener("submit", async (e) => 
             nome,
             email,
             avatar: avatarBase64,
+            objetivo,
             pago: false,
             isAdmin,
             dias: {}
@@ -496,7 +512,7 @@ window.sair = () => signOut(auth);
 
 window.excluirMinhaConta = async () => {
     if (!usuarioLogado) return;
-    const confirma = confirm("⚠️ Tem certeza que deseja excluir sua conta e apagar seus registros?\n\nSe você já pagou os R\$ 50,00, avise o administrador para receber seu reembolso integral.");
+    const confirma = confirm("⚠️ Tem certeza que deseja excluir sua conta e apagar seus registros?\n\nSe você já pagou os R$ 50,00, avise o administrador para receber seu reembolso integral.");
     if (!confirma) return;
 
     try {
@@ -633,20 +649,29 @@ async function carregarPainel() {
             }
         }
 
+        const objetivo = u.objetivo || "perder";
         const percExato = (diasCompletos / 75) * 100;
-        const ptsAssiduidade = Math.floor(percExato / 10); // De 10% em 10% = 1 pt (sem fracionar)
-        const kgPerdidos = (primeiroPeso !== null && ultimoPeso !== null) ? (primeiroPeso - ultimoPeso) : 0;
-        const kgPerdidosValidos = Math.max(0, kgPerdidos); // Nunca negativo
-        const ptsPeso = kgPerdidosValidos * (diasCompletos / 75);
+        const ptsAssiduidade = Math.floor(percExato / 10);
+
+        let variacaoValida = 0;
+        let diffBruta = 0;
+        if (primeiroPeso !== null && ultimoPeso !== null) {
+            diffBruta = ultimoPeso - primeiroPeso;
+            variacaoValida = (objetivo === "ganhar") ? Math.max(0, diffBruta) : Math.max(0, -diffBruta);
+        }
+
+        const ptsPeso = variacaoValida * (diasCompletos / 75);
         const notaFinal = ptsAssiduidade + ptsPeso;
 
+        u.objetivo = objetivo;
         u.diasCompletos = diasCompletos;
         u.totalChecks = totalChecks;
         u.ultimaFoto = ultimaFoto;
         u.percentual = percExato.toFixed(1);
         u.primeiroPeso = primeiroPeso;
         u.ultimoPeso = ultimoPeso;
-        u.kgPerdidos = kgPerdidos;
+        u.variacaoValida = variacaoValida;
+        u.diffBruta = diffBruta;
         u.ptsAssiduidade = ptsAssiduidade;
         u.ptsPeso = ptsPeso;
         u.notaFinal = notaFinal;
@@ -667,12 +692,11 @@ async function carregarPainel() {
         🎯 Potencial total do grupo: <strong>${potencial}</strong>
     `;
 
-    // Ordenação: 1º Nota Final | 2º Dias Completos | 3º Total Metas | 4º Kg Perdidos
     todosUsuarios.sort((a, b) =>
         (b.notaFinal - a.notaFinal) ||
         (b.diasCompletos - a.diasCompletos) ||
         (b.totalChecks - a.totalChecks) ||
-        (b.kgPerdidos - a.kgPerdidos)
+        (b.variacaoValida - a.variacaoValida)
     );
 
     const container = document.getElementById("listaRanking");
@@ -687,6 +711,10 @@ async function carregarPainel() {
             ? `<span class="badge-pago pago-sim">💲 R$ 50 Pago</span>`
             : `<span class="badge-pago pago-nao">⏳ Pagamento Pendente</span>`;
 
+        const badgeObj = p.objetivo === "ganhar"
+            ? `<span class="badge-obj">📈 Ganhar Peso</span>`
+            : `<span class="badge-obj">📉 Perder Peso</span>`;
+
         const btnAdminPago = (perfilLogado && perfilLogado.isAdmin)
             ? `<button onclick="event.stopPropagation(); alternarPagamento('${p.uid}', ${!p.pago})" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #CCC; cursor:pointer;">${p.pago ? "Desmarcar / Reembolsar" : "Confirmar R$ 50"}</button>`
             : "";
@@ -697,11 +725,20 @@ async function carregarPainel() {
 
         let infoPesoTexto = "⚖️ Peso: aguardando registro";
         if (p.primeiroPeso !== null && p.ultimoPeso !== null) {
-            const diffStr = p.kgPerdidos > 0
-                ? `-${p.kgPerdidos.toFixed(1)} kg perdidos`
-                : p.kgPerdidos < 0
-                    ? `+${Math.abs(p.kgPerdidos).toFixed(1)} kg (0 pts extra)`
-                    : `0,0 kg (mantido)`;
+            let diffStr = "0,0 kg (mantido)";
+            if (p.objetivo === "perder") {
+                diffStr = p.diffBruta < 0
+                    ? `-${Math.abs(p.diffBruta).toFixed(1)} kg perdidos`
+                    : p.diffBruta > 0
+                        ? `+${p.diffBruta.toFixed(1)} kg (0 pts extra)`
+                        : "0,0 kg (mantido)";
+            } else {
+                diffStr = p.diffBruta > 0
+                    ? `+${p.diffBruta.toFixed(1)} kg ganhos`
+                    : p.diffBruta < 0
+                        ? `-${Math.abs(p.diffBruta).toFixed(1)} kg (0 pts extra)`
+                        : "0,0 kg (mantido)";
+            }
             infoPesoTexto = `⚖️ ${p.primeiroPeso.toFixed(1)} kg → ${p.ultimoPeso.toFixed(1)} kg (<strong>${diffStr}</strong>)`;
         }
 
@@ -712,7 +749,7 @@ async function carregarPainel() {
             <div class="posicao">${medalha}</div>
             <div class="foto-box"><img src="${fotoSrc}" alt="Foto"></div>
             <div class="dados-ficha">
-                <h3>${p.nome} ${badgePago} ${btnAdminPago} ${btnAdminExcluir}</h3>
+                <h3>${p.nome} ${badgeObj} ${badgePago} ${btnAdminPago} ${btnAdminExcluir}</h3>
                 <div style="font-size:13px; color:#57606F; line-height:1.5;">
                     📅 <strong>${p.diasCompletos}/75 dias completos</strong> (${p.percentual}%) • ${p.totalChecks} metas<br>
                     ${infoPesoTexto}
@@ -731,6 +768,14 @@ async function carregarPainel() {
         container.appendChild(card);
     });
 }
+
+window.alterarObjetivoUsuario = async () => {
+    if (!fichaAbertaUser || fichaAbertaUser.uid !== usuarioLogado.uid) return;
+    const novoObj = document.getElementById("selectObjetivoFicha").value;
+    await updateDoc(doc(db, "usuarios", usuarioLogado.uid), { objetivo: novoObj });
+    fichaAbertaUser.objetivo = novoObj;
+    alert(`✅ Objetivo atualizado para: ${novoObj === "ganhar" ? "📈 Ganhar Peso" : "📉 Perder Peso"}!`);
+};
 
 window.salvarDataInicio = async () => {
     const nova = document.getElementById("inputDataInicio").value;
@@ -791,7 +836,7 @@ window.aplicarModeloEmail = (tipo) => {
 `Tudo pronto! Amanhã (${dataIni}) começa oficialmente o nosso Desafio 75 Dias! 🚀
 
 💰 Montante atual do bolão: ${totalBolao} (${pagantes} participante(s) confirmado(s))
-📋 Lembre-se de registrar seu Peso Inicial amanhã no Dia 1 para a pontuação automática funcionar certinho!
+📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso) e registrar seu Peso Inicial amanhã no Dia 1!
 
 Acesse amanhã para registrar seu Dia 1:
 ${linkSite}
@@ -801,7 +846,7 @@ Foco na saúde e boa sorte a todos! 💪`;
         const campeao = todosUsuarios.length > 0 ? todosUsuarios[0] : null;
         const nomeCampeao = campeao ? campeao.nome : "A definir";
         const scoreCampeao = campeao
-            ? `Nota Final: ${campeao.notaFinal.toFixed(2)} pts (${campeao.diasCompletos}/75 dias • ${Math.max(0, campeao.kgPerdidos).toFixed(1)} kg perdidos)`
+            ? `Nota Final: ${campeao.notaFinal.toFixed(2)} pts (${campeao.diasCompletos}/75 dias • ${campeao.variacaoValida.toFixed(1)} kg conquistados)`
             : "";
 
         document.getElementById("emailAssunto").value = `🏆 Resultado Final — ${configCampanha.edicao}ª Edição do Desafio 75 Dias!`;
@@ -953,6 +998,12 @@ window.abrirFicha = (uid) => {
     document.getElementById("modalSubtitulo").innerText = ehDono
         ? "Regra Antifraude: Você só pode editar o dia de HOJE. Dias passados e futuros ficam bloqueados."
         : "Modo Visualização: Acompanhando o desempenho do integrante.";
+
+    const boxObj = document.getElementById("boxObjetivoUsuario");
+    boxObj.classList.toggle("hidden", !ehDono);
+    if (ehDono) {
+        document.getElementById("selectObjetivoFicha").value = fichaAbertaUser.objetivo || "perder";
+    }
 
     if (diaHoje >= 1 && diaHoje <= 75) {
         diaSelecionado = diaHoje;
