@@ -59,7 +59,7 @@
 
     /* Modal 75 Dias */
     .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 1000; overflow-y: auto; padding: 15px; }
-    .modal-content { background: var(--fundo); max-width: 960px; margin: 15px auto; border-radius: 18px; padding: 22px; position: relative; box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+    .modal-content { background: var(--fundo); max-width: 980px; margin: 15px auto; border-radius: 18px; padding: 22px; position: relative; box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
     .fechar-modal { position: absolute; right: 20px; top: 15px; font-size: 28px; font-weight: bold; cursor: pointer; color: var(--vermelho); }
     .grid-layout { display: grid; grid-template-columns: 300px 1fr; gap: 20px; margin-top: 15px; }
     @media (max-width: 780px) { .grid-layout { grid-template-columns: 1fr; } }
@@ -76,6 +76,19 @@
     .check-no { background: var(--vermelho); }
     .btn-salvar { background: var(--azul); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: bold; font-size: 15px; cursor: pointer; width: 100%; margin-top: 8px; }
     .foto-preview { max-width: 100%; max-height: 240px; border-radius: 10px; margin-top: 10px; border: 2px solid #EEE; }
+
+    /* Galeria Antes e Depois */
+    .box-comparativo { background: white; padding: 16px; border-radius: 14px; margin-top: 18px; border-top: 5px solid var(--azul); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .box-comparativo h3 { margin: 0 0 12px; font-size: 16px; color: var(--texto); display: flex; align-items: center; gap: 6px; }
+    .grid-antes-depois { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 560px) { .grid-antes-depois { grid-template-columns: 1fr; } }
+    .card-foto-comp { background: #F8F9FA; border-radius: 12px; padding: 10px; text-align: center; border: 1px solid #E9ECEF; }
+    .tag-comp { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: bold; color: white; margin-bottom: 8px; }
+    .tag-antes { background: #747D8C; }
+    .tag-depois { background: var(--verde); }
+    .card-foto-comp img { width: 100%; height: 240px; object-fit: cover; border-radius: 8px; display: block; background: #EAEAEA; }
+    .sem-foto-placeholder { width: 100%; height: 240px; border-radius: 8px; background: #F1F2F6; display: flex; align-items: center; justify-content: center; color: #747D8C; font-size: 13px; padding: 15px; border: 2px dashed #CED6E0; }
+    .legenda-comp { font-size: 12px; color: #57606F; margin-top: 8px; line-height: 1.4; }
 </style>
 </head>
 <body>
@@ -166,6 +179,12 @@
         <h2 id="modalNome" style="margin:0; color:var(--topo);">Ficha de Progresso</h2>
         <p id="modalSubtitulo" style="margin:4px 0 10px; color:#57606F;"></p>
 
+        <!-- GALERIA COMPARATIVA ANTES & DEPOIS -->
+        <div class="box-comparativo">
+            <h3>📸 Comparativo de Evolução (Antes & Depois)</h3>
+            <div id="galeriaComparativa" class="grid-antes-depois"></div>
+        </div>
+
         <div class="grid-layout">
             <div>
                 <div style="font-weight:bold; margin-bottom:8px;">📅 Mapa dos 75 Dias (Verde = 100% | Vermelho = Falta):</div>
@@ -221,7 +240,6 @@ function mostrarAviso(msg, sucesso = false) {
 <script type="module">
 import { firebaseConfig } from "./config.js";
 
-// Monta a URL em partes curtas para o navegador carregar sem nenhum corte
 const BASE_SDK = "https://" + "gstatic.com" + "/firebasejs/10.12.2/";
 const { initializeApp } = await import(BASE_SDK + "firebase-app.js");
 const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut } = await import(BASE_SDK + "firebase-auth.js");
@@ -484,6 +502,55 @@ window.abrirMinhaFicha = () => {
     if (usuarioLogado) abrirFicha(usuarioLogado.uid);
 };
 
+function renderizarGaleriaComparativa() {
+    const galeria = document.getElementById("galeriaComparativa");
+    if (!fichaAbertaUser) return;
+
+    let primeiroReg = null;
+    let ultimoReg = null;
+
+    for (let d = 1; d <= 75; d++) {
+        const reg = fichaAbertaUser.dias && fichaAbertaUser.dias[d];
+        if (reg && reg.foto) {
+            if (!primeiroReg) {
+                primeiroReg = { dia: d, ...reg };
+            }
+            ultimoReg = { dia: d, ...reg };
+        }
+    }
+
+    const htmlAntes = primeiroReg
+        ? `
+            <img src="${primeiroReg.foto}" alt="Foto Inicial">
+            <div class="legenda-comp">
+                <strong>Dia ${primeiroReg.dia}</strong> • ${calcularDataDia(primeiroReg.dia)}<br>
+                ${primeiroReg.peso ? `⚖️ Peso: <strong>${primeiroReg.peso}</strong>` : "⚖️ Peso não informado"}
+            </div>
+        `
+        : `<div class="sem-foto-placeholder">Nenhuma foto diária registrada ainda.<br>Envie sua foto do Dia 1 abaixo!</div>`;
+
+    const htmlDepois = (ultimoReg && ultimoReg.dia !== primeiroReg.dia)
+        ? `
+            <img src="${ultimoReg.foto}" alt="Foto Mais Recente">
+            <div class="legenda-comp">
+                <strong>Dia ${ultimoReg.dia}</strong> • ${calcularDataDia(ultimoReg.dia)}<br>
+                ${ultimoReg.peso ? `⚖️ Peso: <strong>${ultimoReg.peso}</strong>` : "⚖️ Peso não informado"}
+            </div>
+        `
+        : `<div class="sem-foto-placeholder">${primeiroReg ? "Aguardando próximos dias com foto para comparar a evolução." : "A foto mais recente aparecerá aqui automaticamente."}</div>`;
+
+    galeria.innerHTML = `
+        <div class="card-foto-comp">
+            <span class="tag-comp tag-antes">⏪ ANTES (Início)</span>
+            ${htmlAntes}
+        </div>
+        <div class="card-foto-comp">
+            <span class="tag-comp tag-depois">⏩ DEPOIS (Atual)</span>
+            ${htmlDepois}
+        </div>
+    `;
+}
+
 window.abrirFicha = (uid) => {
     fichaAbertaUser = todosUsuarios.find((u) => u.uid === uid);
     if (!fichaAbertaUser) return;
@@ -504,6 +571,7 @@ window.abrirFicha = (uid) => {
         if (feitos < 5) { diaSelecionado = i; break; }
     }
 
+    renderizarGaleriaComparativa();
     renderizarMapa();
     renderizarDia();
     document.getElementById("modalFicha").classList.remove("hidden");
@@ -593,6 +661,7 @@ window.salvarDia = async () => {
         [`dias.${diaSelecionado}`]: info
     });
 
+    renderizarGaleriaComparativa();
     renderizarDia();
     btn.innerText = "💾 Salvar Progresso do Dia";
     btn.disabled = false;
