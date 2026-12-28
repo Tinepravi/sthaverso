@@ -117,6 +117,11 @@
     .regra-bloco h3 { margin: 0 0 8px; font-size: 16px; color: var(--topo); }
     .regra-bloco ul { margin: 0; padding-left: 18px; line-height: 1.6; font-size: 14px; }
     .formula-box { background: #F1F2F6; padding: 10px 12px; border-radius: 8px; font-family: monospace; font-size: 13px; margin: 8px 0; color: #2F3542; }
+
+    /* Pix QR Code Box */
+    .pix-card { background: white; padding: 20px; border-radius: 14px; text-align: center; border: 2px solid var(--verde); }
+    .pix-qr-img { width: 220px; height: 220px; margin: 10px auto; display: block; border-radius: 12px; border: 4px solid #F1F2F6; background: white; }
+    .pix-copia-box { background: #F1F2F6; padding: 10px; border-radius: 8px; font-family: monospace; font-size: 11px; word-break: break-all; margin: 10px 0; color: #2F3542; max-height: 75px; overflow-y: auto; }
 </style>
 </head>
 <body>
@@ -186,6 +191,7 @@
             <div style="font-weight:bold; color:#57606F;" id="tituloEdicaoBolao">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
             <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
             <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
+            <button id="btnAbrirPixParticipante" class="hidden" onclick="abrirModalPixParticipante()" style="margin-top:10px; background:var(--verde); color:white; border:none; padding:9px 14px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:13px; width:100%;">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
             <div class="regra-saude">💚 Objetivo é saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente!</div>
         </div>
 
@@ -205,9 +211,10 @@
         <div class="admin-card">
             <div>
                 <strong>⚙️ Gestão de Campanhas (Administrador)</strong>
-                <div style="font-size:12px; color:#CED6E0;" id="subtituloAdminCampanha">Gerencie o ciclo das edições e envie avisos por e-mail.</div>
+                <div style="font-size:12px; color:#CED6E0;" id="subtituloAdminCampanha">Gerencie o ciclo das edições, chave Pix e avisos por e-mail.</div>
             </div>
             <div class="admin-btns">
+                <button class="btn-admin-acao" style="background:#9B59B6; color:white;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Inativo</span>)</button>
                 <button class="btn-admin-acao" style="background:#F39C12; color:white;" onclick="colocarEmEspera()">⏸️ Encerrar / Aguardar Próxima</button>
                 <button class="btn-admin-acao" style="background:var(--verde); color:white;" onclick="iniciarNovaEdicao()">🔄 Resetar para Nova Edição</button>
                 <button class="btn-admin-acao" style="background:#0984E3; color:white;" onclick="abrirModalEmail()">📩 Disparar Aviso por E-mail</button>
@@ -254,12 +261,58 @@
             <h3>3️⃣ Critérios de Desempate & Prêmio do Bolão</h3>
             <ul>
                 <li><strong>Vencedor(a):</strong> Quem tiver a maior <strong>Nota Final</strong> ao término do 75º dia leva o montante acumulado do bolão.</li>
-                <li><strong>Desempate (se der exatamente a mesma nota):</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg).</li>
+                <li><strong>Desempate (se der exatamente a mesma nota):</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg); 4º) Ordem alfabética.</li>
                 <li><strong>Regra de Saúde e Reembolso:</strong> Cota de R$ 50,00 por participante. Como o foco principal é saúde, quem precisar desistir recebe o reembolso integral dos R$ 50,00.</li>
             </ul>
         </div>
     </div>
 </div>
+<!-- MODAL CONFIGURAR PIX (APENAS ADMIN) -->
+<div id="modalConfigPix" class="modal hidden">
+    <div class="modal-content" style="max-width:480px;">
+        <span class="fechar-modal" onclick="document.getElementById('modalConfigPix').classList.add('hidden')">&times;</span>
+        <h2 style="margin-top:0; color:#9B59B6;">💳 Configurar Chave Pix do Bolão</h2>
+        <p style="font-size:13px; color:#57606F; margin-bottom:12px;">
+            Enquanto a <strong>Chave Pix</strong> estiver vazia, nenhum botão de pagamento aparece para os participantes. Assim que você preencher e salvar, o QR Code de <strong>R$ 50,00</strong> fica disponível para quem já estiver logado.
+        </p>
+
+        <label><strong>Chave Pix (Aleatória, CPF, E-mail ou Celular):</strong></label>
+        <input type="text" id="inputPixChave" placeholder="Deixe vazio para manter oculto">
+
+        <label><strong>Nome do Titular (sem acentos):</strong></label>
+        <input type="text" id="inputPixNome" placeholder="Ex: TIAGO PINHEIRO">
+
+        <label><strong>Cidade (sem acentos):</strong></label>
+        <input type="text" id="inputPixCidade" placeholder="Ex: MARACANAU">
+
+        <button class="btn-primary" style="background:#9B59B6;" onclick="salvarConfigPix()">💾 Salvar Configuração Pix</button>
+    </div>
+</div>
+
+<!-- MODAL PAGAR COTA PIX (PARTICIPANTES LOGADOS - SÓ APARECE QUANDO ATIVADO) -->
+<div id="modalPixParticipante" class="modal hidden">
+    <div class="modal-content" style="max-width:460px;">
+        <span class="fechar-modal" onclick="document.getElementById('modalPixParticipante').classList.add('hidden')">&times;</span>
+        <h2 style="margin-top:0; color:#27AE60; text-align:center;">📲 Pagar Cota do Bolão</h2>
+        <div class="pix-card">
+            <div style="font-size:13px; color:#57606F;">Valor exato da cota:</div>
+            <div style="font-size:28px; font-weight:900; color:#27AE60; margin:2px 0;">R$ 50,00</div>
+            <div style="font-size:12px; color:#57606F;" id="txtTitularPixModal"></div>
+
+            <img id="imgQrCodePix" class="pix-qr-img" src="" alt="QR Code Pix R$ 50,00">
+
+            <div style="font-size:12px; font-weight:bold; color:#2F3542; margin-top:8px;">Pix Copia e Cola:</div>
+            <div id="txtPixCopiaCola" class="pix-copia-box"></div>
+
+            <button class="btn-primary" onclick="copiarCodigoPix()">📋 Copiar Código Pix</button>
+            <div id="msgCopiadoPix" style="font-size:12px; color:#27AE60; font-weight:bold; margin-top:8px;"></div>
+            <p style="font-size:11px; color:#57606F; margin-top:10px; line-height:1.4;">
+                💚 Após realizar o Pix, avise o administrador para confirmar sua cota no ranking. Lembre-se: caso precise desistir por saúde, devolvemos os R$ 50,00 integralmente!
+            </p>
+        </div>
+    </div>
+</div>
+
 <!-- MODAL DISPARAR AVISO POR E-MAIL (ADMIN) -->
 <div id="modalEmail" class="modal hidden">
     <div class="modal-content" style="max-width:580px;">
@@ -387,10 +440,47 @@ const METAS_TEXTO = [
 
 let usuarioLogado = null;
 let perfilLogado = null;
-let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1 };
+let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1, pixChave: "", pixNome: "BOLAO 75 DIAS", pixCidade: "BRASIL" };
 let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
+
+// GERADOR OFICIAL BR CODE PIX (EMV + CRC16)
+function gerarPayloadPix(chave, nome, cidade, valor) {
+    const limpar = (str, max) => str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zA-Z0-9 ]/g, "").trim().toUpperCase().substring(0, max) || "BOLAO";
+    const f = (id, val) => id + String(val.length).padStart(2, "0") + val;
+
+    const nomeLimpo = limpar(nome, 25);
+    const cidadeLimpa = limpar(cidade, 15);
+    const valorStr = Number(valor).toFixed(2);
+
+    const gui = f("00", "br.gov.bcb.pix");
+    const key = f("01", chave.trim());
+    const merchantAccount = f("26", gui + key);
+    const additionalData = f("62", f("05", "DESAFIO75"));
+
+    const semCrc =
+        f("00", "01") +
+        merchantAccount +
+        f("52", "0000") +
+        f("53", "986") +
+        f("54", valorStr) +
+        f("58", "BR") +
+        f("59", nomeLimpo) +
+        f("60", cidadeLimpa) +
+        additionalData +
+        "6304";
+
+    let crc = 0xFFFF;
+    for (let i = 0; i < semCrc.length; i++) {
+        crc ^= semCrc.charCodeAt(i) << 8;
+        for (let j = 0; j < 8; j++) {
+            crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1);
+            crc &= 0xFFFF;
+        }
+    }
+    return semCrc + crc.toString(16).toUpperCase().padStart(4, "0");
+}
 
 function extrairNumeroPeso(texto) {
     if (!texto) return null;
@@ -534,7 +624,6 @@ window.excluirUsuarioAdmin = async (uidAlvo, nomeAlvo) => {
     if (!confirm(`Remover a ficha de "${nomeAlvo}" do ranking? (Lembre-se de devolver os R$ 50,00 caso já tenha pago).`)) return;
     await deleteDoc(doc(db, "usuarios", uidAlvo));
     await carregarPainel();
-    iniciarEscutaAoVivo();
 };
 
 onAuthStateChanged(auth, async (user) => {
@@ -543,6 +632,7 @@ onAuthStateChanged(auth, async (user) => {
         document.getElementById("telaLogin").classList.add("hidden");
         document.getElementById("telaApp").classList.remove("hidden");
         await carregarPainel();
+        iniciarEscutaAoVivo();
     } else {
         usuarioLogado = null;
         document.getElementById("telaLogin").classList.remove("hidden");
@@ -578,11 +668,19 @@ async function carregarPainel() {
         configCampanha = {
             status: dados.status || "ativa",
             dataInicio: dados.dataInicio || "2027-01-04",
-            edicao: dados.edicao || 1
+            edicao: dados.edicao || 1,
+            pixChave: dados.pixChave || "",
+            pixNome: dados.pixNome || "BOLAO 75 DIAS",
+            pixCidade: dados.pixCidade || "BRASIL"
         };
     } else {
         await setDoc(configRef, configCampanha);
     }
+
+    const pixAtivo = Boolean(configCampanha.pixChave && configCampanha.pixChave.trim().length > 0);
+    document.getElementById("btnAbrirPixParticipante").classList.toggle("hidden", !pixAtivo);
+    const statusPixEl = document.getElementById("statusPixAdmin");
+    if (statusPixEl) statusPixEl.innerText = pixAtivo ? "Ativo" : "Oculto";
 
     document.getElementById("tituloEdicaoBolao").innerText = `💰 BOLÃO — ${configCampanha.edicao}ª EDIÇÃO (R$ 50,00 / pessoa)`;
 
@@ -686,11 +784,10 @@ async function carregarPainel() {
     }
 
     const atual = (pagantes * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-    const potencial = (todosUsuarios.length * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
     document.getElementById("txtMontanteAtual").innerText = atual;
     document.getElementById("txtDetalhesBolao").innerHTML = `
-        ✅ ${pagantes} de ${todosUsuarios.length} pagantes confirmados<br>
-        🎯 Potencial total do grupo: <strong>${potencial}</strong>
+        👥 <strong>${todosUsuarios.length}</strong> participante(s) inscrito(s) no desafio<br>
+        ✅ <strong>${pagantes}</strong> cota(s) paga(s) confirmada(s) no prêmio
     `;
 
     todosUsuarios.sort((a, b) =>
@@ -783,6 +880,50 @@ function iniciarEscutaAoVivo() {
     });
 }
 
+// FUNÇÕES DO PIX (ADMIN E PARTICIPANTE)
+window.abrirModalConfigPix = () => {
+    if (!perfilLogado || !perfilLogado.isAdmin) return;
+    document.getElementById("inputPixChave").value = configCampanha.pixChave || "";
+    document.getElementById("inputPixNome").value = configCampanha.pixNome || "";
+    document.getElementById("inputPixCidade").value = configCampanha.pixCidade || "";
+    document.getElementById("modalConfigPix").classList.remove("hidden");
+};
+
+window.salvarConfigPix = async () => {
+    if (!perfilLogado || !perfilLogado.isAdmin) return;
+    const pixChave = document.getElementById("inputPixChave").value.trim();
+    const pixNome = document.getElementById("inputPixNome").value.trim() || "BOLAO 75 DIAS";
+    const pixCidade = document.getElementById("inputPixCidade").value.trim() || "BRASIL";
+
+    await updateDoc(doc(db, "config", "geral"), {
+        pixChave,
+        pixNome,
+        pixCidade
+    });
+
+    document.getElementById("modalConfigPix").classList.add("hidden");
+    alert(pixChave
+        ? "✅ Chave Pix ativada! O botão de QR Code R$ 50,00 já está visível para os participantes."
+        : "🔒 Chave Pix removida! O botão de pagamento voltou a ficar oculto.");
+};
+
+window.abrirModalPixParticipante = () => {
+    if (!configCampanha.pixChave) return;
+    const payload = gerarPayloadPix(configCampanha.pixChave, configCampanha.pixNome, configCampanha.pixCidade, VALOR_COTA);
+    const QR_API = "//" + "qrserver.com" + "/v1/create-qr-code/?size=240x240&data=";
+
+    document.getElementById("txtTitularPixModal").innerText = `Titular: ${configCampanha.pixNome}`;
+    document.getElementById("imgQrCodePix").src = QR_API + encodeURIComponent(payload);
+    document.getElementById("txtPixCopiaCola").innerText = payload;
+    document.getElementById("msgCopiadoPix").innerText = "";
+    document.getElementById("modalPixParticipante").classList.remove("hidden");
+};
+
+window.copiarCodigoPix = async () => {
+    const codigo = document.getElementById("txtPixCopiaCola").innerText;
+    await navigator.clipboard.writeText(codigo);
+    document.getElementById("msgCopiadoPix").innerText = "✅ Código Pix copiado! Abra o app do seu banco e cole na opção Pix Copia e Cola.";
+};
 
 window.alterarObjetivoUsuario = async () => {
     if (!fichaAbertaUser || fichaAbertaUser.uid !== usuarioLogado.uid) return;
@@ -798,23 +939,19 @@ window.salvarDataInicio = async () => {
         alert("Selecione uma data no calendário primeiro.");
         return;
     }
-    await setDoc(doc(db, "config", "geral"), {
+    await updateDoc(doc(db, "config", "geral"), {
         status: "ativa",
-        dataInicio: nova,
-        edicao: configCampanha.edicao
+        dataInicio: nova
     });
-    await carregarPainel();
     alert("📅 Data definida e campanha ativada!");
 };
 
 window.colocarEmEspera = async () => {
     if (!confirm("Colocar o sistema em modo 'Aguardando Próxima Edição (Sem Data)'?\n\nAs contas continuam salvas e o preenchimento diário fica pausado até você definir a próxima data.")) return;
-    await setDoc(doc(db, "config", "geral"), {
+    await updateDoc(doc(db, "config", "geral"), {
         status: "aguardando",
-        dataInicio: "",
-        edicao: configCampanha.edicao
+        dataInicio: ""
     });
-    await carregarPainel();
 };
 
 window.iniciarNovaEdicao = async () => {
@@ -829,13 +966,12 @@ window.iniciarNovaEdicao = async () => {
         });
     }
 
-    await setDoc(doc(db, "config", "geral"), {
+    await updateDoc(doc(db, "config", "geral"), {
         status: "aguardando",
         dataInicio: "",
         edicao: proxEdicao
     });
 
-    await carregarPainel();
     alert(`✅ ${proxEdicao}ª Edição preparada! Agora defina a data de início e clique em 'Disparar Aviso por E-mail'.`);
 };
 
@@ -850,7 +986,8 @@ window.aplicarModeloEmail = (tipo) => {
         document.getElementById("emailMensagem").value =
 `Tudo pronto! Amanhã (${dataIni}) começa oficialmente o nosso Desafio 75 Dias! 🚀
 
-💰 Montante atual do bolão: ${totalBolao} (${pagantes} participante(s) confirmado(s))
+👥 Participantes inscritos: ${todosUsuarios.length} (${pagantes} cota(s) paga(s) até agora)
+💰 Montante real acumulado no prêmio: ${totalBolao} (o pagamento da cota de R$ 50,00 pode ser feito depois, e só entra no prêmio após confirmado!)
 📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso) e registrar seu Peso Inicial amanhã no Dia 1!
 
 Acesse amanhã para registrar seu Dia 1:
@@ -939,7 +1076,6 @@ window.enviarAvisoParaTodos = async () => {
 
 window.alternarPagamento = async (uidAlvo, novoStatus) => {
     await updateDoc(doc(db, "usuarios", uidAlvo), { pago: novoStatus });
-    await carregarPainel();
 };
 
 window.abrirMinhaFicha = () => {
@@ -1036,7 +1172,6 @@ window.abrirFicha = (uid) => {
 
 window.fecharModal = async () => {
     document.getElementById("modalFicha").classList.add("hidden");
-    await carregarPainel();
 };
 
 function obterDadosDia(dia) {
