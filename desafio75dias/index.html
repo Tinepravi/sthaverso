@@ -245,15 +245,16 @@
                 <li><strong>🏃 Exercício Físico:</strong> 45 minutos de atividade física diária (pelo menos uma parte ao ar livre).</li>
                 <li><strong>💧 Hidratação:</strong> Beber pelo menos 1,5 litro de água por dia.</li>
                 <li><strong>📖 Leitura:</strong> Ler 10 páginas de um livro todos os dias.</li>
-                <li><strong>📸 Foto de Progresso:</strong> Tirar 1 foto diária e registrar seu peso no início e nas pesagens ao longo do desafio.</li>
+                <li><strong>📸 Foto de Progresso:</strong> Tirar 1 foto diária e registrar seu peso no início (Dias 1 a 5) e no fim (Dias 71 a 75).</li>
             </ul>
         </div>
 
         <div class="regra-bloco" style="border-left-color: var(--verde);">
-            <h3>2️⃣ Como Funciona a Pontuação & Trava Antifraude de Modalidade</h3>
+            <h3>2️⃣ Pontuação & Regras Antifraude (Modalidade e Pesagem)</h3>
             <p style="font-size:14px; margin:4px 0 8px;">Cada participante escolhe seu objetivo (<strong>📉 Perder Peso</strong> como padrão ou <strong>📈 Ganhar Peso</strong>). A Nota Final soma <strong>Assiduidade</strong> + <strong>Variação de Peso Conquistada</strong>:</p>
             <ul>
-                <li><strong>🔒 Trava da Modalidade (Antifraude):</strong> Você pode alterar seu objetivo livremente <strong>antes do início do desafio</strong>. A partir do <strong>Dia 1</strong>, a modalidade fica bloqueada na ficha do participante (evitando trocas de última hora) e só pode ser alterada pela <strong>Administração</strong> em caso de erro legítimo.</li>
+                <li><strong>🔒 Trava da Modalidade:</strong> Você pode alterar seu objetivo livremente <strong>antes do início do desafio</strong>. A partir do <strong>Dia 1</strong>, a modalidade fica bloqueada na ficha do participante (evitando trocas de última hora) e só pode ser alterada pela <strong>Administração</strong> em caso de erro legítimo.</li>
+                <li><strong>⚖️ Pesagem Obrigatória (Início e Fim) & Auditoria Visual:</strong> No dia a dia o peso é opcional, mas registrar um peso válido no <strong>Início (Dias 1 a 5)</strong> e no <strong>Fim (Dias 71 a 75)</strong> é obrigatório. Quem omitir o peso inicial ou final sofre <strong>penalidade de -50% na Nota de Assiduidade</strong> e zera os pontos de peso. Além disso, as <strong>3 fotos comparativas (Início, Meio e Final)</strong> ficam visíveis na ficha para auditoria do grupo contra fraudes.</li>
                 <li><strong>Nota de Assiduidade (0 a 10 pontos):</strong> Cada <strong>10%</strong> de dias 100% completos (5 de 5 metas) vale <strong>1 ponto inteiro</strong> (sem fração). Ex.: 100% = 10 pts | 85% = 8 pts | 50% = 5 pts.</li>
                 <li><strong>Nota de Evolução de Peso (0 ou mais pontos):</strong> O sistema compara seu <strong>primeiro peso</strong> com o seu <strong>último peso registrado</strong> conforme o seu objetivo e multiplica pela sua assiduidade:
                     <div class="formula-box">Pontos de Peso = Quilos Conquistados (Perdidos ou Ganhos) × (Dias Completos ÷ 75)</div>
@@ -383,14 +384,14 @@
 
                 <hr style="border:none; border-top:1px solid #EEE; margin:15px 0;">
 
-                <label><strong>⚖️ Peso Atual (kg) — Importante para a pontuação:</strong></label>
+                <label><strong>⚖️ Peso Atual (kg) — Obrigatório no Início (Dias 1–5) e Fim (Dias 71–75):</strong></label>
                 <input type="text" id="inputPeso" placeholder="Ex: 68,5 kg">
 
                 <label><strong>📚 Livro / Páginas lidas:</strong></label>
                 <input type="text" id="inputLivro" placeholder="Ex: Hábitos Atômicos - pág. 10 a 20">
 
-                <label><strong>💬 Como foi o dia:</strong></label>
-                <input type="text" id="inputNota" placeholder="Resumo do dia...">
+                <label><strong>💬 Como foi o dia (opcional — gera resumo automático se deixar vazio):</strong></label>
+                <input type="text" id="inputNota" placeholder="Deixe vazio para resumo automático das metas...">
 
                 <div id="areaUpload">
                     <label><strong>📸 Foto do Dia (Progresso):</strong></label>
@@ -748,6 +749,8 @@ async function carregarPainel() {
         let ultimaFoto = u.avatar || "";
         let primeiroPeso = null;
         let ultimoPeso = null;
+        let temPesoInicial = false;
+        let temPesoFinal = false;
 
         for (let i = 1; i <= 75; i++) {
             const reg = (u.dias && u.dias[i]) ? u.dias[i] : null;
@@ -762,17 +765,28 @@ async function carregarPainel() {
                 if (pNum !== null) {
                     if (primeiroPeso === null) primeiroPeso = pNum;
                     ultimoPeso = pNum;
+                    if (i <= 5) temPesoInicial = true;
+                    if (i >= 71) temPesoFinal = true;
                 }
             }
         }
 
         const objetivo = u.objetivo || "perder";
         const percExato = (diasCompletos / 75) * 100;
-        const ptsAssiduidade = Math.floor(percExato / 10);
+        let ptsAssiduidade = Math.floor(percExato / 10);
+
+        const diaHojeCalc = obterDiaAtualReal();
+        const faltaPesoInicial = (diaHojeCalc >= 1 && !temPesoInicial);
+        const faltaPesoFinal = (diaHojeCalc >= 71 && !temPesoFinal);
+        const penalizadoPeso = faltaPesoInicial || faltaPesoFinal;
+
+        if (penalizadoPeso) {
+            ptsAssiduidade = Math.floor(ptsAssiduidade * 0.5);
+        }
 
         let variacaoValida = 0;
         let diffBruta = 0;
-        if (primeiroPeso !== null && ultimoPeso !== null) {
+        if (!penalizadoPeso && primeiroPeso !== null && ultimoPeso !== null) {
             diffBruta = ultimoPeso - primeiroPeso;
             variacaoValida = (objetivo === "ganhar") ? Math.max(0, diffBruta) : Math.max(0, -diffBruta);
         }
@@ -792,6 +806,9 @@ async function carregarPainel() {
         u.ptsAssiduidade = ptsAssiduidade;
         u.ptsPeso = ptsPeso;
         u.notaFinal = notaFinal;
+        u.penalizadoPeso = penalizadoPeso;
+        u.faltaPesoInicial = faltaPesoInicial;
+        u.faltaPesoFinal = faltaPesoFinal;
         todosUsuarios.push(u);
     });
 
@@ -840,7 +857,7 @@ async function carregarPainel() {
             ? `<button onclick="event.stopPropagation(); excluirUsuarioAdmin('${p.uid}', '${p.nome.replace(/'/g, "")}')" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #FF4757; color:#FF4757; background:white; cursor:pointer;">🗑️ Remover</button>`
             : "";
 
-        let infoPesoTexto = "⚖️ Peso: aguardando registro";
+        let infoPesoTexto = "⚖️ Peso: aguardando registro inicial (Dias 1 a 5)";
         if (p.primeiroPeso !== null && p.ultimoPeso !== null) {
             let diffStr = "0,0 kg (mantido)";
             if (p.objetivo === "perder") {
@@ -857,6 +874,11 @@ async function carregarPainel() {
                         : "0,0 kg (mantido)";
             }
             infoPesoTexto = `⚖️ ${p.primeiroPeso.toFixed(1)} kg → ${p.ultimoPeso.toFixed(1)} kg (<strong>${diffStr}</strong>)`;
+        }
+        if (p.faltaPesoInicial) {
+            infoPesoTexto += ` <span style="color:#D63031; font-weight:bold;">• ⚠️ Penalidade -50%: registre o Peso Inicial (Dias 1 a 5)!</span>`;
+        } else if (p.faltaPesoFinal) {
+            infoPesoTexto += ` <span style="color:#D63031; font-weight:bold;">• ⚠️ Penalidade -50%: registre o Peso Final (Dias 71 a 75)!</span>`;
         }
 
         const card = document.createElement("div");
@@ -1020,7 +1042,7 @@ window.aplicarModeloEmail = (tipo) => {
 💰 Montante real acumulado no prêmio: ${totalBolao}
 ⚠️ Regra do Bolão: Todos podem participar gratuitamente, mas somente quem quitar a cota de R$ 50,00 até o último dia (${dataLimiteFormatada}) poderá receber o prêmio. Se o 1º colocado não tiver pago, o prêmio vai para o pagante mais bem rankeado!
 
-📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso — a troca trava após o Dia 1!) e registrar seu Peso Inicial amanhã no Dia 1!
+📋 Lembre-se de conferir seu objetivo (Perder ou Ganhar Peso — a troca trava após o Dia 1!) e registrar seu Peso Inicial obrigatório nos Dias 1 a 5!
 
 Acesse amanhã para registrar seu Dia 1:
 ${linkSite}
@@ -1348,7 +1370,17 @@ window.salvarDia = async () => {
     const info = obterDadosDia(diaSelecionado);
     info.peso = document.getElementById("inputPeso").value.trim();
     info.livro = document.getElementById("inputLivro").value.trim();
-    info.nota = document.getElementById("inputNota").value.trim();
+
+    const notaDigitada = document.getElementById("inputNota").value.trim();
+    if (notaDigitada) {
+        info.nota = notaDigitada;
+    } else {
+        const feitas = info.checks.filter(Boolean).length;
+        const faltam = METAS_TEXTO.filter((_, i) => !info.checks[i]).map(t => t.split(" — ")[0]);
+        info.nota = feitas === 5
+            ? "✅ Dia 100% concluído (5/5 metas)!"
+            : `📋 ${feitas}/5 metas concluídas (Faltou: ${faltam.join(", ")})`;
+    }
 
     const fileInput = document.getElementById("inputFoto");
     if (fileInput.files.length > 0) {
