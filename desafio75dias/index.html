@@ -370,7 +370,7 @@ const EMAILJS_PUBLIC_KEY  = "bZjfT0nlvA0yIsTG8";
 const BASE_SDK = "//" + "www." + "gstatic.com" + "/firebasejs/10.12.2/";
 const { initializeApp } = await import(BASE_SDK + "firebase-app.js");
 const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut, deleteUser } = await import(BASE_SDK + "firebase-auth.js");
-const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, deleteDoc, collection } = await import(BASE_SDK + "firebase-firestore.js");
+const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, deleteDoc, collection, onSnapshot } = await import(BASE_SDK + "firebase-firestore.js");
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -534,6 +534,7 @@ window.excluirUsuarioAdmin = async (uidAlvo, nomeAlvo) => {
     if (!confirm(`Remover a ficha de "${nomeAlvo}" do ranking? (Lembre-se de devolver os R$ 50,00 caso já tenha pago).`)) return;
     await deleteDoc(doc(db, "usuarios", uidAlvo));
     await carregarPainel();
+    iniciarEscutaAoVivo();
 };
 
 onAuthStateChanged(auth, async (user) => {
@@ -769,6 +770,19 @@ async function carregarPainel() {
         container.appendChild(card);
     });
 }
+
+let escutaAtiva = false;
+function iniciarEscutaAoVivo() {
+    if (escutaAtiva) return;
+    escutaAtiva = true;
+    onSnapshot(collection(db, "usuarios"), () => {
+        if (usuarioLogado) carregarPainel();
+    });
+    onSnapshot(doc(db, "config", "geral"), () => {
+        if (usuarioLogado) carregarPainel();
+    });
+}
+
 
 window.alterarObjetivoUsuario = async () => {
     if (!fichaAbertaUser || fichaAbertaUser.uid !== usuarioLogado.uid) return;
