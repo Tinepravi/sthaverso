@@ -23,7 +23,7 @@
     .login-box { background: #FFF; padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 420px; border-top: 8px solid var(--topo); }
     .login-box h1 { text-align: center; color: var(--topo); margin: 0 0 5px; }
     .tabs { display: flex; margin: 20px 0; border-bottom: 2px solid #F1F2F6; }
-    .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; color: #747D8C; }
+    .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; color: #747D8C; user-select: none; }
     .tab.active { color: var(--topo); border-bottom: 3px solid var(--topo); }
     input { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; }
     .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
@@ -106,7 +106,7 @@
             <input type="password" id="cadSenha" placeholder="Crie uma senha" minlength="6" required>
             <label>Foto de Perfil (Opcional)</label>
             <input type="file" id="cadAvatar" accept="image/*">
-            <button type="submit" class="btn-primary" style="background:var(--azul);">Participar do Bolão ✨</button>
+            <button type="submit" id="btnCriarConta" class="btn-primary" style="background:var(--azul);">Participar do Bolão ✨</button>
         </form>
     </div>
 </div>
@@ -188,29 +188,29 @@
     </div>
 </div>
 
+<!-- Script clássico para troca de abas funcionar imediatamente -->
+<script>
+function alternarAba(aba) {
+    document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
+    document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
+    document.getElementById("tabEntrar").classList.toggle("active", aba === "login");
+    document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
+    document.getElementById("erroAuth").classList.add("hidden");
+}
+
+function mostrarErro(msg) {
+    const el = document.getElementById("erroAuth");
+    el.innerText = msg;
+    el.classList.remove("hidden");
+}
+</script>
+
+<!-- Módulo Firebase apontando para ./config.js -->
 <script type="module">
 import { initializeApp } from "https://gstatic.com";
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://gstatic.com";
 import { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } from "https://gstatic.com";
-
-// =========================================================================
-// COLE AQUI A CONFIGURAÇÃO DO SEU PROJETO FIREBASE:
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
-const firebaseConfig = {
-  apiKey: "AIzaSyBdzj95zPdey4kHqMhws7NVS9wXxmqceI4",
-  authDomain: "projeto75dias-56109.firebaseapp.com",
-  projectId: "projeto75dias-56109",
-  storageBucket: "projeto75dias-56109.firebasestorage.app",
-  messagingSenderId: "900955998229",
-  appId: "1:900955998229:web:a4dcbd76441766bb56661c"
-};
-
-// =========================================================================
+import { firebaseConfig } from "./config.js";
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -232,7 +232,6 @@ let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
 
-// Redimensiona e comprime imagem no navegador (evita custo de Storage e mantém rápido)
 function comprimirImagemBase64(file) {
     return new Promise((resolve) => {
         if (!file) return resolve("");
@@ -255,24 +254,14 @@ function comprimirImagemBase64(file) {
     });
 }
 
-window.alternarAba = (aba) => {
-    document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
-    document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
-    document.getElementById("tabEntrar").classList.toggle("active", aba === "login");
-    document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
-    document.getElementById("erroAuth").classList.add("hidden");
-};
-
-function mostrarErro(msg) {
-    const el = document.getElementById("erroAuth");
-    el.innerText = msg;
-    el.classList.remove("hidden");
-}
-
 window.fazerLogin = async (e) => {
     e.preventDefault();
     try {
-        await signInWithEmailAndPassword(auth, document.getElementById("loginEmail").value, document.getElementById("loginSenha").value);
+        await signInWithEmailAndPassword(
+            auth,
+            document.getElementById("loginEmail").value.trim(),
+            document.getElementById("loginSenha").value
+        );
     } catch (err) {
         mostrarErro("E-mail ou senha inválidos!");
     }
@@ -280,6 +269,10 @@ window.fazerLogin = async (e) => {
 
 window.fazerCadastro = async (e) => {
     e.preventDefault();
+    const btn = document.getElementById("btnCriarConta");
+    btn.disabled = true;
+    btn.innerText = "⏳ Criando conta...";
+
     const nome = document.getElementById("cadNome").value.trim();
     const email = document.getElementById("cadEmail").value.trim();
     const senha = document.getElementById("cadSenha").value;
@@ -288,7 +281,7 @@ window.fazerCadastro = async (e) => {
     try {
         const cred = await createUserWithEmailAndPassword(auth, email, senha);
         const snapExistentes = await getDocs(collection(db, "usuarios"));
-        const isAdmin = snapExistentes.empty; // Primeiro cadastro vira Admin automaticamente
+        const isAdmin = snapExistentes.empty;
         const avatarBase64 = await comprimirImagemBase64(file);
 
         await setDoc(doc(db, "usuarios", cred.user.uid), {
@@ -301,6 +294,8 @@ window.fazerCadastro = async (e) => {
         });
     } catch (err) {
         mostrarErro("Erro ao cadastrar: " + err.message);
+        btn.disabled = false;
+        btn.innerText = "Participar do Bolão ✨";
     }
 };
 
@@ -334,7 +329,6 @@ function calcularDataDia(numeroDia) {
 }
 
 async function carregarPainel() {
-    // 1. Carrega data de início global
     const configRef = doc(db, "config", "geral");
     const configSnap = await getDoc(configRef);
     if (configSnap.exists()) {
@@ -353,7 +347,6 @@ async function carregarPainel() {
     `;
     document.getElementById("inputDataInicio").value = dataInicioGlobal;
 
-    // 2. Carrega todos os participantes
     const snapUsers = await getDocs(collection(db, "usuarios"));
     todosUsuarios = [];
     let pagantes = 0;
@@ -389,7 +382,6 @@ async function carregarPainel() {
         document.getElementById("boxAdminData").classList.toggle("hidden", !perfilLogado.isAdmin);
     }
 
-    // 3. Atualiza Bolão
     const atual = (pagantes * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
     const potencial = (todosUsuarios.length * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
     document.getElementById("txtMontanteAtual").innerText = atual;
@@ -398,7 +390,6 @@ async function carregarPainel() {
         🎯 Potencial total do grupo: <strong>${potencial}</strong>
     `;
 
-    // 4. Ordena e renderiza Ranking
     todosUsuarios.sort((a, b) => (b.diasCompletos - a.diasCompletos) || (b.totalChecks - a.totalChecks));
 
     const container = document.getElementById("listaRanking");
@@ -463,7 +454,6 @@ window.abrirFicha = (uid) => {
     document.getElementById("btnSalvarDia").classList.toggle("hidden", !podeEditar);
     document.getElementById("areaUpload").classList.toggle("hidden", !podeEditar);
 
-    // Encontra o primeiro dia incompleto
     diaSelecionado = 1;
     for (let i = 1; i <= 75; i++) {
         const reg = fichaAbertaUser.dias && fichaAbertaUser.dias[i];
