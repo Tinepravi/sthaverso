@@ -65,29 +65,34 @@
     @media (max-width: 780px) { .grid-layout { grid-template-columns: 1fr; } }
 
     .mapa-75 { background: white; padding: 14px; border-radius: 12px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; align-content: start; }
-    .btn-dia { padding: 8px 0; border: none; border-radius: 6px; font-weight: bold; color: white; cursor: pointer; font-size: 12px; }
+    .btn-dia { padding: 8px 0; border: none; border-radius: 6px; font-weight: bold; color: white; cursor: pointer; font-size: 12px; position: relative; }
     .dia-verde { background: var(--verde); }
     .dia-vermelho { background: var(--vermelho); }
+    .dia-futuro { background: #CED6E0; color: #57606F; }
+    .dia-hoje { box-shadow: 0 0 0 2px #0984E3; }
     .dia-selecionado { outline: 3px solid #2F3542; background: var(--amarelo) !important; color: #2F3542 !important; }
 
     .painel-dia { background: white; padding: 20px; border-radius: 12px; }
+    .aviso-bloqueio { background: #FFF3CD; color: #856404; border: 1px solid #FFEEBA; padding: 10px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; margin-bottom: 12px; }
     .btn-check { width: 100%; text-align: left; padding: 12px 14px; margin-bottom: 8px; border: none; border-radius: 10px; color: white; font-weight: bold; font-size: 14px; cursor: pointer; }
+    .btn-check:disabled { opacity: 0.85; cursor: not-allowed; }
     .check-ok { background: var(--verde); }
     .check-no { background: var(--vermelho); }
     .btn-salvar { background: var(--azul); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: bold; font-size: 15px; cursor: pointer; width: 100%; margin-top: 8px; }
     .foto-preview { max-width: 100%; max-height: 240px; border-radius: 10px; margin-top: 10px; border: 2px solid #EEE; }
 
-    /* Galeria Antes e Depois */
+    /* Galeria 3 Etapas (Início, Meio e Final) */
     .box-comparativo { background: white; padding: 16px; border-radius: 14px; margin-top: 18px; border-top: 5px solid var(--azul); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
     .box-comparativo h3 { margin: 0 0 12px; font-size: 16px; color: var(--texto); display: flex; align-items: center; gap: 6px; }
-    .grid-antes-depois { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    @media (max-width: 560px) { .grid-antes-depois { grid-template-columns: 1fr; } }
+    .grid-antes-depois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    @media (max-width: 720px) { .grid-antes-depois { grid-template-columns: 1fr; } }
     .card-foto-comp { background: #F8F9FA; border-radius: 12px; padding: 10px; text-align: center; border: 1px solid #E9ECEF; }
     .tag-comp { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: bold; color: white; margin-bottom: 8px; }
     .tag-antes { background: #747D8C; }
+    .tag-meio { background: #F39C12; }
     .tag-depois { background: var(--verde); }
-    .card-foto-comp img { width: 100%; height: 240px; object-fit: cover; border-radius: 8px; display: block; background: #EAEAEA; }
-    .sem-foto-placeholder { width: 100%; height: 240px; border-radius: 8px; background: #F1F2F6; display: flex; align-items: center; justify-content: center; color: #747D8C; font-size: 13px; padding: 15px; border: 2px dashed #CED6E0; }
+    .card-foto-comp img { width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block; background: #EAEAEA; }
+    .sem-foto-placeholder { width: 100%; height: 220px; border-radius: 8px; background: #F1F2F6; display: flex; align-items: center; justify-content: center; color: #747D8C; font-size: 12px; padding: 15px; border: 2px dashed #CED6E0; }
     .legenda-comp { font-size: 12px; color: #57606F; margin-top: 8px; line-height: 1.4; }
 </style>
 </head>
@@ -159,6 +164,7 @@
                 🚀 <strong>Início:</strong> 04/01/2027<br>
                 🏁 <strong>Término (75º dia):</strong> 19/03/2027
             </div>
+            <div id="txtStatusHoje" style="font-size:13px; font-weight:bold; color:#0984E3;"></div>
             <div id="boxAdminData" class="hidden" style="display:flex; gap:6px; margin-top:8px;">
                 <input type="date" id="inputDataInicio" style="margin:0; padding:6px;">
                 <button onclick="salvarDataInicio()" style="background:var(--topo); color:white; border:none; padding:6px 12px; border-radius:8px; cursor:pointer; font-weight:bold;">Alterar</button>
@@ -179,20 +185,21 @@
         <h2 id="modalNome" style="margin:0; color:var(--topo);">Ficha de Progresso</h2>
         <p id="modalSubtitulo" style="margin:4px 0 10px; color:#57606F;"></p>
 
-        <!-- GALERIA COMPARATIVA ANTES & DEPOIS -->
+        <!-- GALERIA COMPARATIVA 3 ETAPAS (INÍCIO, MEIO E FINAL) -->
         <div class="box-comparativo">
-            <h3>📸 Comparativo de Evolução (Antes & Depois)</h3>
+            <h3>📸 Comparativo de Evolução (Início • Meio • Final)</h3>
             <div id="galeriaComparativa" class="grid-antes-depois"></div>
         </div>
 
         <div class="grid-layout">
             <div>
-                <div style="font-weight:bold; margin-bottom:8px;">📅 Mapa dos 75 Dias (Verde = 100% | Vermelho = Falta):</div>
+                <div style="font-weight:bold; margin-bottom:8px;">📅 Mapa dos 75 Dias (Verde = 100% | Vermelho = Falta | Cinza = Futuro):</div>
                 <div id="mapa75" class="mapa-75"></div>
             </div>
 
             <div class="painel-dia">
                 <h3 id="tituloDia" style="margin-top:0; color:#0984E3;">Dia 1</h3>
+                <div id="avisoTravaDia" class="aviso-bloqueio hidden"></div>
                 <div id="listaChecks"></div>
 
                 <hr style="border:none; border-top:1px solid #EEE; margin:15px 0;">
@@ -264,6 +271,21 @@ let dataInicioGlobal = "2027-01-04";
 let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
+
+// Calcula em qual dia do desafio (1 a 75) estamos hoje com base na data real do dispositivo
+// Retorna <= 0 se ainda não começou, 1..75 se estiver em andamento, > 75 se já encerrou
+function obterDiaAtualReal() {
+    const [y, m, d] = dataInicioGlobal.split("-").map(Number);
+    const inicio = new Date(y, m - 1, d);
+    inicio.setHours(0, 0, 0, 0);
+
+    const hoje = new Date();
+    hoje.setHours(0, 0, 0, 0);
+
+    const diffMs = hoje.getTime() - inicio.getTime();
+    const diffDias = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+    return diffDias + 1;
+}
 
 function comprimirImagemBase64(file) {
     return new Promise((resolve) => {
@@ -406,6 +428,17 @@ async function carregarPainel() {
     `;
     document.getElementById("inputDataInicio").value = dataInicioGlobal;
 
+    const diaHoje = obterDiaAtualReal();
+    const statusHojeEl = document.getElementById("txtStatusHoje");
+    if (diaHoje <= 0) {
+        const faltam = Math.abs(diaHoje) + 1;
+        statusHojeEl.innerText = `⏳ Faltam ${faltam} dia(s) para o início oficial!`;
+    } else if (diaHoje <= 75) {
+        statusHojeEl.innerText = `🔥 Hoje é o DIA ${diaHoje} de 75!`;
+    } else {
+        statusHojeEl.innerText = `🏆 Desafio de 75 dias encerrado!`;
+    }
+
     const snapUsers = await getDocs(collection(db, "usuarios"));
     todosUsuarios = [];
     let pagantes = 0;
@@ -454,7 +487,7 @@ async function carregarPainel() {
     const container = document.getElementById("listaRanking");
     container.innerHTML = "";
 
-    const AVATAR_URL = "https://" + "ui-avatars.com" + "/api/?name=";
+    const AVATAR_URL = "//" + "ui-avatars.com" + "/api/?name=";
 
     todosUsuarios.forEach((p, idx) => {
         const medalha = idx === 0 ? "🥇" : idx === 1 ? "🥈" : idx === 2 ? "🥉" : `#${idx + 1}`;
@@ -506,47 +539,55 @@ function renderizarGaleriaComparativa() {
     const galeria = document.getElementById("galeriaComparativa");
     if (!fichaAbertaUser) return;
 
-    let primeiroReg = null;
-    let ultimoReg = null;
-
+    const fotosRegistradas = [];
     for (let d = 1; d <= 75; d++) {
         const reg = fichaAbertaUser.dias && fichaAbertaUser.dias[d];
         if (reg && reg.foto) {
-            if (!primeiroReg) {
-                primeiroReg = { dia: d, ...reg };
-            }
-            ultimoReg = { dia: d, ...reg };
+            fotosRegistradas.push({ dia: d, ...reg });
         }
     }
 
-    const htmlAntes = primeiroReg
-        ? `
-            <img src="${primeiroReg.foto}" alt="Foto Inicial">
-            <div class="legenda-comp">
-                <strong>Dia ${primeiroReg.dia}</strong> • ${calcularDataDia(primeiroReg.dia)}<br>
-                ${primeiroReg.peso ? `⚖️ Peso: <strong>${primeiroReg.peso}</strong>` : "⚖️ Peso não informado"}
-            </div>
-        `
-        : `<div class="sem-foto-placeholder">Nenhuma foto diária registrada ainda.<br>Envie sua foto do Dia 1 abaixo!</div>`;
+    const primeiroReg = fotosRegistradas.length > 0 ? fotosRegistradas[0] : null;
+    const ultimoReg = fotosRegistradas.length > 1 ? fotosRegistradas[fotosRegistradas.length - 1] : null;
 
-    const htmlDepois = (ultimoReg && ultimoReg.dia !== primeiroReg.dia)
-        ? `
-            <img src="${ultimoReg.foto}" alt="Foto Mais Recente">
+    // Busca a foto mais próxima do Dia 38 (metade exata dos 75 dias, janela entre dias 25 e 52)
+    let meioReg = null;
+    let menorDistancia = 999;
+    fotosRegistradas.forEach((f) => {
+        if (primeiroReg && f.dia === primeiroReg.dia) return;
+        if (ultimoReg && f.dia === ultimoReg.dia && fotosRegistradas.length > 2) return;
+        if (f.dia >= 25 && f.dia <= 52) {
+            const dist = Math.abs(f.dia - 38);
+            if (dist < menorDistancia) {
+                menorDistancia = dist;
+                meioReg = f;
+            }
+        }
+    });
+
+    const montarCard = (reg, msgVazio) => {
+        if (!reg) return `<div class="sem-foto-placeholder">${msgVazio}</div>`;
+        return `
+            <img src="${reg.foto}" alt="Foto Dia ${reg.dia}">
             <div class="legenda-comp">
-                <strong>Dia ${ultimoReg.dia}</strong> • ${calcularDataDia(ultimoReg.dia)}<br>
-                ${ultimoReg.peso ? `⚖️ Peso: <strong>${ultimoReg.peso}</strong>` : "⚖️ Peso não informado"}
+                <strong>Dia ${reg.dia}</strong> • ${calcularDataDia(reg.dia)}<br>
+                ${reg.peso ? `⚖️ Peso: <strong>${reg.peso}</strong>` : "⚖️ Peso não informado"}
             </div>
-        `
-        : `<div class="sem-foto-placeholder">${primeiroReg ? "Aguardando próximos dias com foto para comparar a evolução." : "A foto mais recente aparecerá aqui automaticamente."}</div>`;
+        `;
+    };
 
     galeria.innerHTML = `
         <div class="card-foto-comp">
-            <span class="tag-comp tag-antes">⏪ ANTES (Início)</span>
-            ${htmlAntes}
+            <span class="tag-comp tag-antes">⏪ INÍCIO (Dia 1)</span>
+            ${montarCard(primeiroReg, "Envie sua foto inicial no Dia 1 para começar a comparação.")}
         </div>
         <div class="card-foto-comp">
-            <span class="tag-comp tag-depois">⏩ DEPOIS (Atual)</span>
-            ${htmlDepois}
+            <span class="tag-comp tag-meio">⚡ MEIO (Metade ~Dia 38)</span>
+            ${montarCard(meioReg, "Aguardando registro na metade do desafio (Dias 25 a 52).")}
+        </div>
+        <div class="card-foto-comp">
+            <span class="tag-comp tag-depois">⏩ ATUAL / FINAL (Dia 75)</span>
+            ${montarCard(ultimoReg, "A foto mais recente aparecerá aqui conforme você avançar.")}
         </div>
     `;
 }
@@ -555,20 +596,21 @@ window.abrirFicha = (uid) => {
     fichaAbertaUser = todosUsuarios.find((u) => u.uid === uid);
     if (!fichaAbertaUser) return;
 
-    const podeEditar = (uid === usuarioLogado.uid);
+    const ehDono = (uid === usuarioLogado.uid);
+    const diaHoje = obterDiaAtualReal();
+
     document.getElementById("modalNome").innerText = `📋 Ficha de ${fichaAbertaUser.nome}`;
-    document.getElementById("modalSubtitulo").innerText = podeEditar
-        ? "Modo Edição: Clique nas metas para deixar VERDE e salve."
+    document.getElementById("modalSubtitulo").innerText = ehDono
+        ? "Regra Antifraude: Você só pode editar o dia de HOJE. Dias passados e futuros ficam bloqueados."
         : "Modo Visualização: Acompanhando o desempenho do integrante.";
 
-    document.getElementById("btnSalvarDia").classList.toggle("hidden", !podeEditar);
-    document.getElementById("areaUpload").classList.toggle("hidden", !podeEditar);
-
-    diaSelecionado = 1;
-    for (let i = 1; i <= 75; i++) {
-        const reg = fichaAbertaUser.dias && fichaAbertaUser.dias[i];
-        const feitos = reg && reg.checks ? reg.checks.filter(Boolean).length : 0;
-        if (feitos < 5) { diaSelecionado = i; break; }
+    // Seleciona automaticamente o dia atual (se o desafio já começou), senão o Dia 1
+    if (diaHoje >= 1 && diaHoje <= 75) {
+        diaSelecionado = diaHoje;
+    } else if (diaHoje > 75) {
+        diaSelecionado = 75;
+    } else {
+        diaSelecionado = 1;
     }
 
     renderizarGaleriaComparativa();
@@ -593,12 +635,23 @@ function obterDadosDia(dia) {
 function renderizarMapa() {
     const mapa = document.getElementById("mapa75");
     mapa.innerHTML = "";
+    const diaHoje = obterDiaAtualReal();
+
     for (let d = 1; d <= 75; d++) {
         const info = obterDadosDia(d);
         const completo = info.checks.filter(Boolean).length === 5;
         const btn = document.createElement("button");
         btn.innerText = d;
-        btn.className = `btn-dia ${completo ? "dia-verde" : "dia-vermelho"} ${d === diaSelecionado ? "dia-selecionado" : ""}`;
+
+        let classeCor = completo ? "dia-verde" : "dia-vermelho";
+        if (d > diaHoje) {
+            classeCor = "dia-futuro";
+        }
+
+        const classeHoje = (d === diaHoje) ? "dia-hoje" : "";
+        const classeSel = (d === diaSelecionado) ? "dia-selecionado" : "";
+
+        btn.className = `btn-dia ${classeCor} ${classeHoje} ${classeSel}`;
         btn.onclick = () => { diaSelecionado = d; renderizarMapa(); renderizarDia(); };
         mapa.appendChild(btn);
     }
@@ -606,9 +659,33 @@ function renderizarMapa() {
 
 function renderizarDia() {
     const info = obterDadosDia(diaSelecionado);
-    const podeEditar = (fichaAbertaUser.uid === usuarioLogado.uid);
+    const ehDono = (fichaAbertaUser.uid === usuarioLogado.uid);
+    const diaHoje = obterDiaAtualReal();
+
+    // Só libera edição se for o dono da ficha E o dia selecionado for exatamente HOJE
+    const podeEditarHoje = ehDono && (diaSelecionado === diaHoje);
 
     document.getElementById("tituloDia").innerText = `🔥 DIA ${diaSelecionado} — ${calcularDataDia(diaSelecionado)}`;
+
+    const avisoEl = document.getElementById("avisoTravaDia");
+    if (!ehDono) {
+        avisoEl.innerText = "👀 Você está visualizando a ficha de outra participante.";
+        avisoEl.classList.remove("hidden");
+    } else if (diaHoje <= 0) {
+        avisoEl.innerText = `🔒 O desafio ainda não começou (Início em ${formatarDataBR(dataInicioGlobal)}). Edição bloqueada.`;
+        avisoEl.classList.remove("hidden");
+    } else if (diaSelecionado < diaHoje) {
+        avisoEl.innerText = "🔒 Dia encerrado! Você pode consultar o histórico, mas não pode mais alterar dias anteriores.";
+        avisoEl.classList.remove("hidden");
+    } else if (diaSelecionado > diaHoje) {
+        avisoEl.innerText = "🔒 Dia futuro! Aguarde esta data chegar para registrar suas metas.";
+        avisoEl.classList.remove("hidden");
+    } else {
+        avisoEl.classList.add("hidden");
+    }
+
+    document.getElementById("btnSalvarDia").classList.toggle("hidden", !podeEditarHoje);
+    document.getElementById("areaUpload").classList.toggle("hidden", !podeEditarHoje);
 
     const lista = document.getElementById("listaChecks");
     lista.innerHTML = "";
@@ -617,7 +694,8 @@ function renderizarDia() {
         const btn = document.createElement("button");
         btn.className = `btn-check ${marcado ? "check-ok" : "check-no"}`;
         btn.innerText = `${marcado ? "✔" : "✖"}  ${texto}`;
-        if (podeEditar) {
+        btn.disabled = !podeEditarHoje;
+        if (podeEditarHoje) {
             btn.onclick = () => {
                 info.checks[idx] = !marcado;
                 renderizarDia();
@@ -633,7 +711,7 @@ function renderizarDia() {
     p.value = info.peso || "";
     l.value = info.livro || "";
     n.value = info.nota || "";
-    p.disabled = l.disabled = n.disabled = !podeEditar;
+    p.disabled = l.disabled = n.disabled = !podeEditarHoje;
 
     const boxFoto = document.getElementById("boxFotoAtual");
     boxFoto.innerHTML = info.foto
@@ -642,6 +720,12 @@ function renderizarDia() {
 }
 
 window.salvarDia = async () => {
+    const diaHoje = obterDiaAtualReal();
+    if (diaSelecionado !== diaHoje) {
+        alert("🔒 Bloqueado: você só pode salvar alterações no dia de hoje!");
+        return;
+    }
+
     const btn = document.getElementById("btnSalvarDia");
     btn.innerText = "⏳ Salvando...";
     btn.disabled = true;
