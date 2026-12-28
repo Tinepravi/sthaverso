@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>🌟 Desafio 75 Dias - Ranking & Bolão</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <style>
     :root {
         --fundo: #FFF9E6;
@@ -25,7 +26,7 @@
     .tabs { display: flex; margin: 20px 0; border-bottom: 2px solid #F1F2F6; }
     .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; color: #747D8C; user-select: none; }
     .tab.active { color: var(--topo); border-bottom: 3px solid var(--topo); }
-    input { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; }
+    input, textarea { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; font-family: inherit; }
     .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
     .btn-primary:hover { filter: brightness(0.95); }
     .msg-erro { background: var(--vermelho); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
@@ -36,12 +37,20 @@
     /* Header & Painel */
     header { background: var(--topo); color: white; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
     header h1 { margin: 0; font-size: 20px; }
-    .btn-header { border: none; padding: 8px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-header { border: none; padding: 8px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 13px; }
 
     .painel-topo { max-width: 1100px; margin: 20px auto; padding: 0 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 15px; }
     .card-info { background: white; padding: 18px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-left: 6px solid var(--azul); }
     .card-bolao { border-left-color: var(--verde); background: linear-gradient(135deg, #ffffff 0%, #eafff2 100%); }
     .valor-bolao { font-size: 28px; font-weight: 900; color: #27AE60; margin: 5px 0; }
+    .regra-saude { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #B8E994; font-size: 12px; color: #218C74; font-weight: 600; }
+
+    /* Painel Exclusivo Admin de Campanha */
+    .painel-admin-box { max-width: 1100px; margin: 0 auto 15px; padding: 0 15px; }
+    .admin-card { background: #2F3542; color: white; padding: 16px 20px; border-radius: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .admin-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-admin-acao { border: none; padding: 9px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 13px; }
 
     /* Fichas / Ranking */
     .container { max-width: 1100px; margin: 10px auto 40px; padding: 0 15px; }
@@ -81,7 +90,7 @@
     .btn-salvar { background: var(--azul); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: bold; font-size: 15px; cursor: pointer; width: 100%; margin-top: 8px; }
     .foto-preview { max-width: 100%; max-height: 240px; border-radius: 10px; margin-top: 10px; border: 2px solid #EEE; }
 
-    /* Galeria 3 Etapas (Início, Meio e Final) */
+    /* Galeria 3 Etapas */
     .box-comparativo { background: white; padding: 16px; border-radius: 14px; margin-top: 18px; border-top: 5px solid var(--azul); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
     .box-comparativo h3 { margin: 0 0 12px; font-size: 16px; color: var(--texto); display: flex; align-items: center; gap: 6px; }
     .grid-antes-depois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
@@ -102,7 +111,7 @@
 <div id="telaLogin" class="login-wrapper">
     <div class="login-box">
         <h1>🌟 Desafio 75 Dias</h1>
-        <p style="text-align:center; color:#57606F; margin-top:0;">Bolão R$ 50,00 • Disciplina é Liberdade</p>
+        <p style="text-align:center; color:#57606F; margin-top:0;">Foco na Saúde • Bolão R$ 50,00 (Com Reembolso)</p>
         <div id="msgAuth" class="msg-erro hidden"></div>
 
         <div class="tabs">
@@ -128,7 +137,7 @@
             <input type="password" id="cadSenha" placeholder="Crie uma senha" minlength="6" required>
             <label>Foto de Perfil (Opcional)</label>
             <input type="file" id="cadAvatar" accept="image/*">
-            <button type="submit" id="btnCriarConta" class="btn-primary" style="background:var(--azul);">Participar do Bolão ✨</button>
+            <button type="submit" id="btnCriarConta" class="btn-primary" style="background:var(--azul);">Participar do Desafio ✨</button>
         </form>
 
         <form id="formRecuperar" class="hidden">
@@ -145,29 +154,43 @@
 <div id="telaApp" class="hidden">
     <header>
         <h1 id="boasVindas">🌟 Desafio 75 Dias</h1>
-        <div>
-            <button class="btn-header" style="background:var(--amarelo); color:var(--texto); margin-right:8px;" onclick="abrirMinhaFicha()">📋 Minha Ficha</button>
-            <button class="btn-header" style="background:rgba(0,0,0,0.2); color:white;" onclick="sair()">Sair</button>
+        <div class="header-actions">
+            <button class="btn-header" style="background:var(--amarelo); color:var(--texto);" onclick="abrirMinhaFicha()">📋 Minha Ficha</button>
+            <button class="btn-header" style="background:rgba(0,0,0,0.22); color:white;" onclick="sair()">Sair</button>
+            <button class="btn-header" style="background:#2F3542; color:#FF6B6B;" onclick="excluirMinhaConta()">🗑️ Excluir Conta</button>
         </div>
     </header>
 
     <div class="painel-topo">
         <div class="card-info card-bolao">
-            <div style="font-weight:bold; color:#57606F;">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
+            <div style="font-weight:bold; color:#57606F;" id="tituloEdicaoBolao">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
             <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
             <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
+            <div class="regra-saude">💚 Objetivo é saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente!</div>
         </div>
 
         <div class="card-info">
             <div style="font-weight:bold; color:#57606F;">📅 CRONOGRAMA DO DESAFIO</div>
-            <div style="margin: 8px 0; font-size: 15px;" id="txtCronograma">
-                🚀 <strong>Início:</strong> 04/01/2027<br>
-                🏁 <strong>Término (75º dia):</strong> 19/03/2027
-            </div>
+            <div style="margin: 8px 0; font-size: 15px;" id="txtCronograma">Carregando datas...</div>
             <div id="txtStatusHoje" style="font-size:13px; font-weight:bold; color:#0984E3;"></div>
-            <div id="boxAdminData" class="hidden" style="display:flex; gap:6px; margin-top:8px;">
-                <input type="date" id="inputDataInicio" style="margin:0; padding:6px;">
-                <button onclick="salvarDataInicio()" style="background:var(--topo); color:white; border:none; padding:6px 12px; border-radius:8px; cursor:pointer; font-weight:bold;">Alterar</button>
+            <div id="boxAdminData" class="hidden" style="display:flex; gap:6px; margin-top:8px; flex-wrap:wrap;">
+                <input type="date" id="inputDataInicio" style="margin:0; padding:6px; flex:1;">
+                <button onclick="salvarDataInicio()" style="background:var(--topo); color:white; border:none; padding:6px 12px; border-radius:8px; cursor:pointer; font-weight:bold;">Definir Data</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- BARRA DE GESTÃO DE CAMPANHA (APENAS ADMIN) -->
+    <div id="barraAdminCampanha" class="painel-admin-box hidden">
+        <div class="admin-card">
+            <div>
+                <strong>⚙️ Gestão de Campanhas (Administrador)</strong>
+                <div style="font-size:12px; color:#CED6E0;" id="subtituloAdminCampanha">Gerencie o ciclo das edições e envie avisos por e-mail.</div>
+            </div>
+            <div class="admin-btns">
+                <button class="btn-admin-acao" style="background:#F39C12; color:white;" onclick="colocarEmEspera()">⏸️ Encerrar / Aguardar Próxima</button>
+                <button class="btn-admin-acao" style="background:var(--verde); color:white;" onclick="iniciarNovaEdicao()">🔄 Resetar para Nova Edição</button>
+                <button class="btn-admin-acao" style="background:#0984E3; color:white;" onclick="abrirModalEmail()">📩 Disparar Aviso por E-mail</button>
             </div>
         </div>
     </div>
@@ -178,6 +201,32 @@
     </div>
 </div>
 
+<!-- MODAL DISPARAR AVISO POR E-MAIL (ADMIN) -->
+<div id="modalEmail" class="modal hidden">
+    <div class="modal-content" style="max-width:580px;">
+        <span class="fechar-modal" onclick="document.getElementById('modalEmail').classList.add('hidden')">&times;</span>
+        <h2 style="margin-top:0; color:#0984E3;">📩 Disparar Aviso para Todos os Inscritos</h2>
+        <p style="font-size:13px; color:#57606F; margin-bottom:10px;">
+            Escolha um modelo automático abaixo ou edite o texto antes de enviar para os <strong id="qtdDestinatarios">0</strong> inscritos:
+        </p>
+
+        <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
+            <button type="button" onclick="aplicarModeloEmail('vespera')" style="background:#F39C12; color:white; border:none; padding:7px 11px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:12px;">⏰ 1 Dia Antes (Véspera)</button>
+            <button type="button" onclick="aplicarModeloEmail('final')" style="background:var(--verde); color:white; border:none; padding:7px 11px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:12px;">🏆 Final + Ganhador(a) + Prêmio</button>
+            <button type="button" onclick="aplicarModeloEmail('nova')" style="background:#0984E3; color:white; border:none; padding:7px 11px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:12px;">🔄 Nova Edição</button>
+        </div>
+
+        <label><strong>Assunto do E-mail:</strong></label>
+        <input type="text" id="emailAssunto">
+
+        <label><strong>Mensagem:</strong></label>
+        <textarea id="emailMensagem" rows="8"></textarea>
+
+        <div id="statusEnvioEmail" style="font-size:13px; font-weight:bold; margin-bottom:10px; color:#27AE60;"></div>
+        <button id="btnDispararEmails" class="btn-primary" style="background:#0984E3;" onclick="enviarAvisoParaTodos()">Enviar E-mails Agora 🚀</button>
+    </div>
+</div>
+
 <!-- MODAL DE PROGRESSO INDIVIDUAL -->
 <div id="modalFicha" class="modal hidden">
     <div class="modal-content">
@@ -185,7 +234,6 @@
         <h2 id="modalNome" style="margin:0; color:var(--topo);">Ficha de Progresso</h2>
         <p id="modalSubtitulo" style="margin:4px 0 10px; color:#57606F;"></p>
 
-        <!-- GALERIA COMPARATIVA 3 ETAPAS (INÍCIO, MEIO E FINAL) -->
         <div class="box-comparativo">
             <h3>📸 Comparativo de Evolução (Início • Meio • Final)</h3>
             <div id="galeriaComparativa" class="grid-antes-depois"></div>
@@ -247,10 +295,17 @@ function mostrarAviso(msg, sucesso = false) {
 <script type="module">
 import { firebaseConfig } from "./config.js";
 
+// ==============================================================
+// COLE AQUI SUAS 3 CHAVES GRATUITAS DO EMAILJS
+// ==============================================================
+const EMAILJS_SERVICE_ID  = "service_uu4151g";
+const EMAILJS_TEMPLATE_ID = "template_cm9apfj";
+const EMAILJS_PUBLIC_KEY  = "bZjfT0nlvA0yIsTG8";
+
 const BASE_SDK = "//" + "www." + "gstatic.com" + "/firebasejs/10.12.2/";
 const { initializeApp } = await import(BASE_SDK + "firebase-app.js");
-const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut } = await import(BASE_SDK + "firebase-auth.js");
-const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, collection } = await import(BASE_SDK + "firebase-firestore.js");
+const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut, deleteUser } = await import(BASE_SDK + "firebase-auth.js");
+const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, deleteDoc, collection } = await import(BASE_SDK + "firebase-firestore.js");
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -267,15 +322,16 @@ const METAS_TEXTO = [
 
 let usuarioLogado = null;
 let perfilLogado = null;
-let dataInicioGlobal = "2027-01-04";
+let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1 };
 let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
 
-// Calcula em qual dia do desafio (1 a 75) estamos hoje com base na data real do dispositivo
-// Retorna <= 0 se ainda não começou, 1..75 se estiver em andamento, > 75 se já encerrou
 function obterDiaAtualReal() {
-    const [y, m, d] = dataInicioGlobal.split("-").map(Number);
+    if (configCampanha.status === "aguardando" || !configCampanha.dataInicio) {
+        return 0;
+    }
+    const [y, m, d] = configCampanha.dataInicio.split("-").map(Number);
     const inicio = new Date(y, m - 1, d);
     inicio.setHours(0, 0, 0, 0);
 
@@ -374,11 +430,37 @@ document.getElementById("formCadastro").addEventListener("submit", async (e) => 
     } catch (err) {
         mostrarAviso("Erro ao cadastrar: " + err.message);
         btn.disabled = false;
-        btn.innerText = "Participar do Bolão ✨";
+        btn.innerText = "Participar do Desafio ✨";
     }
 });
 
 window.sair = () => signOut(auth);
+
+window.excluirMinhaConta = async () => {
+    if (!usuarioLogado) return;
+    const confirma = confirm("⚠️ Tem certeza que deseja excluir sua conta e apagar seus registros?\n\nSe você já pagou os R$ 50,00, avise o administrador para receber seu reembolso integral.");
+    if (!confirma) return;
+
+    try {
+        const uid = usuarioLogado.uid;
+        await deleteDoc(doc(db, "usuarios", uid));
+        await deleteUser(usuarioLogado);
+        alert("✅ Sua conta foi excluída com sucesso.");
+    } catch (err) {
+        if (err.code === "auth/requires-recent-login") {
+            alert("🔒 Por segurança, saia e entre novamente na conta antes de excluí-la.");
+        } else {
+            alert("Erro ao excluir conta: " + err.message);
+        }
+    }
+};
+
+window.excluirUsuarioAdmin = async (uidAlvo, nomeAlvo) => {
+    if (!perfilLogado || !perfilLogado.isAdmin) return;
+    if (!confirm(`Remover a ficha de "${nomeAlvo}" do ranking? (Lembre-se de devolver os R$ 50,00 caso já tenha pago).`)) return;
+    await deleteDoc(doc(db, "usuarios", uidAlvo));
+    await carregarPainel();
+};
 
 onAuthStateChanged(auth, async (user) => {
     if (user) {
@@ -396,12 +478,16 @@ onAuthStateChanged(auth, async (user) => {
 });
 
 function formatarDataBR(isoStr) {
+    if (!isoStr) return "A definir";
     const [y, m, d] = isoStr.split("-");
     return `${d}/${m}/${y}`;
 }
 
 function calcularDataDia(numeroDia) {
-    const [y, m, d] = dataInicioGlobal.split("-").map(Number);
+    if (configCampanha.status === "aguardando" || !configCampanha.dataInicio) {
+        return "Data a definir";
+    }
+    const [y, m, d] = configCampanha.dataInicio.split("-").map(Number);
     const dt = new Date(y, m - 1, d + (numeroDia - 1));
     const diasSem = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
     const dd = String(dt.getDate()).padStart(2, "0");
@@ -413,30 +499,48 @@ async function carregarPainel() {
     const configRef = doc(db, "config", "geral");
     const configSnap = await getDoc(configRef);
     if (configSnap.exists()) {
-        dataInicioGlobal = configSnap.data().dataInicio || "2027-01-04";
+        const dados = configSnap.data();
+        configCampanha = {
+            status: dados.status || "ativa",
+            dataInicio: dados.dataInicio || "2027-01-04",
+            edicao: dados.edicao || 1
+        };
     } else {
-        await setDoc(configRef, { dataInicio: "2027-01-04" });
+        await setDoc(configRef, configCampanha);
     }
 
-    const [y, m, d] = dataInicioGlobal.split("-").map(Number);
-    const dtFim = new Date(y, m - 1, d + 74);
-    const fimStr = `${String(dtFim.getDate()).padStart(2, "0")}/${String(dtFim.getMonth() + 1).padStart(2, "0")}/${dtFim.getFullYear()}`;
+    document.getElementById("tituloEdicaoBolao").innerText = `💰 BOLÃO — ${configCampanha.edicao}ª EDIÇÃO (R$ 50,00 / pessoa)`;
 
-    document.getElementById("txtCronograma").innerHTML = `
-        🚀 <strong>Início:</strong> ${formatarDataBR(dataInicioGlobal)}<br>
-        🏁 <strong>Término (75º dia):</strong> ${fimStr}
-    `;
-    document.getElementById("inputDataInicio").value = dataInicioGlobal;
-
-    const diaHoje = obterDiaAtualReal();
+    const cronoEl = document.getElementById("txtCronograma");
     const statusHojeEl = document.getElementById("txtStatusHoje");
-    if (diaHoje <= 0) {
-        const faltam = Math.abs(diaHoje) + 1;
-        statusHojeEl.innerText = `⏳ Faltam ${faltam} dia(s) para o início oficial!`;
-    } else if (diaHoje <= 75) {
-        statusHojeEl.innerText = `🔥 Hoje é o DIA ${diaHoje} de 75!`;
+
+    if (configCampanha.status === "aguardando" || !configCampanha.dataInicio) {
+        cronoEl.innerHTML = `
+            ⏸️ <strong>Status:</strong> Aguardando próxima edição<br>
+            🗓️ <strong>Próxima data:</strong> Ainda não definida
+        `;
+        statusHojeEl.innerText = "🔔 Você já está cadastrado(a) e receberá aviso por e-mail assim que a nova data sair!";
+        document.getElementById("inputDataInicio").value = "";
     } else {
-        statusHojeEl.innerText = `🏆 Desafio de 75 dias encerrado!`;
+        const [y, m, d] = configCampanha.dataInicio.split("-").map(Number);
+        const dtFim = new Date(y, m - 1, d + 74);
+        const fimStr = `${String(dtFim.getDate()).padStart(2, "0")}/${String(dtFim.getMonth() + 1).padStart(2, "0")}/${dtFim.getFullYear()}`;
+
+        cronoEl.innerHTML = `
+            🚀 <strong>Início:</strong> ${formatarDataBR(configCampanha.dataInicio)}<br>
+            🏁 <strong>Término (75º dia):</strong> ${fimStr}
+        `;
+        document.getElementById("inputDataInicio").value = configCampanha.dataInicio;
+
+        const diaHoje = obterDiaAtualReal();
+        if (diaHoje <= 0) {
+            const faltam = Math.abs(diaHoje) + 1;
+            statusHojeEl.innerText = `⏳ Faltam ${faltam} dia(s) para o início oficial!`;
+        } else if (diaHoje <= 75) {
+            statusHojeEl.innerText = `🔥 Hoje é o DIA ${diaHoje} de 75!`;
+        } else {
+            statusHojeEl.innerText = `🏆 ${configCampanha.edicao}ª Edição concluída! Aguardando abertura da próxima.`;
+        }
     }
 
     const snapUsers = await getDocs(collection(db, "usuarios"));
@@ -472,6 +576,7 @@ async function carregarPainel() {
     if (perfilLogado) {
         document.getElementById("boasVindas").innerText = `🌟 Desafio 75 Dias — Olá, ${perfilLogado.nome}!`;
         document.getElementById("boxAdminData").classList.toggle("hidden", !perfilLogado.isAdmin);
+        document.getElementById("barraAdminCampanha").classList.toggle("hidden", !perfilLogado.isAdmin);
     }
 
     const atual = (pagantes * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -497,7 +602,11 @@ async function carregarPainel() {
             : `<span class="badge-pago pago-nao">⏳ Pagamento Pendente</span>`;
 
         const btnAdminPago = (perfilLogado && perfilLogado.isAdmin)
-            ? `<button onclick="event.stopPropagation(); alternarPagamento('${p.uid}', ${!p.pago})" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #CCC; cursor:pointer;">${p.pago ? "Desmarcar Pago" : "Confirmar R$ 50"}</button>`
+            ? `<button onclick="event.stopPropagation(); alternarPagamento('${p.uid}', ${!p.pago})" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #CCC; cursor:pointer;">${p.pago ? "Desmarcar / Reembolsar" : "Confirmar R$ 50"}</button>`
+            : "";
+
+        const btnAdminExcluir = (perfilLogado && perfilLogado.isAdmin && p.uid !== usuarioLogado.uid)
+            ? `<button onclick="event.stopPropagation(); excluirUsuarioAdmin('${p.uid}', '${p.nome.replace(/'/g, "")}')" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #FF4757; color:#FF4757; background:white; cursor:pointer;">🗑️ Remover</button>`
             : "";
 
         const card = document.createElement("div");
@@ -507,7 +616,7 @@ async function carregarPainel() {
             <div class="posicao">${medalha}</div>
             <div class="foto-box"><img src="${fotoSrc}" alt="Foto"></div>
             <div class="dados-ficha">
-                <h3>${p.nome} ${badgePago} ${btnAdminPago}</h3>
+                <h3>${p.nome} ${badgePago} ${btnAdminPago} ${btnAdminExcluir}</h3>
                 <div style="font-size:14px; color:#57606F;">
                     <strong>${p.diasCompletos}/75 dias completos</strong> (${p.percentual}%) • ${p.totalChecks} metas concluídas
                 </div>
@@ -520,10 +629,150 @@ async function carregarPainel() {
 
 window.salvarDataInicio = async () => {
     const nova = document.getElementById("inputDataInicio").value;
-    if (!nova) return;
-    await setDoc(doc(db, "config", "geral"), { dataInicio: nova });
+    if (!nova) {
+        alert("Selecione uma data no calendário primeiro.");
+        return;
+    }
+    await setDoc(doc(db, "config", "geral"), {
+        status: "ativa",
+        dataInicio: nova,
+        edicao: configCampanha.edicao
+    });
     await carregarPainel();
-    alert("📅 Data de início atualizada!");
+    alert("📅 Data definida e campanha ativada!");
+};
+
+window.colocarEmEspera = async () => {
+    if (!confirm("Colocar o sistema em modo 'Aguardando Próxima Edição (Sem Data)'?\n\nAs contas continuam salvas e o preenchimento diário fica pausado até você definir a próxima data.")) return;
+    await setDoc(doc(db, "config", "geral"), {
+        status: "aguardando",
+        dataInicio: "",
+        edicao: configCampanha.edicao
+    });
+    await carregarPainel();
+};
+
+window.iniciarNovaEdicao = async () => {
+    const proxEdicao = (configCampanha.edicao || 1) + 1;
+    const ok = confirm(`⚠️ ATENÇÃO: Isso vai iniciar a ${proxEdicao}ª EDIÇÃO!\n\n• Todos os participantes cadastrados continuam com suas contas.\n• Os 75 dias e os pagamentos (R$ 50) de todos serão zerados para o novo ciclo.\n\nDeseja continuar?`);
+    if (!ok) return;
+
+    for (const u of todosUsuarios) {
+        await updateDoc(doc(db, "usuarios", u.uid), {
+            pago: false,
+            dias: {}
+        });
+    }
+
+    await setDoc(doc(db, "config", "geral"), {
+        status: "aguardando",
+        dataInicio: "",
+        edicao: proxEdicao
+    });
+
+    await carregarPainel();
+    alert(`✅ ${proxEdicao}ª Edição preparada! Agora defina a data de início e clique em 'Disparar Aviso por E-mail'.`);
+};
+
+window.aplicarModeloEmail = (tipo) => {
+    const pagantes = todosUsuarios.filter(u => u.pago).length;
+    const totalBolao = (pagantes * VALOR_COTA).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    const dataIni = formatarDataBR(configCampanha.dataInicio);
+    const linkSite = window.location.href.split("#")[0];
+
+    if (tipo === "vespera") {
+        document.getElementById("emailAssunto").value = `⏰ Amanhã começa a ${configCampanha.edicao}ª Edição do Desafio 75 Dias!`;
+        document.getElementById("emailMensagem").value =
+`Tudo pronto! Amanhã (${dataIni}) começa oficialmente o nosso Desafio 75 Dias! 🚀
+
+💰 Montante atual do bolão: ${totalBolao} (${pagantes} participante(s) confirmado(s))
+📋 Lembre-se das 5 metas diárias: Dieta, 45 min de exercício, 1,5L de água, 10 páginas de leitura e a foto de progresso.
+
+Acesse amanhã para registrar seu Dia 1:
+${linkSite}
+
+Foco na saúde e boa sorte a todos! 💪`;
+    } else if (tipo === "final") {
+        const campeao = todosUsuarios.length > 0 ? todosUsuarios[0] : null;
+        const nomeCampeao = campeao ? campeao.nome : "A definir";
+        const scoreCampeao = campeao ? `${campeao.diasCompletos}/75 dias completos (${campeao.totalChecks} metas)` : "";
+
+        document.getElementById("emailAssunto").value = `🏆 Resultado Final — ${configCampanha.edicao}ª Edição do Desafio 75 Dias!`;
+        document.getElementById("emailMensagem").value =
+`Parabéns a todos que chegaram até o final dos 75 dias de disciplina e saúde! 🎉
+
+🥇 Ganhador(a) da ${configCampanha.edicao}ª Edição: ${nomeCampeao}
+📊 Desempenho: ${scoreCampeao}
+💰 Total do Bolão: ${totalBolao}
+
+Confira o ranking completo e as fotos comparativas no painel:
+${linkSite}
+
+Em breve avisaremos por aqui quando abrir a próxima edição! 🌟`;
+    } else if (tipo === "nova") {
+        document.getElementById("emailAssunto").value = `🔄 Nova Edição (${configCampanha.edicao}ª) do Desafio 75 Dias — Vamos nessa?`;
+        document.getElementById("emailMensagem").value =
+`A ${configCampanha.edicao}ª Edição do Desafio 75 Dias está aberta! 🌟
+
+📅 Data de início: ${dataIni}
+💰 Cota de participação: R$ 50,00 (com reembolso integral caso precise desistir — nosso foco é saúde!).
+
+Como você já tem cadastro, basta entrar com seu e-mail e senha para confirmar sua participação:
+${linkSite}
+
+Bora juntos para mais 75 dias! 💪`;
+    }
+};
+
+window.abrirModalEmail = () => {
+    document.getElementById("qtdDestinatarios").innerText = todosUsuarios.length;
+    document.getElementById("statusEnvioEmail").innerText = "";
+    aplicarModeloEmail("vespera");
+    document.getElementById("modalEmail").classList.remove("hidden");
+};
+
+window.enviarAvisoParaTodos = async () => {
+    if (EMAILJS_SERVICE_ID.includes("SEU_SERVICE")) {
+        alert("⚠️ Configure suas 3 chaves do EmailJS no início do código antes de disparar os e-mails.");
+        return;
+    }
+
+    const btn = document.getElementById("btnDispararEmails");
+    const statusEl = document.getElementById("statusEnvioEmail");
+    const assunto = document.getElementById("emailAssunto").value.trim();
+    const mensagem = document.getElementById("emailMensagem").value.trim();
+
+    btn.disabled = true;
+    let enviados = 0;
+    const API_EMAILJS = "//" + "api." + "emailjs.com" + "/api/v1.0/email/send";
+
+    for (const u of todosUsuarios) {
+        if (!u.email) continue;
+        statusEl.innerText = `⏳ Enviando para ${u.nome} (${enviados + 1}/${todosUsuarios.length})...`;
+        try {
+            await fetch(API_EMAILJS, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    service_id: EMAILJS_SERVICE_ID,
+                    template_id: EMAILJS_TEMPLATE_ID,
+                    user_id: EMAILJS_PUBLIC_KEY,
+                    template_params: {
+                        to_email: u.email,
+                        to_name: u.nome,
+                        subject: assunto,
+                        message: mensagem
+                    }
+                })
+            });
+            enviados++;
+        } catch (e) {
+            console.error("Falha ao enviar para", u.email, e);
+        }
+    }
+
+    statusEl.innerText = `✅ Concluído! ${enviados} e-mail(s) disparado(s) com sucesso.`;
+    btn.disabled = false;
 };
 
 window.alternarPagamento = async (uidAlvo, novoStatus) => {
@@ -550,7 +799,6 @@ function renderizarGaleriaComparativa() {
     const primeiroReg = fotosRegistradas.length > 0 ? fotosRegistradas[0] : null;
     const ultimoReg = fotosRegistradas.length > 1 ? fotosRegistradas[fotosRegistradas.length - 1] : null;
 
-    // Busca a foto mais próxima do Dia 38 (metade exata dos 75 dias, janela entre dias 25 e 52)
     let meioReg = null;
     let menorDistancia = 999;
     fotosRegistradas.forEach((f) => {
@@ -604,7 +852,6 @@ window.abrirFicha = (uid) => {
         ? "Regra Antifraude: Você só pode editar o dia de HOJE. Dias passados e futuros ficam bloqueados."
         : "Modo Visualização: Acompanhando o desempenho do integrante.";
 
-    // Seleciona automaticamente o dia atual (se o desafio já começou), senão o Dia 1
     if (diaHoje >= 1 && diaHoje <= 75) {
         diaSelecionado = diaHoje;
     } else if (diaHoje > 75) {
@@ -661,9 +908,7 @@ function renderizarDia() {
     const info = obterDadosDia(diaSelecionado);
     const ehDono = (fichaAbertaUser.uid === usuarioLogado.uid);
     const diaHoje = obterDiaAtualReal();
-
-    // Só libera edição se for o dono da ficha E o dia selecionado for exatamente HOJE
-    const podeEditarHoje = ehDono && (diaSelecionado === diaHoje);
+    const podeEditarHoje = ehDono && (configCampanha.status === "ativa") && (diaSelecionado === diaHoje);
 
     document.getElementById("tituloDia").innerText = `🔥 DIA ${diaSelecionado} — ${calcularDataDia(diaSelecionado)}`;
 
@@ -671,8 +916,11 @@ function renderizarDia() {
     if (!ehDono) {
         avisoEl.innerText = "👀 Você está visualizando a ficha de outra participante.";
         avisoEl.classList.remove("hidden");
+    } else if (configCampanha.status === "aguardando" || !configCampanha.dataInicio) {
+        avisoEl.innerText = "⏸️ Campanha em modo de espera. Aguarde a definição da data da próxima edição para registrar.";
+        avisoEl.classList.remove("hidden");
     } else if (diaHoje <= 0) {
-        avisoEl.innerText = `🔒 O desafio ainda não começou (Início em ${formatarDataBR(dataInicioGlobal)}). Edição bloqueada.`;
+        avisoEl.innerText = `🔒 O desafio ainda não começou (Início em ${formatarDataBR(configCampanha.dataInicio)}). Edição bloqueada.`;
         avisoEl.classList.remove("hidden");
     } else if (diaSelecionado < diaHoje) {
         avisoEl.innerText = "🔒 Dia encerrado! Você pode consultar o histórico, mas não pode mais alterar dias anteriores.";
@@ -721,7 +969,7 @@ function renderizarDia() {
 
 window.salvarDia = async () => {
     const diaHoje = obterDiaAtualReal();
-    if (diaSelecionado !== diaHoje) {
+    if (configCampanha.status !== "ativa" || diaSelecionado !== diaHoje) {
         alert("🔒 Bloqueado: você só pode salvar alterações no dia de hoje!");
         return;
     }
