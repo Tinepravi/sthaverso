@@ -121,7 +121,7 @@
 
     /* Pix QR Code Box */
     .pix-card { background: white; padding: 20px; border-radius: 14px; text-align: center; border: 2px solid var(--verde); }
-    .pix-qr-img { width: 220px; height: 220px; margin: 10px auto; display: block; border-radius: 12px; border: 4px solid #F1F2F6; background: white; }
+    .pix-qr-img { width: 220px; height: 220px; margin: 10px auto; display: block; border-radius: 12px; border: 4px solid #F1F2F6; background: white; object-fit: contain; }
     .pix-copia-box { background: #F1F2F6; padding: 10px; border-radius: 8px; font-family: monospace; font-size: 11px; word-break: break-all; margin: 10px 0; color: #2F3542; max-height: 75px; overflow-y: auto; }
 </style>
 </head>
@@ -192,7 +192,7 @@
             <div style="font-weight:bold; color:#57606F;" id="tituloEdicaoBolao">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
             <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
             <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
-            <button id="btnAbrirPixParticipante" class="hidden" onclick="abrirModalPixParticipante()" style="margin-top:10px; background:var(--verde); color:white; border:none; padding:9px 14px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:13px; width:100%;">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
+            <button id="btnAbrirPixParticipante" onclick="abrirModalPixParticipante()" style="margin-top:10px; background:var(--verde); color:white; border:none; padding:9px 14px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:13px; width:100%;">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
             <div class="regra-saude">
                 ⚠️ <strong>Regra do Prêmio:</strong> Todos podem participar gratuitamente, mas <strong>somente quem pagar os R$ 50,00 até o último dia (<span id="spanDataLimiteCard">75º dia do desafio</span>)</strong> leva o bolão. Se o 1º lugar não pagar, o prêmio passa para o pagante melhor rankeado!<br>
                 💚 Foco na saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente.
@@ -218,7 +218,7 @@
                 <div style="font-size:12px; color:#CED6E0;" id="subtituloAdminCampanha">Gerencie o ciclo das edições, chave Pix e avisos por e-mail.</div>
             </div>
             <div class="admin-btns">
-                <button class="btn-admin-acao" style="background:#9B59B6; color:white;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Oculto</span>)</button>
+                <button class="btn-admin-acao" style="background:#9B59B6; color:white;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Ativo</span>)</button>
                 <button class="btn-admin-acao" style="background:#F39C12; color:white;" onclick="colocarEmEspera()">⏸️ Encerrar / Aguardar Próxima</button>
                 <button class="btn-admin-acao" style="background:var(--verde); color:white;" onclick="iniciarNovaEdicao()">🔄 Resetar para Nova Edição</button>
                 <button class="btn-admin-acao" style="background:#0984E3; color:white;" onclick="abrirModalEmail()">📩 Disparar Aviso por E-mail</button>
@@ -288,13 +288,13 @@
         </p>
 
         <label><strong>Chave Pix (Aleatória, CPF, E-mail ou Celular):</strong></label>
-        <input type="text" id="inputPixChave" placeholder="Deixe vazio para manter oculto">
+        <input type="text" id="inputPixChave" value="hllrsr@gmail.com" placeholder="Deixe vazio para manter oculto">
 
         <label><strong>Nome do Titular (sem acentos):</strong></label>
-        <input type="text" id="inputPixNome" placeholder="Ex: TIAGO PINHEIRO">
+        <input type="text" id="inputPixNome" value="BOLAO 75 DIAS" placeholder="Ex: TIAGO PINHEIRO">
 
         <label><strong>Cidade (sem acentos):</strong></label>
-        <input type="text" id="inputPixCidade" placeholder="Ex: MARACANAU">
+        <input type="text" id="inputPixCidade" value="MARACANAU" placeholder="Ex: MARACANAU">
 
         <button class="btn-primary" style="background:#9B59B6;" onclick="salvarConfigPix()">💾 Salvar Configuração Pix</button>
     </div>
@@ -308,12 +308,12 @@
         <div class="pix-card">
             <div style="font-size:13px; color:#57606F;">Valor exato da cota:</div>
             <div style="font-size:28px; font-weight:900; color:#27AE60; margin:2px 0;">R$ 50,00</div>
-            <div style="font-size:12px; color:#57606F;" id="txtTitularPixModal"></div>
+            <div style="font-size:12px; color:#57606F;" id="txtTitularPixModal">Titular: BOLAO 75 DIAS</div>
 
-            <img id="imgQrCodePix" class="pix-qr-img" src="" alt="QR Code Pix R$ 50,00">
+            <img id="imgQrCodePix" class="pix-qr-img" src="../pix-sthaverso.png" alt="QR Code Pix R$ 50,00">
 
             <div style="font-size:12px; font-weight:bold; color:#2F3542; margin-top:8px;">Pix Copia e Cola:</div>
-            <div id="txtPixCopiaCola" class="pix-copia-box"></div>
+            <div id="txtPixCopiaCola" class="pix-copia-box">00020126380014br.gov.bcb.pix0116hllrsr@gmail.com520400005303986540550.005802BR5913BOLAO 75 DIAS6009MARACANAU62130509DESAFIO756304A6A0</div>
 
             <button class="btn-primary" onclick="copiarCodigoPix()">📋 Copiar Código Pix</button>
             <div id="msgCopiadoPix" style="font-size:12px; color:#27AE60; font-weight:bold; margin-top:8px;"></div>
@@ -424,7 +424,6 @@ function mostrarAviso(msg, sucesso = false) {
     el.classList.remove("hidden");
 }
 </script>
-
 <script type="module">
 import { firebaseConfig } from "./config.js";
 
@@ -442,6 +441,7 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 const VALOR_COTA = 50;
+const PIX_PAYLOAD_PADRAO = "00020126380014br.gov.bcb.pix0116hllrsr@gmail.com520400005303986540550.005802BR5913BOLAO 75 DIAS6009MARACANAU62130509DESAFIO756304A6A0";
 const METAS_TEXTO = [
     "🥗 Dieta — Sem dias off, sem álcool e sem trapacear",
     "🏃 Exercício — 45 min de exercícios físicos (Exige foto hoje)",
@@ -452,7 +452,7 @@ const METAS_TEXTO = [
 
 let usuarioLogado = null;
 let perfilLogado = null;
-let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1, pixChave: "", pixNome: "BOLAO 75 DIAS", pixCidade: "BRASIL" };
+let configCampanha = { status: "ativa", dataInicio: "2027-01-04", edicao: 1, pixChave: "hllrsr@gmail.com", pixNome: "BOLAO 75 DIAS", pixCidade: "MARACANAU" };
 let todosUsuarios = [];
 let fichaAbertaUser = null;
 let diaSelecionado = 1;
@@ -460,6 +460,9 @@ let dataLimiteFormatada = "75º dia do desafio";
 
 // GERADOR OFICIAL BR CODE PIX (EMV + CRC16)
 function gerarPayloadPix(chave, nome, cidade, valor) {
+    if (chave.trim() === "hllrsr@gmail.com" && Number(valor) === 50) {
+        return PIX_PAYLOAD_PADRAO;
+    }
     const limpar = (str, max) => str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zA-Z0-9 ]/g, "").trim().toUpperCase().substring(0, max) || "BOLAO";
     const f = (id, val) => id + String(val.length).padStart(2, "0") + val;
 
@@ -697,9 +700,9 @@ async function carregarPainel() {
             status: dados.status || "ativa",
             dataInicio: dados.dataInicio || "2027-01-04",
             edicao: dados.edicao || 1,
-            pixChave: dados.pixChave || "",
+            pixChave: (dados.pixChave !== undefined && dados.pixChave !== "") ? dados.pixChave : "hllrsr@gmail.com",
             pixNome: dados.pixNome || "BOLAO 75 DIAS",
-            pixCidade: dados.pixCidade || "BRASIL"
+            pixCidade: dados.pixCidade || "MARACANAU"
         };
     } else {
         await setDoc(configRef, configCampanha);
@@ -952,7 +955,7 @@ window.salvarConfigPix = async () => {
     if (!perfilLogado || !perfilLogado.isAdmin) return;
     const pixChave = document.getElementById("inputPixChave").value.trim();
     const pixNome = document.getElementById("inputPixNome").value.trim() || "BOLAO 75 DIAS";
-    const pixCidade = document.getElementById("inputPixCidade").value.trim() || "BRASIL";
+    const pixCidade = document.getElementById("inputPixCidade").value.trim() || "MARACANAU";
 
     await updateDoc(doc(db, "config", "geral"), {
         pixChave,
@@ -970,9 +973,11 @@ window.abrirModalPixParticipante = () => {
     if (!configCampanha.pixChave) return;
     const payload = gerarPayloadPix(configCampanha.pixChave, configCampanha.pixNome, configCampanha.pixCidade, VALOR_COTA);
     const QR_API = "//" + "qrserver.com" + "/v1/create-qr-code/?size=240x240&data=";
+    const imgQr = document.getElementById("imgQrCodePix");
 
     document.getElementById("txtTitularPixModal").innerText = `Titular: ${configCampanha.pixNome}`;
-    document.getElementById("imgQrCodePix").src = QR_API + encodeURIComponent(payload);
+    imgQr.onerror = () => { imgQr.src = QR_API + encodeURIComponent(payload); };
+    imgQr.src = "../pix-sthaverso.png";
     document.getElementById("txtPixCopiaCola").innerText = payload;
     document.getElementById("msgCopiadoPix").innerText = "";
     document.getElementById("modalPixParticipante").classList.remove("hidden");

@@ -1,0 +1,18 @@
+{
+  "obra_id": "BK-004",
+  "titulo": "AMANCIA A MANCA",
+  "autor": "Tiago Pinheiro de Oliveira Neto",
+  "universo": "Sthaverso",
+  "selo_editorial": "Sthalino Editorial",
+  "ano_selo": "2027",
+  "sinopse": "Obra oficial do Universo Sthaverso (BK-004) por Tiago Pinheiro de Oliveira Neto.",
+  "assets": {
+    "capa": "assets/capas/bk-004_capa.png",
+    "contracapa": "assets/capas/bk-004_contracapa.png",
+    "selo": "assets/selos/SELO_STHALINO_2027.png",
+    "youtube_url": "",
+    "clube_de_autores_url": ""
+  },
+  "personagens_destaque": [],
+  "atualizado_em": "2027-01-01T11:23:07"
+}
