@@ -884,7 +884,7 @@ window.filtrarReceitasPorIngrediente = () => {
 window.buscarReceitasOnlinePorTexto = () => {
     const input = document.getElementById("inputBuscaIngredientes");
     const termo = (input && input.value.trim()) ? input.value.trim() : "dieta barata para emagrecer";
-    const urlOnline = "https://www." + "google.com" + encodeURIComponent("receita fit economica simples " + termo);
+    const urlOnline = GOOGLE_SEARCH_BASE + encodeURIComponent(`receita fit economica simples ${termo}`);
     window.open(urlOnline, "_blank", "noopener,noreferrer");
 };
 
