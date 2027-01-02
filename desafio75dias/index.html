@@ -42,6 +42,34 @@
 
         .container { max-width: 1080px; margin: 22px auto; padding: 0 15px 40px; }
 
+        /* ABAS PRINCIPAIS E DIETAS */
+        .nav-tabs-desafio { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+        .tab-desafio-btn {
+            padding: 10px 18px; border-radius: 10px; border: 2px solid #DFE4EA;
+            background: white; color: #2F3542; font-weight: bold; font-size: 14px;
+            cursor: pointer; transition: 0.2s;
+        }
+        .tab-desafio-btn.ativo {
+            background: var(--topo); color: white; border-color: var(--topo);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .grid-dietas-semana {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px; margin-top: 14px;
+        }
+        .card-refeicao {
+            background: white; border-radius: 14px; overflow: hidden;
+            border: 1px solid #E2E8F0; box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            display: flex; flex-direction: column;
+        }
+        .card-refeicao img { width: 100%; height: 155px; object-fit: cover; background: #F1F2F6; }
+        .card-refeicao-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+        .badge-refeicao {
+            display: inline-block; font-size: 11px; font-weight: bold;
+            padding: 3px 9px; border-radius: 12px; background: #E8F8F0; color: #1E8449;
+            margin-bottom: 6px; align-self: flex-start;
+        }
+
         /* PAINEL DO BOLÃO E CALENDÁRIO */
         .painel-bolao {
             background: linear-gradient(135deg, #1E272E, #2F3542); color: white;
@@ -125,9 +153,7 @@
             max-height: 310px; overflow-y: auto; padding: 10px 12px; background: #F8F9FA;
             border-radius: 12px; border: 1px solid #EAECEF; display: flex; flex-direction: column; gap: 8px;
         }
-        .separador-dia-chat {
-            text-align: center; margin: 6px 0; position: relative;
-        }
+        .separador-dia-chat { text-align: center; margin: 6px 0; position: relative; }
         .separador-dia-chat span {
             background: #DFE4EA; color: #57606F; font-size: 11px; font-weight: bold;
             padding: 3px 12px; border-radius: 12px; display: inline-block;
@@ -136,19 +162,13 @@
             background: white; padding: 8px 12px; border-radius: 10px;
             border: 1px solid #EAECEF; font-size: 13px; line-height: 1.4;
         }
-        .msg-continuo-item.minha-msg {
-            background: #EBF5FF; border-color: #CCE5FF;
-        }
+        .msg-continuo-item.minha-msg { background: #EBF5FF; border-color: #CCE5FF; }
         .msg-continuo-topo {
             display: flex; justify-content: space-between; align-items: center;
             font-size: 11px; margin-bottom: 3px; gap: 8px;
         }
-        .form-envio-chat {
-            display: flex; gap: 8px; margin-top: 10px;
-        }
-        .form-envio-chat input {
-            margin: 0; flex: 1;
-        }
+        .form-envio-chat { display: flex; gap: 8px; margin-top: 10px; }
+        .form-envio-chat input { margin: 0; flex: 1; }
         .btn-enviar-chat {
             background: var(--topo); color: white; border: none; border-radius: 10px;
             padding: 0 18px; font-weight: bold; cursor: pointer; font-size: 13px;
@@ -156,32 +176,22 @@
         .btn-enviar-chat:hover { background: var(--primaria); }
 
         /* CURTIDAS NAS FOTOS + MINIATURA DO PERFIL */
-        .area-like-foto {
-            display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap;
-        }
+        .area-like-foto { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
         .btn-like-foto {
             background: #FFF0F3; border: 1px solid #FFCCD5; color: #C9184A;
             padding: 6px 12px; border-radius: 20px; font-weight: bold; font-size: 12px;
             cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: 0.15s;
         }
-        .btn-like-foto.curtido {
-            background: #FF4D6D; color: white; border-color: #FF4D6D;
-        }
-        .quem-curtiu-row {
-            display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
-        }
-        .avatars-curtidas {
-            display: inline-flex; align-items: center;
-        }
+        .btn-like-foto.curtido { background: #FF4D6D; color: white; border-color: #FF4D6D; }
+        .quem-curtiu-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .avatars-curtidas { display: inline-flex; align-items: center; }
         .mini-avatar-like {
             width: 22px; height: 22px; border-radius: 50%; object-fit: cover;
             border: 1.5px solid white; margin-left: -6px;
             box-shadow: 0 1px 3px rgba(0,0,0,0.22); background: #DFE4EA;
         }
         .mini-avatar-like:first-child { margin-left: 0; }
-        .lista-quem-curtiu {
-            font-size: 11px; color: #747D8C; font-style: italic;
-        }
+        .lista-quem-curtiu { font-size: 11px; color: #747D8C; font-style: italic; }
 
         /* MODAL */
         .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.75); display: flex; justify-content: center; align-items: center; z-index: 1000; padding: 12px; }
@@ -294,7 +304,6 @@
         </form>
     </div>
 </div>
-
 <!-- PAINEL PRINCIPAL DO DESAFIO -->
 <div id="telaApp" class="hidden">
     <header>
@@ -319,6 +328,39 @@
                 <button class="btn-admin-acao" style="background:#F39C12;" onclick="colocarEmEspera()">⏸️ Modo Espera (Sem Data)</button>
                 <button class="btn-admin-acao" style="background:#E74C3C;" onclick="iniciarNovaEdicao()">🔄 Iniciar Nova Edição</button>
             </div>
+        </div>
+
+        <!-- ABAS PRINCIPAIS -->
+        <div class="nav-tabs-desafio">
+            <button type="button" id="btnAbaRanking" class="tab-desafio-btn ativo" onclick="alternarAbaPrincipal('ranking')">🏆 Ranking, Bolão &amp; Mural</button>
+            <button type="button" id="btnAbaDietas" class="tab-desafio-btn" onclick="alternarAbaPrincipal('dietas')">🥗 Guia de Dietas Baratas (75 Dias)</button>
+        </div>
+
+        <!-- ABA 2: GUIA DE DIETAS ECONÔMICAS -->
+        <div id="secaoGuiaDietas" class="hidden" style="background:white; padding:20px; border-radius:16px; margin-bottom:20px; box-shadow:0 4px 15px rgba(0,0,0,0.05);">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:2px solid #F1F2F6; padding-bottom:12px;">
+                <div>
+                    <h2 style="margin:0; color:#1E8449;">🥗 Guia Prático de Dietas Econômicas (4 Refeições/Dia)</h2>
+                    <p style="margin:4px 0 0; font-size:13px; color:#57606F;">Cardápios acessíveis com ingredientes baratos do dia a dia para ajudar na perda de peso sem gastar caro.</p>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <label for="selectSemanaDieta" style="font-weight:bold; font-size:13px;">📅 Plano Semanal:</label>
+                    <select id="selectSemanaDieta" onchange="renderizarPlanoDietaSemana()" style="width:auto; margin:0; padding:8px 12px; font-weight:bold;"></select>
+                    <button type="button" onclick="irParaSemanaAtualDieta()" style="padding:8px 12px; border:none; border-radius:8px; background:#27AE60; color:white; font-weight:bold; cursor:pointer;">Semana Atual</button>
+                </div>
+            </div>
+
+            <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:12px 14px; border-radius:12px; margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+                <input type="text" id="inputBuscaIngredientes" oninput="filtrarReceitasPorIngrediente()" placeholder="🍳 O que você tem na geladeira? Ex: ovo, cuscuz, frango, banana, abóbora..." style="flex:1; min-width:220px; margin:0; padding:9px 12px; border-radius:8px; border:1px solid #CBD5E1;">
+                <button type="button" onclick="buscarReceitasOnlinePorTexto()" style="padding:9px 14px; border:none; border-radius:8px; background:#0984E3; color:white; font-weight:bold; cursor:pointer;">🌐 Buscar Receita Fit Online</button>
+                <button type="button" id="btnLimparBuscaDieta" class="hidden" onclick="limparBuscaIngredientes()" style="padding:9px 12px; border:1px solid #CBD5E1; border-radius:8px; background:white; color:#57606F; font-weight:bold; cursor:pointer;">✖ Voltar ao Plano Semanal</button>
+            </div>
+
+            <div style="background:#FFF9E6; border:1px solid #F9E79F; color:#7D6608; padding:10px 14px; border-radius:10px; font-size:12px; margin-top:12px; line-height:1.45;">
+                💡 <strong>Por que 4 refeições?</strong> Café da manhã, almoço, lanche da tarde e jantar mantêm a saciedade com alimentos simples (ovo, cuscuz, frango, arroz, feijão, banana e legumes) e evitam beliscos fora de hora. <em>Este guia é uma referência educativa; caso tenha condições clínicas específicas, consulte um(a) nutricionista.</em>
+            </div>
+
+            <div id="containerCardapioSemana" class="grid-dietas-semana"></div>
         </div>
 
         <!-- INFORMAÇÕES DO BOLÃO E DATA -->
@@ -364,7 +406,7 @@
             </div>
         </div>
 
-        <h2 style="margin-bottom:12px;">🏅 Ranking Geral (Clique na ficha para ver fotos, curtir e comentar)</h2>
+        <h2 id="tituloRankingGeral" style="margin-bottom:12px;">🏅 Ranking Geral (Clique na ficha para ver fotos, curtir e comentar)</h2>
         <div id="listaRanking"></div>
 
         <!-- CONVERSA CONTÍNUA DO GRUPO -->
@@ -381,6 +423,7 @@
         </div>
     </div>
 </div>
+
 <!-- MODAL CONFIGURAR PIX (APENAS ADMIN) -->
 <div id="modalConfigPix" class="modal hidden">
     <div class="modal-content" style="max-width:480px;">
@@ -403,7 +446,7 @@
     </div>
 </div>
 
-<!-- MODAL PAGAR COTA PIX (PARTICIPANTES LOGADOS - SÓ APARECE QUANDO ATIVADO E NÃO PAGO) -->
+<!-- MODAL PAGAR COTA PIX (PARTICIPANTES LOGADOS) -->
 <div id="modalPixParticipante" class="modal hidden">
     <div class="modal-content" style="max-width:460px;">
         <span class="fechar-modal" onclick="document.getElementById('modalPixParticipante').classList.add('hidden')">&times;</span>
@@ -514,7 +557,7 @@
                 <div style="font-weight:bold; margin-bottom:8px;">📅 Mapa dos 75 Dias (Verde = 100% | Vermelho = Falta | Cinza = Futuro):</div>
                 <div id="mapa75" class="mapa-75"></div>
 
-                <!-- ÁREA DE MENSAGENS PRIVADAS DO PERFIL (EXCLUSIVA ENTRE REMETENTE E DONO) -->
+                <!-- ÁREA DE MENSAGENS PRIVADAS DO PERFIL -->
                 <div id="areaMensagensPrivadas" style="background:white; padding:14px; border-radius:14px; margin-top:14px; border:1px solid #E5DBFF; box-shadow:0 2px 8px rgba(0,0,0,0.04);">
                     <div style="font-weight:bold; font-size:14px; color:#5F27CD; margin-bottom:2px;">🔒 Mensagens Privadas do Perfil</div>
                     <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">Apenas você e o(a) dono(a) deste perfil leem estas mensagens.</div>
@@ -564,70 +607,6 @@
         </div>
     </div>
 </div>
-
-<script>
-.nav-tabs-desafio { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
-.tab-desafio-btn {
-    padding: 10px 18px; border-radius: 10px; border: 2px solid #DFE4EA;
-    background: white; color: #2F3542; font-weight: bold; font-size: 14px;
-    cursor: pointer; transition: 0.2s;
-}
-.tab-desafio-btn.ativo {
-    background: var(--topo); color: white; border-color: var(--topo);
-    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-}
-.grid-dietas-semana {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px; margin-top: 14px;
-}
-.card-refeicao {
-    background: white; border-radius: 14px; overflow: hidden;
-    border: 1px solid #E2E8F0; box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-    display: flex; flex-direction: column;
-}
-.card-refeicao img {
-    width: 100%; height: 155px; object-fit: cover; background: #F1F2F6;
-}
-.card-refeicao-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
-.badge-refeicao {
-    display: inline-block; font-size: 11px; font-weight: bold;
-    padding: 3px 9px; border-radius: 12px; background: #E8F8F0; color: #1E8449;
-    margin-bottom: 6px; align-self: flex-start;
-}
-
-<div class="nav-tabs-desafio">
-    <button type="button" id="btnAbaRanking" class="tab-desafio-btn ativo" onclick="alternarAbaPrincipal('ranking')">🏆 Ranking, Bolão &amp; Mural</button>
-    <button type="button" id="btnAbaDietas" class="tab-desafio-btn" onclick="alternarAbaPrincipal('dietas')">🥗 Guia de Dietas Baratas (75 Dias)</button>
-</div>
-
-<div id="secaoGuiaDietas" class="hidden" style="background:white; padding:20px; border-radius:16px; margin-bottom:20px; box-shadow:0 4px 15px rgba(0,0,0,0.05);">
-    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:2px solid #F1F2F6; padding-bottom:12px;">
-        <div>
-            <h2 style="margin:0; color:#1E8449;">🥗 Guia Prático de Dietas Econômicas (4 Refeições/Dia)</h2>
-            <p style="margin:4px 0 0; font-size:13px; color:#57606F;">Cardápios acessíveis com ingredientes baratos do dia a dia para ajudar na perda de peso sem gastar caro.</p>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <label for="selectSemanaDieta" style="font-weight:bold; font-size:13px;">📅 Plano Semanal:</label>
-            <select id="selectSemanaDieta" onchange="renderizarPlanoDietaSemana()" style="width:auto; margin:0; padding:8px 12px; font-weight:bold;"></select>
-            <button type="button" onclick="irParaSemanaAtualDieta()" style="padding:8px 12px; border:none; border-radius:8px; background:#27AE60; color:white; font-weight:bold; cursor:pointer;">Semana Atual</button>
-        </div>
-    </div>
-
-    <!-- BUSCA POR INGREDIENTES QUE TEM EM CASA -->
-    <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:12px 14px; border-radius:12px; margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-        <input type="text" id="inputBuscaIngredientes" oninput="filtrarReceitasPorIngrediente()" placeholder="🍳 O que você tem na geladeira? Ex: ovo, cuscuz, frango, banana, abóbora..." style="flex:1; min-width:220px; margin:0; padding:9px 12px; border-radius:8px; border:1px solid #CBD5E1;">
-        <button type="button" onclick="buscarReceitasOnlinePorTexto()" style="padding:9px 14px; border:none; border-radius:8px; background:#0984E3; color:white; font-weight:bold; cursor:pointer;">🌐 Buscar Receita Fit Online</button>
-        <button type="button" id="btnLimparBuscaDieta" class="hidden" onclick="limparBuscaIngredientes()" style="padding:9px 12px; border:1px solid #CBD5E1; border-radius:8px; background:white; color:#57606F; font-weight:bold; cursor:pointer;">✖ Voltar ao Plano Semanal</button>
-    </div>
-
-    <div style="background:#FFF9E6; border:1px solid #F9E79F; color:#7D6608; padding:10px 14px; border-radius:10px; font-size:12px; margin-top:12px; line-height:1.45;">
-        💡 <strong>Por que 4 refeições?</strong> Café da manhã, almoço, lanche da tarde e jantar mantêm a saciedade com alimentos simples (ovo, cuscuz, frango, arroz, feijão, banana e legumes) e evitam beliscos fora de hora. <em>Este guia é uma referência educativa; caso tenha condições clínicas específicas, consulte um(a) nutricionista.</em>
-    </div>
-
-    <div id="containerCardapioSemana" class="grid-dietas-semana"></div>
-</div>
-</script>
-
 <script type="module">
 import { firebaseConfig } from "./config.js";
 
@@ -661,112 +640,8 @@ let fichaAbertaUser = null;
 let diaSelecionado = 1;
 let dataLimiteFormatada = "75º dia do desafio";
 
-const BANCO_REFEICOES_BARATAS = {
-    cafe: [
-        {
-            nome: "Cuscuz Nordestino com 2 Ovos Mexidos + Café sem Açúcar",
-            custo: "💰 Custo muito baixo (~R$ 3,50)",
-            kcal: "~340 kcal • Rico em proteína e energia limpa",
-            img: "https://unsplash.com",
-            ingredientes: "1 xícara de flocão de milho hidratado no vapor + 2 ovos mexidos com pouco óleo + café preto ou com leite desnatado.",
-            busca: "receita cuscuz com ovo fit simples"
-        },
-        {
-            nome: "Crepioca Simples (1 Ovo + 2 Col. Tapioca) + Banana",
-            custo: "💰 Custo muito baixo (~R$ 3,80)",
-            kcal: "~330 kcal • Alta saciedade sem farinha refinada",
-            img: "https://unsplash.com",
-            ingredientes: "1 ovo inteiro batido com 2 colheres (sopa) de goma de tapioca + pitada de sal + 1 banana prata.",
-            busca: "receita crepioca simples fit"
-        },
-        {
-            nome: "Pão Francês (sem miolo) com Ovos Mexidos + Mamão",
-            custo: "💰 Custo muito baixo (~R$ 3,50)",
-            kcal: "~320 kcal • Prático e acessível na padaria",
-            img: "https://unsplash.com",
-            ingredientes: "1 pão francês (retire o excesso de miolo) + 2 ovos mexidos + 1 fatia média de mamão ou melão.",
-            busca: "pao frances com ovo mexido dieta emagrecer"
-        }
-    ],
-    almoco: [
-        {
-            nome: "Prato Feito Fit: Arroz, Feijão, Frango Grelhado e Salada",
-            custo: "💰 Custo econômico (~R$ 6,50)",
-            kcal: "~480 kcal • Equilíbrio clássico brasileiro",
-            img: "https://unsplash.com",
-            ingredientes: "3 col. (sopa) de arroz + 1 concha pequena de feijão + 120g de peito de frango grelhado + salada à vontade de alface, tomate e cenoura ralada.",
-            busca: "prato feito fit frango grelhado arroz e feijao"
-        },
-        {
-            nome: "Carne Moída Magra (Acém/Patinho) com Abóbora e Arroz",
-            custo: "💰 Custo econômico (~R$ 6,80)",
-            kcal: "~470 kcal • Muito volume e poucas calorias",
-            img: "https://unsplash.com",
-            ingredientes: "120g de carne moída refogada com alho e cebola + 3 col. (sopa) de abóbora cabotiá cozida + 3 col. (sopa) de arroz + salada verde.",
-            busca: "carne moida com abobora fit simples"
-        },
-        {
-            nome: "Filé de Frango Acebolado + Batata-Doce Cozida + Couve",
-            custo: "💰 Custo econômico (~R$ 6,00)",
-            kcal: "~450 kcal • Carboidrato de absorção lenta",
-            img: "https://unsplash.com",
-            ingredientes: "130g de filé de frango acebolado + 100g de batata-doce cozida + couve refogada no alho e salada de tomate.",
-            busca: "frango grelhado com batata doce e couve fit"
-        }
-    ],
-    lanche: [
-        {
-            nome: "Banana Amassada com Aveia em Flocos e Canela",
-            custo: "💰 Custo baixíssimo (~R$ 2,00)",
-            kcal: "~190 kcal • Controla a vontade de doce à tarde",
-            img: "https://unsplash.com",
-            ingredientes: "1 banana nanica ou prata + 2 colheres (sopa) de aveia em flocos + canela em pó a gosto (pode aquecer 40s no micro-ondas).",
-            busca: "banana com aveia e canela lanche fit"
-        },
-        {
-            nome: "Iogurte Natural Integral (2 ingredientes) + Maçã Picada",
-            custo: "💰 Custo baixo (~R$ 3,50)",
-            kcal: "~180 kcal • Leve e refrescante",
-            img: "https://unsplash.com",
-            ingredientes: "1 pote de iogurte natural sem açúcar + 1 maçã picada com casca + 1 colher (sopa) de aveia ou chia.",
-            busca: "iogurte natural com maca e aveia dieta"
-        },
-        {
-            nome: "2 Ovos Cozidos com Orégano + 1 Laranja ou Mexerica",
-            custo: "💰 Custo baixíssimo (~R$ 2,50)",
-            kcal: "~200 kcal • Máxima saciedade com zero preparo",
-            img: "https://unsplash.com",
-            ingredientes: "2 ovos cozidos temperados com pitada de sal e orégano + 1 laranja com bagaço (fibras).",
-            busca: "ovo cozido lanche da tarde emagrecer"
-        }
-    ],
-    jantar: [
-        {
-            nome: "Omelete Recheada com Legumes + Salada Verde",
-            custo: "💰 Custo muito baixo (~R$ 4,00)",
-            kcal: "~310 kcal • Jantar leve para dormir bem",
-            img: "https://unsplash.com",
-            ingredientes: "2 a 3 ovos batidos com tomate picado, cebola, cheiro-verde e cenoura ralada + salada de folhas.",
-            busca: "omelete de legumes fit simples"
-        },
-        {
-            nome: "Sopa Caseira de Frango Desfiado com Legumes (Chuchu/Cenoura)",
-            custo: "💰 Custo econômico (~R$ 4,50)",
-            kcal: "~290 kcal • Rende várias porções na semana",
-            img: "https://unsplash.com",
-            ingredientes: "Peito de frango desfiado cozido com chuchu, cenoura, abobrinha, alho, cebola e cheiro-verde (sem macarrão ou creme de leite).",
-            busca: "sopa de frango com legumes fit low carb"
-        },
-        {
-            nome: "Frango Desfiado Refogado + Purê de Abóbora ou Mandioca",
-            custo: "💰 Custo econômico (~R$ 5,00)",
-            kcal: "~340 kcal • Substitui lanches pesados à noite",
-            img: "https://unsplash.com",
-            ingredientes: "120g de frango desfiado temperado com tomate e cebola + 3 col. (sopa) de purê de abóbora amassada + salada.",
-            busca: "frango desfiado com pure de abobora fit"
-        }
-    ]
-};
+const MEAL_IMG_BASE = "https://themealdb.com";
+const GOOGLE_SEARCH_BASE = "https://google.com";
 
 const BANCO_REFEICOES_BARATAS = {
     cafe: [
@@ -774,7 +649,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Cuscuz Nordestino com 2 Ovos Mexidos + Café sem Açúcar",
             custo: "💰 Custo muito baixo (~R$ 3,50)",
             kcal: "~340 kcal • Rico em proteína e energia limpa",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "1550441882.jpg",
             ingredientes: "1 xícara de flocão de milho hidratado no vapor + 2 ovos mexidos com pouco óleo + café preto ou com leite desnatado.",
             busca: "receita cuscuz com ovo fit simples"
         },
@@ -782,7 +657,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Crepioca Simples (1 Ovo + 2 Col. Tapioca) + Banana",
             custo: "💰 Custo muito baixo (~R$ 3,80)",
             kcal: "~330 kcal • Alta saciedade sem farinha refinada",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "rwuyqx1511383174.jpg",
             ingredientes: "1 ovo inteiro batido com 2 colheres (sopa) de goma de tapioca + pitada de sal + 1 banana prata.",
             busca: "receita crepioca simples fit"
         },
@@ -790,7 +665,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Pão Francês (sem miolo) com Ovos Mexidos + Mamão",
             custo: "💰 Custo muito baixo (~R$ 3,50)",
             kcal: "~320 kcal • Prático e acessível na padaria",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "1543774956.jpg",
             ingredientes: "1 pão francês (retire o excesso de miolo) + 2 ovos mexidos + 1 fatia média de mamão ou melão.",
             busca: "pao frances com ovo mexido dieta emagrecer"
         }
@@ -800,7 +675,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Prato Feito Fit: Arroz, Feijão, Frango Grelhado e Salada",
             custo: "💰 Custo econômico (~R$ 6,50)",
             kcal: "~480 kcal • Equilíbrio clássico brasileiro",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "1529444830.jpg",
             ingredientes: "3 col. (sopa) de arroz + 1 concha pequena de feijão + 120g de peito de frango grelhado + salada à vontade de alface, tomate e cenoura ralada.",
             busca: "prato feito fit frango grelhado arroz e feijao"
         },
@@ -808,7 +683,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Carne Moída Magra (Acém/Patinho) com Abóbora e Arroz",
             custo: "💰 Custo econômico (~R$ 6,80)",
             kcal: "~470 kcal • Muito volume e poucas calorias",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "sytuqu1511553755.jpg",
             ingredientes: "120g de carne moída refogada com alho e cebola + 3 col. (sopa) de abóbora cabotiá cozida + 3 col. (sopa) de arroz + salada verde.",
             busca: "carne moida com abobora fit simples"
         },
@@ -816,7 +691,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Filé de Frango Acebolado + Batata-Doce Cozida + Couve",
             custo: "💰 Custo econômico (~R$ 6,00)",
             kcal: "~450 kcal • Carboidrato de absorção lenta",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "qptpvt1487339892.jpg",
             ingredientes: "130g de filé de frango acebolado + 100g de batata-doce cozida + couve refogada no alho e salada de tomate.",
             busca: "frango grelhado com batata doce e couve fit"
         }
@@ -826,7 +701,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Banana Amassada com Aveia em Flocos e Canela",
             custo: "💰 Custo baixíssimo (~R$ 2,00)",
             kcal: "~190 kcal • Controla a vontade de doce à tarde",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "sywswr1511383814.jpg",
             ingredientes: "1 banana nanica ou prata + 2 colheres (sopa) de aveia em flocos + canela em pó a gosto (pode aquecer 40s no micro-ondas).",
             busca: "banana com aveia e canela lanche fit"
         },
@@ -834,7 +709,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Iogurte Natural Integral (2 ingredientes) + Maçã Picada",
             custo: "💰 Custo baixo (~R$ 3,50)",
             kcal: "~180 kcal • Leve e refrescante",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "xvsurr1511719182.jpg",
             ingredientes: "1 pote de iogurte natural sem açúcar + 1 maçã picada com casca + 1 colher (sopa) de aveia ou chia.",
             busca: "iogurte natural com maca e aveia dieta"
         },
@@ -842,7 +717,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "2 Ovos Cozidos com Orégano + 1 Laranja ou Mexerica",
             custo: "💰 Custo baixíssimo (~R$ 2,50)",
             kcal: "~200 kcal • Máxima saciedade com zero preparo",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "1550440197.jpg",
             ingredientes: "2 ovos cozidos temperados com pitada de sal e orégano + 1 laranja com bagaço (fibras).",
             busca: "ovo cozido lanche da tarde emagrecer"
         }
@@ -852,7 +727,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Omelete Recheada com Legumes + Salada Verde",
             custo: "💰 Custo muito baixo (~R$ 4,00)",
             kcal: "~310 kcal • Jantar leve para dormir bem",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "yvpuuy1511797244.jpg",
             ingredientes: "2 a 3 ovos batidos com tomate picado, cebola, cheiro-verde e cenoura ralada + salada de folhas.",
             busca: "omelete de legumes fit simples"
         },
@@ -860,7 +735,7 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Sopa Caseira de Frango Desfiado com Legumes (Chuchu/Cenoura)",
             custo: "💰 Custo econômico (~R$ 4,50)",
             kcal: "~290 kcal • Rende várias porções na semana",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "1529446137.jpg",
             ingredientes: "Peito de frango desfiado cozido com chuchu, cenoura, abobrinha, alho, cebola e cheiro-verde (sem macarrão ou creme de leite).",
             busca: "sopa de frango com legumes fit low carb"
         },
@@ -868,16 +743,68 @@ const BANCO_REFEICOES_BARATAS = {
             nome: "Frango Desfiado Refogado + Purê de Abóbora ou Mandioca",
             custo: "💰 Custo econômico (~R$ 5,00)",
             kcal: "~340 kcal • Substitui lanches pesados à noite",
-            img: "https://themealdb.com",
+            img: MEAL_IMG_BASE + "ustsqw1468250014.jpg",
             ingredientes: "120g de frango desfiado temperado com tomate e cebola + 3 col. (sopa) de purê de abóbora amassada + salada.",
             busca: "frango desfiado com pure de abobora fit"
         }
     ]
+};
+
+window.alternarAbaPrincipal = (aba) => {
+    const ehDietas = (aba === "dietas");
+    const btnRank = document.getElementById("btnAbaRanking");
+    const btnDiet = document.getElementById("btnAbaDietas");
+    const secDiet = document.getElementById("secaoGuiaDietas");
+    const bolaoBox = document.querySelector("#telaApp .painel-bolao");
+    const regrasBox = document.querySelector("#telaApp .box-regras");
+    const tituloRank = document.getElementById("tituloRankingGeral");
+    const listaRank = document.getElementById("listaRanking");
+    const chatBox = document.querySelector("#telaApp .box-chat-grupo");
+
+    if (btnRank) btnRank.classList.toggle("ativo", !ehDietas);
+    if (btnDiet) btnDiet.classList.toggle("ativo", ehDietas);
+    if (secDiet) secDiet.classList.toggle("hidden", !ehDietas);
+
+    if (bolaoBox) bolaoBox.classList.toggle("hidden", ehDietas);
+    if (regrasBox) regrasBox.classList.toggle("hidden", ehDietas);
+    if (tituloRank) tituloRank.classList.toggle("hidden", ehDietas);
+    if (listaRank) listaRank.classList.toggle("hidden", ehDietas);
+    if (chatBox) chatBox.classList.toggle("hidden", ehDietas);
+
+    if (ehDietas) {
+        inicializarSeletorSemanasDieta();
+    }
+};
+
+function inicializarSeletorSemanasDieta() {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    if (sel.options.length === 0) {
+        for (let s = 1; s <= 11; s++) {
+            const dIni = (s - 1) * 7 + 1;
+            const dFim = Math.min(75, s * 7);
+            const opt = document.createElement("option");
+            opt.value = String(s);
+            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
+            sel.appendChild(opt);
+        }
+        irParaSemanaAtualDieta();
+    } else {
+        renderizarPlanoDietaSemana();
+    }
+}
+
+window.irParaSemanaAtualDieta = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    const diaHoje = obterDiaAtualReal();
+    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
+    sel.value = String(semAtual);
+    renderizarPlanoDietaSemana();
 };
 
 function criarHtmlCardRefeicao(turno, item) {
-    const queryBusca = encodeURIComponent(item.busca);
-    const urlReceita = `https://google.com{queryBusca}`;
+    const urlReceita = GOOGLE_SEARCH_BASE + encodeURIComponent(item.busca);
     return `
         <div class="card-refeicao">
             <img src="${item.img}" alt="${item.nome}" loading="lazy" onerror="this.style.display='none'">
@@ -923,19 +850,18 @@ window.filtrarReceitasPorIngrediente = () => {
     Object.entries(BANCO_REFEICOES_BARATAS).forEach(([chave, lista]) => {
         lista.forEach((item) => {
             const textoCompleto = `${item.nome} ${item.ingredientes}`.toLowerCase();
-            const bate = palavras.every((p) => textoCompleto.includes(p));
-            if (bate) {
+            if (palavras.every((p) => textoCompleto.includes(p))) {
                 encontrados.push({ turno: turnosNomes[chave] || chave, item });
             }
         });
     });
 
     if (encontrados.length === 0) {
-        const queryOnline = encodeURIComponent(`receita fit barata com ${input.value.trim()}`);
+        const urlOnline = GOOGLE_SEARCH_BASE + encodeURIComponent(`receita fit barata com ${input.value.trim()}`);
         cont.innerHTML = `
             <div style="grid-column:1/-1; background:#F8FAFC; padding:18px; border-radius:12px; text-align:center; border:1px dashed #CBD5E1;">
                 <p style="margin:0 0 10px; color:#57606F;">Nenhuma combinação pronta no catálogo local com <strong>"${input.value.trim()}"</strong>.</p>
-                <a href="https://google.com{queryOnline}" target="_blank" rel="noopener noreferrer"
+                <a href="${urlOnline}" target="_blank" rel="noopener noreferrer"
                    style="display:inline-block; padding:10px 16px; border-radius:8px; background:#0984E3; color:white; font-weight:bold; text-decoration:none;">
                    🌐 Pesquisar Receita Fit Barata com "${input.value.trim()}"
                 </a>
@@ -950,8 +876,8 @@ window.filtrarReceitasPorIngrediente = () => {
 window.buscarReceitasOnlinePorTexto = () => {
     const input = document.getElementById("inputBuscaIngredientes");
     const termo = (input && input.value.trim()) ? input.value.trim() : "dieta barata para emagrecer";
-    const queryOnline = encodeURIComponent(`receita fit economica simples ${termo}`);
-    window.open(`https://google.com{queryOnline}`, "_blank", "noopener,noreferrer");
+    const urlOnline = GOOGLE_SEARCH_BASE + encodeURIComponent(`receita fit economica simples ${termo}`);
+    window.open(urlOnline, "_blank", "noopener,noreferrer");
 };
 
 window.limparBuscaIngredientes = () => {
@@ -980,130 +906,32 @@ window.renderizarPlanoDietaSemana = () => {
     cont.innerHTML = plano.map(({ turno, item }) => criarHtmlCardRefeicao(turno, item)).join("");
 };
 
-function inicializarSeletorSemanasDieta() {
-    const sel = document.getElementById("selectSemanaDieta");
-    if (!sel) return;
-    if (sel.options.length === 0) {
-        for (let s = 1; s <= 11; s++) {
-            const dIni = (s - 1) * 7 + 1;
-            const dFim = Math.min(75, s * 7);
-            const opt = document.createElement("option");
-            opt.value = String(s);
-            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
-            sel.appendChild(opt);
-        }
-        irParaSemanaAtualDieta();
-    } else {
-        renderizarPlanoDietaSemana();
-    }
+function escaparHTML(str) {
+    return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
 }
 
-window.irParaSemanaAtualDieta = () => {
-    const sel = document.getElementById("selectSemanaDieta");
-    if (!sel) return;
-    const diaHoje = obterDiaAtualReal();
-    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
-    sel.value = String(semAtual);
-    renderizarPlanoDietaSemana();
-};
-
-window.renderizarPlanoDietaSemana = () => {
-    const sel = document.getElementById("selectSemanaDieta");
-    const cont = document.getElementById("containerCardapioSemana");
-    if (!sel || !cont) return;
-
-    const semana = parseInt(sel.value || "1", 10);
-    const idx = semana - 1;
-
-    const plano = [
-        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
-        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
-        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
-        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
-    ];
-
-    cont.innerHTML = plano.map(({ turno, item }) => {
-        const urlReceita = `https://google.com{encodeURIComponent(item.busca)}`;
-        return `
-            <div class="card-refeicao">
-                <img src="${item.img}" alt="${item.nome}" loading="lazy">
-                <div class="card-refeicao-body">
-                    <span class="badge-refeicao">${turno}</span>
-                    <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
-                    <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
-                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
-                    <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
-                    <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
-                       style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
-                       🔍 Ver Receitas Online
-                    </a>
-                </div>
-            </div>
-        `;
-    }).join("");
-};
-
-function inicializarSeletorSemanasDieta() {
-    const sel = document.getElementById("selectSemanaDieta");
-    if (!sel) return;
-    if (sel.options.length === 0) {
-        for (let s = 1; s <= 11; s++) {
-            const dIni = (s - 1) * 7 + 1;
-            const dFim = Math.min(75, s * 7);
-            const opt = document.createElement("option");
-            opt.value = String(s);
-            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
-            sel.appendChild(opt);
-        }
-        irParaSemanaAtualDieta();
-    } else {
-        renderizarPlanoDietaSemana();
-    }
+function mostrarAviso(texto, sucesso = false) {
+    const el = document.getElementById("msgAuth");
+    if (!el) return;
+    el.className = sucesso ? "msg-sucesso" : "msg-erro";
+    el.innerText = texto;
+    el.classList.remove("hidden");
 }
 
-window.irParaSemanaAtualDieta = () => {
-    const sel = document.getElementById("selectSemanaDieta");
-    if (!sel) return;
-    const diaHoje = obterDiaAtualReal();
-    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
-    sel.value = String(semAtual);
-    renderizarPlanoDietaSemana();
-};
+window.alternarAba = (aba) => {
+    const msgEl = document.getElementById("msgAuth");
+    if (msgEl) msgEl.classList.add("hidden");
 
-window.renderizarPlanoDietaSemana = () => {
-    const sel = document.getElementById("selectSemanaDieta");
-    const cont = document.getElementById("containerCardapioSemana");
-    if (!sel || !cont) return;
+    document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
+    document.getElementById("formRecuperar").classList.toggle("hidden", aba !== "recuperar");
+    document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
 
-    const semana = parseInt(sel.value || "1", 10);
-    const idx = semana - 1;
-
-    const plano = [
-        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
-        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
-        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
-        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
-    ];
-
-    cont.innerHTML = plano.map(({ turno, item }) => {
-        const urlReceita = `https://google.com{encodeURIComponent(item.busca)}`;
-        return `
-            <div class="card-refeicao">
-                <img src="${item.img}" alt="${item.nome}" loading="lazy">
-                <div class="card-refeicao-body">
-                    <span class="badge-refeicao">${turno}</span>
-                    <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
-                    <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
-                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
-                    <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
-                    <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
-                       style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
-                       🔍 Ver Receitas Online
-                    </a>
-                </div>
-            </div>
-        `;
-    }).join("");
+    document.getElementById("tabEntrar").classList.toggle("active", aba === "login" || aba === "recuperar");
+    document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
 };
 
 function obterAvatarUsuario(uid, nomeFallback) {
@@ -1218,7 +1046,6 @@ function comprimirImagemBase64(file) {
         reader.readAsDataURL(file);
     });
 }
-
 document.getElementById("inputFoto").addEventListener("change", async (e) => {
     const file = e.target.files[0];
     if (!file || !fichaAbertaUser) return;
@@ -1322,7 +1149,7 @@ window.sair = () => signOut(auth);
 
 window.excluirMinhaConta = async () => {
     if (!usuarioLogado) return;
-    const confirma = confirm("⚠️ Tem certeza que deseja excluir sua conta e apagar seus registros?\n\nSe você já pagou os R$ 50,00, avise o administrador para receber seu reembolso integral.");
+    const confirma = confirm("⚠️ Tem certeza que deseja excluir sua conta e apagar seus registros?\n\nSe você já pagou os R\$ 50,00, avise o administrador para receber seu reembolso integral.");
     if (!confirma) return;
 
     try {
@@ -1379,6 +1206,7 @@ function calcularDataDia(numeroDia) {
     const mm = String(dt.getMonth() + 1).padStart(2, "0");
     return `${dd}/${mm}/${dt.getFullYear()} (${diasSem[dt.getDay()]})`;
 }
+
 async function carregarPainel() {
     const configRef = doc(db, "config", "geral");
     const configSnap = await getDoc(configRef);
@@ -1704,7 +1532,6 @@ function iniciarEscutaAoVivo() {
     });
 }
 
-// CURTIR / DESCURTIR FOTO DO DIA (COM CONTADOR + MINIATURA DE PERFIL)
 window.alternarLikeFoto = async (uidDono, diaNum) => {
     if (!usuarioLogado || !perfilLogado) return;
     const alvo = todosUsuarios.find((u) => u.uid === uidDono);
@@ -1731,7 +1558,6 @@ window.alternarLikeFoto = async (uidDono, diaNum) => {
     });
 };
 
-// 1. COMENTÁRIOS PÚBLICOS DA FOTO / DIA (TODOS VEEM)
 window.enviarComentarioDia = async () => {
     if (!usuarioLogado || !perfilLogado || !fichaAbertaUser) return;
     const input = document.getElementById("inputComentarioDia");
@@ -1796,7 +1622,6 @@ function renderizarComentariosDia() {
     feed.scrollTop = feed.scrollHeight;
 }
 
-// 2. MENSAGENS PRIVADAS NO PERFIL (EXCLUSIVO ENTRE REMETENTE E DONO DO PERFIL)
 window.enviarMensagemPrivada = async () => {
     if (!usuarioLogado || !perfilLogado || !fichaAbertaUser) return;
     const input = document.getElementById("inputMensagemPrivada");
@@ -1866,7 +1691,6 @@ function renderizarMensagensPrivadas() {
     feed.scrollTop = feed.scrollHeight;
 }
 
-// FUNÇÕES DO PIX (ADMIN E PARTICIPANTE)
 window.abrirModalConfigPix = () => {
     if (!perfilLogado || !perfilLogado.isAdmin) return;
     document.getElementById("inputPixChave").value = configCampanha.pixChave || "";
@@ -1889,14 +1713,14 @@ window.salvarConfigPix = async () => {
 
     document.getElementById("modalConfigPix").classList.add("hidden");
     alert(pixChave
-        ? "✅ Chave Pix ativada! O botão de QR Code R$ 50,00 já está visível para os participantes que ainda não pagaram."
+        ? "✅ Chave Pix ativada! O botão de QR Code R\$ 50,00 já está visível para os participantes que ainda não pagaram."
         : "🔒 Chave Pix removida! O botão de pagamento voltou a ficar oculto.");
 };
 
 window.abrirModalPixParticipante = () => {
     if (!configCampanha.pixChave) return;
     if (perfilLogado && perfilLogado.pago) {
-        alert("✅ Sua cota de R$ 50,00 já foi paga e confirmada!");
+        alert("✅ Sua cota de R\$ 50,00 já foi paga e confirmada!");
         return;
     }
     const payload = gerarPayloadPix(configCampanha.pixChave, configCampanha.pixNome, configCampanha.pixCidade, VALOR_COTA);
@@ -1914,7 +1738,6 @@ window.copiarCodigoPix = async () => {
     document.getElementById("msgCopiadoPix").innerText = "✅ Código Pix copiado! Abra o app do seu banco e cole na opção Pix Copia e Cola.";
 };
 
-// TRAVA ANTIFRAUDE DE MODALIDADE
 window.alterarObjetivoUsuario = async () => {
     if (!fichaAbertaUser) return;
     const diaHoje = obterDiaAtualReal();
@@ -2223,7 +2046,6 @@ window.abrirFicha = (uid) => {
         }
     }
 
-    // PAINEL PRIVADO DE SAÚDE, PESO INICIAL (COM TRAVA PÓS-DIA 1), PESO IDEAL, META E IMC
     const boxSaude = document.getElementById("boxSaudePrivada");
     if (boxSaude) {
         boxSaude.classList.toggle("hidden", !ehDono);
@@ -2237,7 +2059,6 @@ window.abrirFicha = (uid) => {
             altEl.value = fichaAbertaUser.altura || "";
             metaEl.value = fichaAbertaUser.pesoMeta || "";
 
-            // Trava o Peso Inicial após o Dia 1 se já estiver preenchido
             const pesoIniTravado = (!antesDoInicio && extrairNumeroPeso(pesoIniAtual) !== null);
             pIniEl.disabled = pesoIniTravado;
             pIniEl.style.background = pesoIniTravado ? "#ECEFF1" : "white";
@@ -2348,7 +2169,6 @@ window.abrirFicha = (uid) => {
                 const estaAntesInicio = (configCampanha.status === "aguardando" || diaAgora < 1);
                 const jaTinhaPesoIni = extrairNumeroPeso(fichaAbertaUser.pesoInicial) !== null || fichaAbertaUser.primeiroPeso !== null;
 
-                // Garante que após o Dia 1 o peso inicial já cadastrado nunca seja sobrescrito
                 const novoPesoIni = (!estaAntesInicio && jaTinhaPesoIni)
                     ? (fichaAbertaUser.pesoInicial || fichaAbertaUser.primeiroPeso.toFixed(1))
                     : pIniEl.value.trim();
@@ -2466,11 +2286,10 @@ function renderizarDia() {
     const lista = document.getElementById("listaChecks");
     lista.innerHTML = "";
     METAS_TEXTO.forEach((texto, idx) => {
-        const exigeFoto = (idx === 1 || idx === 4);
         const marcado = exigeFoto ? (Boolean(info.checks[idx]) && temFotoHoje) : Boolean(info.checks[idx]);
         const btn = document.createElement("button");
-        btn.className = `btn-check ${marcado ? "check-ok" : "check-no"}`;
-        btn.innerText = `${marcado ? "✔" : "✖"} ${texto}`;
+        btn.className = "btn-check " + (marcado ? "check-ok" : "check-no");
+        btn.innerText = (marcado ? "✔ " : "✖ ") + texto;
         btn.disabled = !podeEditarHoje;
         if (podeEditarHoje) {
             btn.onclick = () => {
@@ -2503,26 +2322,22 @@ function renderizarDia() {
 
         const miniAvatarsHtml = curtidas.map((c) => {
             const srcMini = obterAvatarUsuario(c.uid, c.nome);
-            return `<img src="${srcMini}" class="mini-avatar-like" title="${escaparHTML(c.nome)}" alt="${escaparHTML(c.nome)}">`;
+            return '<img src="' + srcMini + '" class="mini-avatar-like" title="' + escaparHTML(c.nome) + '" alt="' + escaparHTML(c.nome) + '">';
         }).join("");
 
         const linhaLikesHtml = curtidas.length > 0
-            ? `<div class="quem-curtiu-row">
-                   <div class="avatars-curtidas">${miniAvatarsHtml}</div>
-                   <span class="lista-quem-curtiu">Curtido por ${nomesCurtiram}</span>
-               </div>`
-            : `<div class="lista-quem-curtiu">Seja o primeiro a curtir esta foto</div>`;
+            ? '<div class="quem-curtiu-row"><div class="avatars-curtidas">' + miniAvatarsHtml + '</div><span class="lista-quem-curtiu">Curtido por ' + nomesCurtiram + '</span></div>'
+            : '<div class="lista-quem-curtiu">Seja o primeiro a curtir esta foto</div>';
 
-        boxFoto.innerHTML = `
-            <p style="margin:8px 0 4px;"><strong>Foto registrada no Dia ${diaSelecionado}:</strong></p>
-            <img class="foto-preview" src="${info.foto}" alt="Foto do dia">
-            <div class="area-like-foto">
-                <button type="button" class="btn-like-foto ${jaCurti ? "curtido" : ""}" onclick="alternarLikeFoto('${fichaAbertaUser.uid}', ${diaSelecionado})">
-                    ${jaCurti ? "❤️" : "🤍"} <span>${curtidas.length}</span>
-                </button>
-                ${linhaLikesHtml}
-            </div>
-        `;
+        boxFoto.innerHTML =
+            '<p style="margin:8px 0 4px;"><strong>Foto registrada no Dia ' + diaSelecionado + ':</strong></p>' +
+            '<img class="foto-preview" src="' + info.foto + '" alt="Foto do dia">' +
+            '<div class="area-like-foto">' +
+                '<button type="button" class="btn-like-foto ' + (jaCurti ? 'curtido' : '') + '" onclick="alternarLikeFoto(\'' + fichaAbertaUser.uid + '\', ' + diaSelecionado + ')">' +
+                    (jaCurti ? '❤️' : '🤍') + ' <span>' + curtidas.length + '</span>' +
+                '</button>' +
+                linhaLikesHtml +
+            '</div>';
     } else {
         boxFoto.innerHTML = "";
     }
@@ -2566,11 +2381,11 @@ window.salvarDia = async () => {
         const faltam = METAS_TEXTO.filter((_, i) => !info.checks[i]).map(t => t.split(" — ")[0]);
         info.nota = feitas === 5
             ? "✅ Dia 100% concluído (5/5 metas)!"
-            : `📋 ${feitas}/5 metas concluídas (Faltou: ${faltam.join(", ")})`;
+            : "📋 " + feitas + "/5 metas concluídas (Faltou: " + faltam.join(", ") + ")";
     }
 
     await updateDoc(doc(db, "usuarios", usuarioLogado.uid), {
-        [`dias.${diaSelecionado}`]: info
+        ["dias." + diaSelecionado]: info
     });
 
     renderizarGaleriaComparativa();
@@ -2578,7 +2393,7 @@ window.salvarDia = async () => {
     renderizarMapa();
     btn.innerText = "💾 Salvar Progresso do Dia";
     btn.disabled = false;
-    alert(`✅ Progresso do Dia ${diaSelecionado} salvo online!`);
+    alert("✅ Progresso do Dia " + diaSelecionado + " salvo online!");
 };
 </script>
 </body>

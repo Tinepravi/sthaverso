@@ -1,280 +1,383 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>🌟 Desafio 75 Dias - Ranking & Bolão</title>
-<link rel="apple-touch-icon" href="favicon.png">
-<meta name="apple-mobile-web-app-title" content="Desafio 75">
-<meta name="theme-color" content="#FF6B6B">
-<link rel="icon" type="image/png" href="favicon.png">
-<style>
-    :root {
-        --fundo: #FFF9E6;
-        --topo: #FF6B6B;
-        --verde: #2ECC71;
-        --vermelho: #FF4757;
-        --amarelo: #FFE66D;
-        --azul: #4ECDC4;
-        --texto: #2F3542;
-    }
-    * { box-sizing: border-box; }
-    body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--fundo); margin: 0; color: var(--texto); }
-    .hidden { display: none !important; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 75 Dias — Bolão & Ranking Oficial</title>
+    <style>
+        :root {
+            --primaria: #FF6B6B;
+            --secundaria: #4ECDC4;
+            --verde: #2ED573;
+            --vermelho: #FF4757;
+            --ouro: #FFA502;
+            --fundo: #F4F6F9;
+            --topo: #2F3542;
+            --texto: #2F3542;
+        }
+        * { box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: var(--fundo); color: var(--texto); margin: 0; padding: 0; }
+        .hidden { display: none !important; }
 
-    /* Tela de Login */
-    .login-wrapper { display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 15px; }
-    .login-box { background: #FFF; padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 420px; border-top: 8px solid var(--topo); }
-    .login-box h1 { text-align: center; color: var(--topo); margin: 0 0 5px; }
-    .tabs { display: flex; margin: 20px 0; border-bottom: 2px solid #F1F2F6; }
-    .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; color: #747D8C; user-select: none; }
-    .tab.active { color: var(--topo); border-bottom: 3px solid var(--topo); }
-    input, textarea, select { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #DFE4EA; border-radius: 8px; font-size: 14px; font-family: inherit; background: white; }
-    .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
-    .btn-primary:hover { filter: brightness(0.95); }
-    .msg-erro { background: var(--vermelho); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
-    .msg-sucesso { background: var(--verde); color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 15px; font-weight: bold; font-size: 13px; }
-    .link-esqueci { display: block; text-align: right; font-size: 13px; color: #0984E3; text-decoration: none; margin: -6px 0 14px; cursor: pointer; font-weight: 600; }
-    .link-esqueci:hover { text-decoration: underline; }
+        /* TELA DE LOGIN / CADASTRO */
+        .auth-wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; background: linear-gradient(135deg, #2F3542, #1E272E); }
+        .auth-card { background: white; width: 100%; max-width: 440px; border-radius: 18px; padding: 28px; box-shadow: 0 12px 35px rgba(0,0,0,0.35); }
+        .auth-tabs { display: flex; gap: 10px; margin-bottom: 18px; }
+        .auth-tab { flex: 1; padding: 10px; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; background: #EAECEF; color: #57606F; }
+        .auth-tab.active { background: var(--primaria); color: white; }
+        input[type="text"], input[type="email"], input[type="password"], input[type="file"], input[type="date"], textarea, select {
+            width: 100%; padding: 11px; margin: 6px 0 12px; border: 1px solid #DFE4EA; border-radius: 10px; font-size: 14px; font-family: inherit;
+        }
+        .btn-primary { width: 100%; padding: 12px; background: var(--verde); color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: bold; cursor: pointer; }
+        .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+        .msg-erro { background: #FFEAA7; color: #D63031; padding: 10px; border-radius: 8px; font-size: 13px; margin-bottom: 10px; font-weight: bold; }
+        .msg-sucesso { background: #D4EDDA; color: #155724; padding: 10px; border-radius: 8px; font-size: 13px; margin-bottom: 10px; font-weight: bold; }
 
-    /* Header & Painel */
-    header { background: var(--topo); color: white; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    header h1 { margin: 0; font-size: 20px; }
-    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn-header { border: none; padding: 8px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 13px; }
+        /* CABEÇALHO */
+        header { background: var(--topo); color: white; padding: 18px 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        header h1 { margin: 0; font-size: 22px; }
+        .btn-sair { background: #57606F; color: white; border: none; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+        .btn-excluir-conta { background: transparent; color: #FF6B81; border: 1px solid #FF6B81; padding: 7px 12px; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px; }
+        .btn-excluir-conta:hover { background: #FF4757; color: white; }
 
-    .painel-topo { max-width: 1100px; margin: 20px auto; padding: 0 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 15px; }
-    .card-info { background: white; padding: 18px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-left: 6px solid var(--azul); }
-    .card-bolao { border-left-color: var(--verde); background: linear-gradient(135deg, #ffffff 0%, #eafff2 100%); }
-    .valor-bolao { font-size: 28px; font-weight: 900; color: #27AE60; margin: 5px 0; }
-    .regra-saude { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #B8E994; font-size: 12px; color: #218C74; font-weight: 600; line-height: 1.45; }
+        .container { max-width: 1080px; margin: 22px auto; padding: 0 15px 40px; }
 
-    /* Painel Exclusivo Admin de Campanha */
-    .painel-admin-box { max-width: 1100px; margin: 0 auto 15px; padding: 0 15px; }
-    .admin-card { background: #2F3542; color: white; padding: 16px 20px; border-radius: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .admin-btns { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn-admin-acao { border: none; padding: 9px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 13px; }
+        /* PAINEL DO BOLÃO E CALENDÁRIO */
+        .painel-bolao {
+            background: linear-gradient(135deg, #1E272E, #2F3542); color: white;
+            border-radius: 16px; padding: 20px; margin-bottom: 18px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        }
+        .card-info { background: rgba(255,255,255,0.08); padding: 15px; border-radius: 12px; }
+        .valor-premio { font-size: 26px; font-weight: 900; color: var(--verde); margin: 4px 0; }
+        .btn-pix-participante {
+            margin-top: 10px; width: 100%; padding: 10px; border: none; border-radius: 10px;
+            background: var(--verde); color: white; font-weight: bold; font-size: 13px; cursor: pointer;
+            box-shadow: 0 4px 10px rgba(46, 213, 115, 0.3);
+        }
+        .btn-pix-participante:disabled { opacity: 0.55; cursor: not-allowed; box-shadow: none; }
+        .aviso-ja-pago-card {
+            margin-top: 10px; background: rgba(46, 213, 115, 0.2); border: 1px solid #2ED573;
+            color: #7BED9F; padding: 8px 10px; border-radius: 10px; font-size: 12px; font-weight: bold; text-align: center;
+        }
+        .pix-card {
+            background: #F8F9FA; border: 2px dashed #2ED573; border-radius: 14px;
+            padding: 16px; text-align: center; margin-top: 10px;
+        }
+        .pix-qr-img { width: 210px; height: 210px; border-radius: 12px; border: 4px solid white; box-shadow: 0 4px 14px rgba(0,0,0,0.12); margin: 8px auto; display: block; object-fit: contain; background: white; }
+        .pix-copia-box {
+            background: white; border: 1px solid #DFE4EA; border-radius: 8px; padding: 8px;
+            font-family: monospace; font-size: 11px; word-break: break-all; color: #2F3542;
+            max-height: 72px; overflow-y: auto; margin: 8px 0; text-align: left;
+        }
 
-    /* Fichas / Ranking */
-    .container { max-width: 1100px; margin: 10px auto 40px; padding: 0 15px; }
-    .ficha-integrante { background: white; border-radius: 16px; padding: 16px; margin-bottom: 14px; display: flex; align-items: center; gap: 18px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); cursor: pointer; transition: transform 0.15s; border: 2px solid transparent; flex-wrap: wrap; }
-    .ficha-integrante:hover { transform: translateY(-2px); border-color: var(--azul); }
-    .posicao { font-size: 24px; font-weight: 900; width: 42px; text-align: center; color: var(--topo); }
-    .foto-box img { width: 82px; height: 82px; border-radius: 14px; object-fit: cover; border: 3px solid var(--amarelo); background: #EEE; display: block; }
-    .dados-ficha { flex: 1; min-width: 220px; }
-    .dados-ficha h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .badge-pago { font-size: 12px; padding: 3px 9px; border-radius: 20px; color: white; font-weight: bold; }
-    .pago-sim { background: var(--verde); }
-    .pago-nao { background: var(--vermelho); }
-    .badge-obj { font-size: 11px; padding: 3px 8px; border-radius: 20px; background: #F1F2F6; color: #2F3542; font-weight: bold; }
-    .barra-bg { background: #F1F2F6; height: 14px; border-radius: 10px; overflow: hidden; margin-top: 8px; }
-    .barra-fill { background: var(--verde); height: 100%; transition: width 0.3s; }
+        /* BARRA ADMIN */
+        .barra-admin {
+            background: #FFF9E6; border: 2px solid var(--ouro); border-radius: 14px;
+            padding: 14px 18px; margin-bottom: 18px; display: flex; justify-content: space-between;
+            align-items: center; flex-wrap: wrap; gap: 10px;
+        }
+        .btn-admin-acao {
+            border: none; padding: 9px 14px; border-radius: 9px; font-weight: bold; cursor: pointer; font-size: 13px; color: white;
+        }
 
-    .caixa-nota-final { background: #FFF9E6; border: 2px solid var(--amarelo); border-radius: 12px; padding: 10px 14px; text-align: center; min-width: 140px; }
-    .nota-valor { font-size: 24px; font-weight: 900; color: var(--topo); line-height: 1.1; }
-    .nota-detalhe { font-size: 11px; color: #57606F; margin-top: 4px; line-height: 1.3; }
+        /* REGRAS DO DESAFIO */
+        .box-regras {
+            background: white; border-left: 5px solid var(--secundaria); border-radius: 12px;
+            padding: 16px 20px; margin-bottom: 22px; box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        .regras-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 10px; }
+        .regra-item { background: #F8F9FA; padding: 10px; border-radius: 8px; font-size: 13px; border: 1px solid #EAECEF; }
 
-    /* Modal Geral */
-    .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 1000; overflow-y: auto; padding: 15px; }
-    .modal-content { background: var(--fundo); max-width: 980px; margin: 15px auto; border-radius: 18px; padding: 22px; position: relative; box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
-    .fechar-modal { position: absolute; right: 20px; top: 15px; font-size: 28px; font-weight: bold; cursor: pointer; color: var(--vermelho); }
-    .grid-layout { display: grid; grid-template-columns: 300px 1fr; gap: 20px; margin-top: 15px; }
-    @media (max-width: 780px) { .grid-layout { grid-template-columns: 1fr; } }
+        /* FICHAS DO RANKING */
+        .ficha-integrante {
+            background: white; border-radius: 14px; padding: 16px 20px; margin-bottom: 14px;
+            display: flex; align-items: center; gap: 18px; box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            cursor: pointer; transition: 0.2s; border: 2px solid transparent;
+        }
+        .ficha-integrante:hover { transform: translateY(-2px); border-color: var(--secundaria); }
+        .posicao { font-size: 24px; font-weight: 900; width: 42px; text-align: center; color: var(--ouro); }
+        .foto-box img { width: 68px; height: 68px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primaria); background: #EEE; }
+        .dados-ficha { flex: 1; }
+        .dados-ficha h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .badge-pago { font-size: 11px; padding: 3px 9px; border-radius: 20px; font-weight: bold; }
+        .pago-sim { background: #D4EDDA; color: #155724; }
+        .pago-nao { background: #FFEAA7; color: #B7791F; }
+        .badge-obj { font-size: 11px; padding: 3px 9px; border-radius: 20px; font-weight: bold; background: #E3F2FD; color: #0984E3; }
 
-    .mapa-75 { background: white; padding: 14px; border-radius: 12px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; align-content: start; }
-    .btn-dia { padding: 8px 0; border: none; border-radius: 6px; font-weight: bold; color: white; cursor: pointer; font-size: 12px; position: relative; }
-    .dia-verde { background: var(--verde); }
-    .dia-vermelho { background: var(--vermelho); }
-    .dia-futuro { background: #CED6E0; color: #57606F; }
-    .dia-hoje { box-shadow: 0 0 0 2px #0984E3; }
-    .dia-selecionado { outline: 3px solid #2F3542; background: var(--amarelo) !important; color: #2F3542 !important; }
+        .caixa-nota-final {
+            text-align: right; min-width: 125px; background: #F8F9FA; padding: 10px 14px;
+            border-radius: 12px; border: 1px solid #EAECEF;
+        }
+        .nota-valor { font-size: 24px; font-weight: 900; color: var(--primaria); line-height: 1.1; }
+        .nota-detalhe { font-size: 11px; color: #57606F; margin-top: 4px; line-height: 1.3; }
 
-    .painel-dia { background: white; padding: 20px; border-radius: 12px; }
-    .aviso-bloqueio { background: #FFF3CD; color: #856404; border: 1px solid #FFEEBA; padding: 10px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; margin-bottom: 12px; }
-    .btn-check { width: 100%; text-align: left; padding: 12px 14px; margin-bottom: 8px; border: none; border-radius: 10px; color: white; font-weight: bold; font-size: 14px; cursor: pointer; }
-    .btn-check:disabled { opacity: 0.85; cursor: not-allowed; }
-    .check-ok { background: var(--verde); }
-    .check-no { background: var(--vermelho); }
-    .btn-salvar { background: var(--azul); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: bold; font-size: 15px; cursor: pointer; width: 100%; margin-top: 8px; }
-    .foto-preview { max-width: 100%; max-height: 240px; border-radius: 10px; margin-top: 10px; border: 2px solid #EEE; }
+        .barra-bg { background: #EAECEF; border-radius: 10px; height: 11px; width: 100%; overflow: hidden; margin-top: 8px; }
+        .barra-fill { background: linear-gradient(90deg, var(--secundaria), var(--verde)); height: 100%; transition: width 0.4s; }
 
-    /* Galeria 3 Etapas */
-    .box-comparativo { background: white; padding: 16px; border-radius: 14px; margin-top: 18px; border-top: 5px solid var(--azul); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
-    .box-comparativo h3 { margin: 0 0 12px; font-size: 16px; color: var(--texto); display: flex; align-items: center; gap: 6px; }
-    .grid-antes-depois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    @media (max-width: 720px) { .grid-antes-depois { grid-template-columns: 1fr; } }
-    .card-foto-comp { background: #F8F9FA; border-radius: 12px; padding: 10px; text-align: center; border: 1px solid #E9ECEF; }
-    .tag-comp { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: bold; color: white; margin-bottom: 8px; }
-    .tag-antes { background: #747D8C; }
-    .tag-meio { background: #F39C12; }
-    .tag-depois { background: var(--verde); }
-    .card-foto-comp img { width: 100%; height: 220px; object-fit: cover; border-radius: 8px; display: block; background: #EAEAEA; }
-    .sem-foto-placeholder { width: 100%; height: 220px; border-radius: 8px; background: #F1F2F6; display: flex; align-items: center; justify-content: center; color: #747D8C; font-size: 12px; padding: 15px; border: 2px dashed #CED6E0; }
-    .legenda-comp { font-size: 12px; color: #57606F; margin-top: 8px; line-height: 1.4; }
+        /* CONVERSA CONTÍNUA DO GRUPO & COMENTÁRIOS */
+        .box-chat-grupo {
+            background: white; border-radius: 16px; padding: 18px 20px; margin-top: 24px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.06); border: 1px solid #EAECEF;
+        }
+        .feed-continuo {
+            max-height: 310px; overflow-y: auto; padding: 10px 12px; background: #F8F9FA;
+            border-radius: 12px; border: 1px solid #EAECEF; display: flex; flex-direction: column; gap: 8px;
+        }
+        .separador-dia-chat {
+            text-align: center; margin: 6px 0; position: relative;
+        }
+        .separador-dia-chat span {
+            background: #DFE4EA; color: #57606F; font-size: 11px; font-weight: bold;
+            padding: 3px 12px; border-radius: 12px; display: inline-block;
+        }
+        .msg-continuo-item {
+            background: white; padding: 8px 12px; border-radius: 10px;
+            border: 1px solid #EAECEF; font-size: 13px; line-height: 1.4;
+        }
+        .msg-continuo-item.minha-msg {
+            background: #EBF5FF; border-color: #CCE5FF;
+        }
+        .msg-continuo-topo {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 11px; margin-bottom: 3px; gap: 8px;
+        }
+        .form-envio-chat {
+            display: flex; gap: 8px; margin-top: 10px;
+        }
+        .form-envio-chat input {
+            margin: 0; flex: 1;
+        }
+        .btn-enviar-chat {
+            background: var(--topo); color: white; border: none; border-radius: 10px;
+            padding: 0 18px; font-weight: bold; cursor: pointer; font-size: 13px;
+        }
+        .btn-enviar-chat:hover { background: var(--primaria); }
 
-    /* Cards de Regras */
-    .regra-bloco { background: white; padding: 16px; border-radius: 12px; margin-bottom: 12px; border-left: 5px solid var(--topo); box-shadow: 0 3px 10px rgba(0,0,0,0.05); }
-    .regra-bloco h3 { margin: 0 0 8px; font-size: 16px; color: var(--topo); }
-    .regra-bloco ul { margin: 0; padding-left: 18px; line-height: 1.6; font-size: 14px; }
-    .formula-box { background: #F1F2F6; padding: 10px 12px; border-radius: 8px; font-family: monospace; font-size: 13px; margin: 8px 0; color: #2F3542; }
-    .alerta-regra-premio { background: #FFF3CD; border: 1px solid #FFEEBA; color: #856404; padding: 10px 12px; border-radius: 8px; margin-top: 8px; font-size: 13px; line-height: 1.5; }
+        /* CURTIDAS NAS FOTOS + MINIATURA DO PERFIL */
+        .area-like-foto {
+            display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap;
+        }
+        .btn-like-foto {
+            background: #FFF0F3; border: 1px solid #FFCCD5; color: #C9184A;
+            padding: 6px 12px; border-radius: 20px; font-weight: bold; font-size: 12px;
+            cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: 0.15s;
+        }
+        .btn-like-foto.curtido {
+            background: #FF4D6D; color: white; border-color: #FF4D6D;
+        }
+        .quem-curtiu-row {
+            display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+        }
+        .avatars-curtidas {
+            display: inline-flex; align-items: center;
+        }
+        .mini-avatar-like {
+            width: 22px; height: 22px; border-radius: 50%; object-fit: cover;
+            border: 1.5px solid white; margin-left: -6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.22); background: #DFE4EA;
+        }
+        .mini-avatar-like:first-child { margin-left: 0; }
+        .lista-quem-curtiu {
+            font-size: 11px; color: #747D8C; font-style: italic;
+        }
 
-    /* Pix QR Code Box */
-    .pix-card { background: white; padding: 20px; border-radius: 14px; text-align: center; border: 2px solid var(--verde); }
-    .pix-qr-img { width: 220px; height: 220px; margin: 10px auto; display: block; border-radius: 12px; border: 4px solid #F1F2F6; background: white; }
-    .pix-copia-box { background: #F1F2F6; padding: 10px; border-radius: 8px; font-family: monospace; font-size: 11px; word-break: break-all; margin: 10px 0; color: #2F3542; max-height: 75px; overflow-y: auto; }
-</style>
+        /* MODAL */
+        .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.75); display: flex; justify-content: center; align-items: center; z-index: 1000; padding: 12px; }
+        .modal-content { background: #F4F6F9; border-radius: 18px; width: 100%; max-width: 980px; max-height: 92vh; overflow-y: auto; padding: 24px; position: relative; }
+        .fechar-modal { position: absolute; top: 15px; right: 20px; font-size: 30px; cursor: pointer; font-weight: bold; color: #57606F; }
+
+        /* GALERIA COMPARATIVA INÍCIO / MEIO / FINAL */
+        .box-comparativo {
+            background: white; border-radius: 14px; padding: 16px; margin-top: 12px;
+            border: 1px solid #EAECEF; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .box-comparativo h3 { margin: 0 0 12px; font-size: 16px; color: var(--topo); }
+        .grid-antes-depois { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+        .card-foto-comp {
+            background: #F8F9FA; border-radius: 12px; padding: 12px; text-align: center;
+            border: 1px solid #DFE4EA;
+        }
+        .tag-comp {
+            display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px;
+            font-weight: bold; margin-bottom: 8px;
+        }
+        .tag-antes { background: #E3F2FD; color: #0984E3; }
+        .tag-meio { background: #FFF3CD; color: #D97706; }
+        .tag-depois { background: #D4EDDA; color: #155724; }
+        .card-foto-comp img {
+            width: 100%; max-height: 220px; object-fit: cover; border-radius: 10px;
+            border: 2px solid #DDD; background: #EEE;
+        }
+        .sem-foto-placeholder {
+            height: 170px; display: flex; align-items: center; justify-content: center;
+            background: #EAECEF; border-radius: 10px; color: #747D8C; font-size: 13px; padding: 10px;
+        }
+        .legenda-comp { font-size: 12px; color: #57606F; margin-top: 8px; line-height: 1.4; }
+
+        .grid-layout { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; margin-top: 16px; }
+        @media (max-width: 780px) { .grid-layout { grid-template-columns: 1fr; } }
+
+        .mapa-75 { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; background: white; padding: 14px; border-radius: 12px; }
+        .btn-dia { aspect-ratio: 1; border: none; border-radius: 8px; font-weight: bold; font-size: 13px; cursor: pointer; color: white; transition: 0.15s; }
+        .dia-verde { background: var(--verde); }
+        .dia-vermelho { background: var(--vermelho); }
+        .dia-futuro { background: #BDC3C7; color: #2F3542; }
+        .dia-hoje { box-shadow: 0 0 0 3px #0984E3; }
+        .dia-selecionado { outline: 3px solid var(--topo); transform: scale(1.1); }
+
+        .painel-dia { background: white; padding: 18px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .btn-check { display: flex; align-items: center; gap: 10px; width: 100%; padding: 11px; margin-bottom: 8px; border: 2px solid #EEE; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; text-align: left; }
+        .check-ok { background: #E8F8F5; border-color: var(--verde); color: #1E8449; }
+        .check-no { background: #FDEDEC; border-color: #F5B7B1; color: #922B21; }
+        .btn-check:disabled { opacity: 0.7; cursor: not-allowed; }
+        .btn-salvar { width: 100%; padding: 13px; background: #0984E3; color: white; border: none; border-radius: 10px; font-size: 15px; font-weight: bold; cursor: pointer; }
+        .foto-preview { width: 100%; max-height: 220px; object-fit: cover; border-radius: 10px; margin-top: 8px; border: 2px solid #EEE; }
+        .aviso-bloqueio { background: #FFF3CD; color: #856404; padding: 9px 12px; border-radius: 8px; font-size: 12px; font-weight: bold; margin-bottom: 10px; border: 1px solid #FFEEBA; }
+    </style>
 </head>
 <body>
 
-<!-- TELA DE LOGIN / CADASTRO / RECUPERAÇÃO -->
-<div id="telaLogin" class="login-wrapper">
-    <div class="login-box">
-        <h1>🌟 Desafio 75 Dias</h1>
-        <p style="text-align:center; color:#57606F; margin-top:0;">Foco na Saúde • Bolão R$ 50,00 (Com Reembolso)</p>
-        <div id="msgAuth" class="msg-erro hidden"></div>
+<!-- TELA DE AUTENTICAÇÃO -->
+<div id="telaLogin" class="auth-wrapper">
+    <div class="auth-card">
+        <h2 style="text-align:center; margin-top:0;">🏆 Desafio 75 Dias</h2>
+        <p style="text-align:center; color:#57606F; font-size:14px; margin-bottom:16px;">Acompanhe sua evolução, as fotos e o ranking do bolão em tempo real.</p>
 
-        <div class="tabs">
-            <div id="tabEntrar" class="tab active" onclick="alternarAba('login')">Entrar</div>
-            <div id="tabCriar" class="tab" onclick="alternarAba('cadastro')">Criar Conta</div>
+        <div class="auth-tabs">
+            <button id="tabEntrar" class="auth-tab active" onclick="alternarAba('login')">Entrar</button>
+            <button id="tabCriar" class="auth-tab" onclick="alternarAba('cadastro')">Criar Conta</button>
         </div>
 
+        <div id="msgAuth" class="msg-erro hidden"></div>
+
+        <!-- LOGIN -->
         <form id="formLogin">
-            <label>E-mail</label>
-            <input type="email" id="loginEmail" placeholder="seu@email.com" required>
-            <label>Senha</label>
-            <input type="password" id="loginSenha" placeholder="Sua senha" required>
-            <a class="link-esqueci" onclick="alternarAba('recuperar')">Esqueci minha senha</a>
+            <label>E-mail:</label>
+            <input type="email" id="loginEmail" required placeholder="seu@email.com">
+            <label>Senha:</label>
+            <input type="password" id="loginSenha" required placeholder="••••••••">
+            <div style="text-align:right; margin-top:-6px; margin-bottom:12px;">
+                <a href="#" onclick="alternarAba('recuperar'); return false;" style="font-size:12px; color:#0984E3; text-decoration:none; font-weight:bold;">Esqueci minha senha</a>
+            </div>
             <button type="submit" id="btnEntrar" class="btn-primary">Entrar no Desafio 🚀</button>
         </form>
 
-        <form id="formCadastro" class="hidden">
-            <label>Seu Nome (aparece no Ranking)</label>
-            <input type="text" id="cadNome" placeholder="Ex: Ana Silva" required>
-            <label>E-mail</label>
-            <input type="email" id="cadEmail" placeholder="seu@email.com" required>
-            <label>Senha (mínimo 6 caracteres)</label>
-            <input type="password" id="cadSenha" placeholder="Crie uma senha" minlength="6" required>
-            <label>Seu Objetivo no Desafio</label>
-            <select id="cadObjetivo">
-                <option value="perder" selected>📉 Perder Peso (Padrão)</option>
-                <option value="ganhar">📈 Ganhar Peso (Massa Magra)</option>
-            </select>
-            <label>Foto de Perfil (Opcional)</label>
-            <input type="file" id="cadAvatar" accept="image/*">
-            <button type="submit" id="btnCriarConta" class="btn-primary" style="background:var(--azul);">Participar do Desafio ✨</button>
+        <!-- RECUPERAÇÃO DE SENHA -->
+        <form id="formRecuperar" class="hidden">
+            <p style="font-size:13px; color:#57606F; margin-top:0;">Digite seu e-mail cadastrado abaixo e enviaremos um link para redefinir sua senha:</p>
+            <label>E-mail cadastrado:</label>
+            <input type="email" id="recEmail" required placeholder="seu@email.com">
+            <button type="submit" id="btnRecuperar" class="btn-primary" style="background:#0984E3;">Enviar Link de Recuperação 📩</button>
+            <div style="text-align:center; margin-top:12px;">
+                <a href="#" onclick="alternarAba('login'); return false;" style="font-size:13px; color:#57606F; text-decoration:none; font-weight:bold;">← Voltar para o Login</a>
+            </div>
         </form>
 
-        <form id="formRecuperar" class="hidden">
-            <p style="font-size:13px; color:#57606F; margin-top:0;">Digite o e-mail cadastrado para receber o link de redefinição de senha:</p>
-            <label>E-mail</label>
-            <input type="email" id="recEmail" placeholder="seu@email.com" required>
-            <button type="submit" id="btnRecuperar" class="btn-primary" style="background:#0984E3;">Enviar Link de Recuperação 📩</button>
-            <a class="link-esqueci" style="text-align:center; margin-top:14px;" onclick="alternarAba('login')">⬅ Voltar para o Login</a>
+        <!-- CADASTRO -->
+        <form id="formCadastro" class="hidden">
+            <label>Seu Nome ou Apelido:</label>
+            <input type="text" id="cadNome" required placeholder="Ex: Ana Silva">
+            <label>E-mail (para receber avisos do desafio):</label>
+            <input type="email" id="cadEmail" required placeholder="seu@email.com">
+            <label>Crie uma Senha (mín. 6 dígitos):</label>
+            <input type="password" id="cadSenha" required minlength="6" placeholder="••••••">
+            <label>🎯 Seu Objetivo no Desafio:</label>
+            <select id="cadObjetivo">
+                <option value="perder">📉 Perder Peso (Padrão)</option>
+                <option value="ganhar">📈 Ganhar Peso (Massa Magra)</option>
+            </select>
+            <label>Foto de Perfil (opcional):</label>
+            <input type="file" id="cadAvatar" accept="image/*">
+            <button type="submit" id="btnCriarConta" class="btn-primary">Participar do Desafio ✨</button>
         </form>
     </div>
 </div>
 
-<!-- PAINEL PRINCIPAL (SÓ VISÍVEL LOGADO) -->
+<!-- PAINEL PRINCIPAL DO DESAFIO -->
 <div id="telaApp" class="hidden">
     <header>
         <h1 id="boasVindas">🌟 Desafio 75 Dias</h1>
-        <div class="header-actions">
-            <button class="btn-header" style="background:var(--amarelo); color:var(--texto);" onclick="abrirMinhaFicha()">📋 Minha Ficha</button>
-            <button class="btn-header" style="background:white; color:var(--topo);" onclick="document.getElementById('modalRegras').classList.remove('hidden')">📜 Regras & Pontuação</button>
-            <button class="btn-header" style="background:rgba(0,0,0,0.22); color:white;" onclick="sair()">Sair</button>
-            <button class="btn-header" style="background:#2F3542; color:#FF6B6B;" onclick="excluirMinhaConta()">🗑️ Excluir Conta</button>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+            <button class="btn-primary" style="width:auto; padding:8px 16px;" onclick="abrirMinhaFicha()">📝 Minha Ficha Hoje</button>
+            <button class="btn-excluir-conta" onclick="excluirMinhaConta()">🗑️ Excluir Conta</button>
+            <button class="btn-sair" onclick="sair()">Sair</button>
         </div>
     </header>
 
-    <div class="painel-topo">
-        <div class="card-info card-bolao">
-            <div style="font-weight:bold; color:#57606F;" id="tituloEdicaoBolao">💰 MONTANTE DO BOLÃO (R$ 50,00 / pessoa)</div>
-            <div class="valor-bolao" id="txtMontanteAtual">R$ 0,00</div>
-            <div style="font-size:13px; color:#57606F;" id="txtDetalhesBolao">Carregando...</div>
-            <button id="btnAbrirPixParticipante" class="hidden" onclick="abrirModalPixParticipante()" style="margin-top:10px; background:var(--verde); color:white; border:none; padding:9px 14px; border-radius:8px; font-weight:bold; cursor:pointer; font-size:13px; width:100%;">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
-            <div class="regra-saude">
-                ⚠️ <strong>Regra do Prêmio:</strong> Todos podem participar gratuitamente, mas <strong>somente quem pagar os R$ 50,00 até o último dia (<span id="spanDataLimiteCard">75º dia do desafio</span>)</strong> leva o bolão. Se o 1º lugar não pagar, o prêmio passa para o pagante melhor rankeado!<br>
-                💚 Foco na saúde: se precisar desistir, devolvemos seus R$ 50,00 integralmente.
-            </div>
-        </div>
-
-        <div class="card-info">
-            <div style="font-weight:bold; color:#57606F;">📅 CRONOGRAMA DO DESAFIO</div>
-            <div style="margin: 8px 0; font-size: 15px;" id="txtCronograma">Carregando datas...</div>
-            <div id="txtStatusHoje" style="font-size:13px; font-weight:bold; color:#0984E3;"></div>
-            <div id="boxAdminData" class="hidden" style="display:flex; gap:6px; margin-top:8px; flex-wrap:wrap;">
-                <input type="date" id="inputDataInicio" style="margin:0; padding:6px; flex:1;">
-                <button onclick="salvarDataInicio()" style="background:var(--topo); color:white; border:none; padding:6px 12px; border-radius:8px; cursor:pointer; font-weight:bold;">Definir Data</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- BARRA DE GESTÃO DE CAMPANHA (APENAS ADMIN) -->
-    <div id="barraAdminCampanha" class="painel-admin-box hidden">
-        <div class="admin-card">
-            <div>
-                <strong>⚙️ Gestão de Campanhas (Administrador)</strong>
-                <div style="font-size:12px; color:#CED6E0;" id="subtituloAdminCampanha">Gerencie o ciclo das edições, chave Pix e avisos por e-mail.</div>
-            </div>
-            <div class="admin-btns">
-                <button class="btn-admin-acao" style="background:#9B59B6; color:white;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Oculto</span>)</button>
-                <button class="btn-admin-acao" style="background:#F39C12; color:white;" onclick="colocarEmEspera()">⏸️ Encerrar / Aguardar Próxima</button>
-                <button class="btn-admin-acao" style="background:var(--verde); color:white;" onclick="iniciarNovaEdicao()">🔄 Resetar para Nova Edição</button>
-                <button class="btn-admin-acao" style="background:#0984E3; color:white;" onclick="abrirModalEmail()">📩 Disparar Aviso por E-mail</button>
-            </div>
-        </div>
-    </div>
-
     <div class="container">
-        <h2>🏆 Ranking Oficial (Assiduidade + Evolução de Peso)</h2>
-        <div id="listaRanking">Carregando participantes...</div>
-    </div>
-</div>
-
-<!-- MODAL REGRAS DO DESAFIO & CRITÉRIOS DE VITÓRIA -->
-<div id="modalRegras" class="modal hidden">
-    <div class="modal-content" style="max-width:760px;">
-        <span class="fechar-modal" onclick="document.getElementById('modalRegras').classList.add('hidden')">&times;</span>
-        <h2 style="margin-top:0; color:var(--topo);">📜 Regras do Desafio 75 Dias & Critérios de Vitória</h2>
-
-        <div class="regra-bloco">
-            <h3>1️⃣ As 5 Metas Diárias Obrigatórias (75 Dias seguidos)</h3>
-            <ul>
-                <li><strong>🥗 Dieta:</strong> Seguir o plano alimentar definido — sem dias off, sem álcool e sem trapacear.</li>
-                <li><strong>🏃 Exercício Físico (Comprovado com Foto):</strong> 45 minutos de atividade física diária (pelo menos uma parte ao ar livre). <strong>Exige foto diária anexada</strong> para liberar o check do treino e da foto.</li>
-                <li><strong>💧 Hidratação:</strong> Beber pelo menos 1,5 litro de água por dia.</li>
-                <li><strong>📖 Leitura:</strong> Ler 10 páginas de um livro todos os dias.</li>
-                <li><strong>📸 Foto Diária & Pesagem:</strong> Postar 1 foto por dia para comprovar o treino/progresso e registrar seu peso no início (Dias 1 a 5) e no fim (Dias 71 a 75).</li>
-            </ul>
-        </div>
-
-        <div class="regra-bloco" style="border-left-color: var(--verde);">
-            <h3>2️⃣ Pontuação & Regras Antifraude (Foto, Modalidade e Pesagem)</h3>
-            <p style="font-size:14px; margin:4px 0 8px;">Cada participante escolhe seu objetivo (<strong>📉 Perder Peso</strong> como padrão ou <strong>📈 Ganhar Peso</strong>). A Nota Final soma <strong>Assiduidade</strong> + <strong>Variação de Peso Conquistada</strong>:</p>
-            <ul>
-                <li><strong>📸 Trava de Foto Diária (Comprovação de Treino):</strong> Os botões de <strong>Exercício</strong> e <strong>Foto</strong> só podem ser marcados como concluídos após anexar a foto do dia, garantindo transparência no histórico diário.</li>
-                <li><strong>🔒 Trava da Modalidade:</strong> Você pode alterar seu objetivo livremente <strong>antes do início do desafio</strong>. A partir do <strong>Dia 1</strong>, a modalidade fica bloqueada na ficha do participante (evitando trocas de última hora) e só pode ser alterada pela <strong>Administração</strong> em caso de erro legítimo.</li>
-                <li><strong>⚖️ Pesagem Obrigatória (Início e Fim) & Auditoria Visual:</strong> No dia a dia o peso é opcional, mas registrar um peso válido no <strong>Início (Dias 1 a 5)</strong> e no <strong>Fim (Dias 71 a 75)</strong> é obrigatório. Quem omitir o peso inicial ou final sofre <strong>penalidade de -50% na Nota de Assiduidade</strong> e zera os pontos de peso.</li>
-                <li><strong>Nota de Assiduidade (0 a 10 pontos):</strong> Cada <strong>10%</strong> de dias 100% completos (5 de 5 metas) vale <strong>1 ponto inteiro</strong> (sem fração). Ex.: 100% = 10 pts | 85% = 8 pts | 50% = 5 pts.</li>
-                <li><strong>Nota de Evolução de Peso (0 ou mais pontos):</strong> O sistema compara seu <strong>primeiro peso</strong> com o seu <strong>último peso registrado</strong> conforme o seu objetivo e multiplica pela sua assiduidade:
-                    <div class="formula-box">Pontos de Peso = Quilos Conquistados (Perdidos ou Ganhos) × (Dias Completos ÷ 75)</div>
-                    <em>* Se o resultado for contrário ao objetivo escolhido, a nota de peso fica em <strong>0,00</strong> (nunca negativa!), preservando seus pontos de assiduidade.</em>
-                </li>
-            </ul>
-        </div>
-
-        <div class="regra-bloco" style="border-left-color: #0984E3;">
-            <h3>3️⃣ Critérios de Desempate & Regra Obrigatória do Prêmio (Bolão)</h3>
-            <ul>
-                <li><strong>Participação Livre vs. Direito ao Prêmio:</strong> Todos podem participar e aparecer no ranking normalmente sem pagar nada. Porém, <strong>apenas quem tiver pago a cota de R$ 50,00 até o último dia do desafio (<span id="spanDataLimiteRegra">75º dia do desafio</span>) pode receber o valor acumulado do bolão</strong>.</li>
-                <li><strong>Repasse Automático se o Líder Não Pagar:</strong> Mesmo que o(a) 1º colocado(a) dispare na liderança e seja o campeão moral do ranking, caso não tenha feito o depósito dos R$ 50,00 até o último dia (<span id="spanDataLimiteRegra2">75º dia do desafio</span>), <strong>o prêmio em dinheiro será entregue ao participante pagante mais bem rankeado</strong> logo abaixo.</li>
-                <li><strong>Desempate no Ranking:</strong> 1º) Maior porcentagem exata de dias completos; 2º) Maior número total de metas concluídas; 3º) Maior variação de peso conquistada (kg); 4º) Ordem alfabética.</li>
-                <li><strong>Regra de Saúde e Reembolso:</strong> Como o foco principal é saúde, quem pagar a cota e precisar desistir no meio do caminho recebe o reembolso integral dos R$ 50,00.</li>
-            </ul>
-            <div class="alerta-regra-premio">
-                ⏰ <strong>Atenção ao Prazo Final:</strong> O pagamento da cota de R$ 50,00 pode ser feito a qualquer momento durante o desafio, mas o prazo máximo encerra impreterivelmente no <strong>75º dia (<span id="spanDataLimiteRegra3">75º dia do desafio</span>)</strong>.
+        <!-- BARRA DE CONTROLE DA ADMINISTRAÇÃO -->
+        <div id="barraAdminCampanha" class="barra-admin hidden">
+            <div>
+                <strong>👑 Painel da Administração</strong>
+                <div style="font-size:12px; color:#7F6000;">Gerencie a chave Pix, dispare avisos por e-mail ou prepare a próxima edição:</div>
             </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn-admin-acao" style="background:#9B59B6;" onclick="abrirModalConfigPix()">💳 Configurar Pix (<span id="statusPixAdmin">Oculto</span>)</button>
+                <button class="btn-admin-acao" style="background:#0984E3;" onclick="abrirModalEmail()">📩 Disparar Aviso por E-mail</button>
+                <button class="btn-admin-acao" style="background:#F39C12;" onclick="colocarEmEspera()">⏸️ Modo Espera (Sem Data)</button>
+                <button class="btn-admin-acao" style="background:#E74C3C;" onclick="iniciarNovaEdicao()">🔄 Iniciar Nova Edição</button>
+            </div>
+        </div>
+
+        <!-- INFORMAÇÕES DO BOLÃO E DATA -->
+        <div class="painel-bolao">
+            <div class="card-info">
+                <div style="font-size:13px; opacity:0.85;" id="tituloEdicaoBolao">💰 BOLÃO (R$ 50,00 / pessoa)</div>
+                <div class="valor-premio" id="txtMontanteAtual">R$ 0,00</div>
+                <div style="font-size:13px; line-height:1.5;" id="txtDetalhesBolao">Carregando participantes...</div>
+                <button id="btnAbrirPixParticipante" class="btn-pix-participante hidden" onclick="abrirModalPixParticipante()">📲 Pagar Cota R$ 50,00 via Pix (QR Code)</button>
+                <div id="avisoJaPagoParticipante" class="aviso-ja-pago-card hidden">✅ Sua cota de R$ 50,00 está paga e confirmada!</div>
+            </div>
+            <div class="card-info">
+                <div style="font-size:13px; opacity:0.85;">📅 CRONOGRAMA DOS 75 DIAS</div>
+                <div style="font-size:16px; font-weight:bold; margin:6px 0; line-height:1.5;" id="txtCronograma">Carregando datas...</div>
+                <div id="txtStatusHoje" style="font-size:13px; color:#7BED9F; font-weight:bold; margin-top:4px;"></div>
+                <div id="boxAdminData" class="hidden" style="margin-top:10px; border-top:1px solid rgba(255,255,255,0.2); padding-top:8px;">
+                    <label style="font-size:12px;">⚙️ Definir Data de Início:</label>
+                    <div style="display:flex; gap:6px; margin-top:4px;">
+                        <input type="date" id="inputDataInicio" style="margin:0; padding:6px;">
+                        <button onclick="salvarDataInicio()" style="background:var(--verde); border:none; border-radius:8px; padding:0 12px; font-weight:bold; color:white; cursor:pointer;">Ativar Data</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REGRAS DO DESAFIO E PONTUAÇÃO -->
+        <div class="box-regras">
+            <strong>📋 As 5 Metas Diárias + Regras de Pontuação & Bolão (Preenchimento exclusivo no dia atual):</strong>
+            <div class="regras-grid">
+                <div class="regra-item">🥗 <strong>Dieta:</strong> Sem dias off, sem álcool e sem trapacear.</div>
+                <div class="regra-item">🏃 <strong>Exercício:</strong> 45 min de atividade física (exige foto no dia).</div>
+                <div class="regra-item">💧 <strong>Água:</strong> Beber pelo menos 1,5L de água por dia.</div>
+                <div class="regra-item">📖 <strong>Leitura:</strong> Ler 10 páginas de um livro físico ou digital.</div>
+                <div class="regra-item">📸 <strong>Foto Diária:</strong> 1 foto por dia para comprovar o treino e validar o check.</div>
+            </div>
+            <div style="margin-top:12px; padding:10px 14px; background:#F1F8FF; border-radius:10px; font-size:13px; color:#2F3542; line-height:1.55;">
+                🏆 <strong>Fórmula da Nota Final:</strong><br>
+                • <strong>Assiduidade (0 a 10 pts):</strong> Cada <strong>10%</strong> dos 75 dias concluídos vale <strong>1 ponto</strong> inteiro (Ex: 30% = 3 pts • 100% = 10 pts).<br>
+                • <strong>Peso Obrigatório (Penalidade de -50%):</strong> Todos devem registrar o <strong>Peso Inicial</strong> (entre os Dias 1 e 5) e o <strong>Peso Final</strong> (entre os Dias 71 e 75). Quem não registrar perde <strong>50%</strong> dos pontos de assiduidade e zera os pontos extras de peso.<br>
+                • <strong>Variação de Peso (Perder ou Ganhar):</strong> A cada <strong>1 kg</strong> conquistado na sua meta (perdido ou ganho), você ganha <strong>+1 ponto</strong> multiplicado pela sua porcentagem de dias concluídos (Ex: 5 kg com 100% = +5,00 pts).<br>
+                • <strong>Trava Antifraude de Modalidade:</strong> Você pode trocar seu objetivo (Perder ou Ganhar Peso) antes do início; após o Dia 1, a troca fica bloqueada e só pode ser autorizada pela Administração.<br>
+                • <strong>Regra do Bolão & Prêmio:</strong> Participar no ranking é gratuito para todos. Porém, <strong>apenas quem quitar a cota de R$ 50,00 até o último dia (<span id="spanDataLimiteRegra">75º dia</span>)</strong> concorre ao prêmio em dinheiro. Se o 1º colocado no ranking geral não tiver pago até <span id="spanDataLimiteRegra2">o último dia</span>, o prêmio passa automaticamente para o <strong>participante pagante mais bem rankeado</strong>! Quem pagar e desistir por saúde recebe reembolso integral de R$ 50,00.
+            </div>
+        </div>
+
+        <h2 style="margin-bottom:12px;">🏅 Ranking Geral (Clique na ficha para ver fotos, curtir e comentar)</h2>
+        <div id="listaRanking"></div>
+
+        <!-- CONVERSA CONTÍNUA DO GRUPO -->
+        <div class="box-chat-grupo">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+                <h3 style="margin:0; font-size:17px; color:var(--topo);">💬 Conversa do Grupo</h3>
+                <span style="font-size:12px; color:#747D8C;">Mural contínuo de apoio e resenha dos integrantes</span>
+            </div>
+            <div id="feedChatGrupo" class="feed-continuo"></div>
+            <form id="formChatGrupo" class="form-envio-chat">
+                <input type="text" id="inputMsgGrupo" placeholder="Escreva uma mensagem para o grupo..." maxlength="350" required>
+                <button type="submit" class="btn-enviar-chat">Enviar 🚀</button>
+            </form>
         </div>
     </div>
 </div>
@@ -284,7 +387,7 @@
         <span class="fechar-modal" onclick="document.getElementById('modalConfigPix').classList.add('hidden')">&times;</span>
         <h2 style="margin-top:0; color:#9B59B6;">💳 Configurar Chave Pix do Bolão</h2>
         <p style="font-size:13px; color:#57606F; margin-bottom:12px;">
-            Enquanto a <strong>Chave Pix</strong> estiver vazia, nenhum botão de pagamento aparece para os participantes. Assim que você preencher e salvar, o QR Code de <strong>R$ 50,00</strong> fica disponível para quem já estiver logado.
+            Enquanto a <strong>Chave Pix</strong> estiver vazia, nenhum botão de pagamento aparece para os participantes. Assim que você preencher e salvar, o QR Code (<strong>./pix-sthaverso.png</strong>) e o Copia e Cola ficam disponíveis para quem ainda não pagou.
         </p>
 
         <label><strong>Chave Pix (Aleatória, CPF, E-mail ou Celular):</strong></label>
@@ -300,7 +403,7 @@
     </div>
 </div>
 
-<!-- MODAL PAGAR COTA PIX (PARTICIPANTES LOGADOS - SÓ APARECE QUANDO ATIVADO) -->
+<!-- MODAL PAGAR COTA PIX (PARTICIPANTES LOGADOS - SÓ APARECE QUANDO ATIVADO E NÃO PAGO) -->
 <div id="modalPixParticipante" class="modal hidden">
     <div class="modal-content" style="max-width:460px;">
         <span class="fechar-modal" onclick="document.getElementById('modalPixParticipante').classList.add('hidden')">&times;</span>
@@ -310,7 +413,7 @@
             <div style="font-size:28px; font-weight:900; color:#27AE60; margin:2px 0;">R$ 50,00</div>
             <div style="font-size:12px; color:#57606F;" id="txtTitularPixModal"></div>
 
-            <img id="imgQrCodePix" class="pix-qr-img" src="" alt="QR Code Pix R$ 50,00">
+            <img id="imgQrCodePix" class="pix-qr-img" src="./pix-sthaverso.png" alt="QR Code Pix R$ 50,00">
 
             <div style="font-size:12px; font-weight:bold; color:#2F3542; margin-top:8px;">Pix Copia e Cola:</div>
             <div id="txtPixCopiaCola" class="pix-copia-box"></div>
@@ -319,7 +422,7 @@
             <div id="msgCopiadoPix" style="font-size:12px; color:#27AE60; font-weight:bold; margin-top:8px;"></div>
             <p style="font-size:11px; color:#57606F; margin-top:10px; line-height:1.4;">
                 ⚠️ <strong>Prazo Limite:</strong> O depósito pode ser feito até o último dia (<strong id="spanDataLimitePix">75º dia do desafio</strong>) para ter direito ao prêmio.<br>
-                💚 Após realizar o Pix, avise o administrador para confirmar sua cota no ranking. Caso precise desistir por saúde, devolvemos os R$ 50,00 integralmente!
+                💚 Após realizar o Pix, avise o administrador para confirmar sua cota no ranking (o botão de pagamento será desativado automaticamente). Caso precise desistir por saúde, devolvemos os R$ 50,00 integralmente!
             </p>
         </div>
     </div>
@@ -367,6 +470,40 @@
             <span id="avisoObjetivoTrava" style="font-size:12px; color:#57606F;">(Define se você pontua por kg perdido ou kg ganho)</span>
         </div>
 
+        <div id="boxAvatarUsuario" class="hidden" style="background:white; padding:10px 14px; border-radius:10px; margin-bottom:10px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; border:1px solid #DFE4EA;">
+            <strong>🖼️ Foto de Perfil:</strong>
+            <input type="file" id="inputTrocarAvatar" accept="image/*" style="width:auto; margin:0; padding:4px;">
+            <span id="statusTrocaAvatar" style="font-size:12px; color:#57606F;">Adicione ou atualize sua foto de perfil a qualquer momento.</span>
+        </div>
+
+        <!-- PAINEL PRIVADO DE SAÚDE, PESO INICIAL, META E IMC (SOMENTE DONO DO PERFIL) -->
+        <div id="boxSaudePrivada" class="hidden" style="background:linear-gradient(135deg, #F0FFF8 0%, #F4F8FF 100%); padding:14px 16px; border-radius:12px; margin-bottom:12px; border:1.5px solid #B8E6D2;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+                <strong style="font-size:14px; color:#1E8449;">🔒 Meu Painel Privado de Saúde, Meta & IMC</strong>
+                <span style="font-size:11px; color:#57606F; background:white; padding:2px 8px; border-radius:12px; border:1px solid #DCE4EC;">👁️ Visível apenas para você</span>
+            </div>
+
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap:10px; margin-bottom:10px;">
+                <div>
+                    <label style="font-size:12px; font-weight:bold; color:#2F3542;">⚖️ Peso Inicial (kg):</label>
+                    <input type="text" id="inputPesoInicialPrivado" placeholder="Ex: 78,5" style="margin:4px 0 0;">
+                </div>
+                <div>
+                    <label style="font-size:12px; font-weight:bold; color:#2F3542;">📏 Altura (m):</label>
+                    <input type="text" id="inputAlturaPrivada" placeholder="Ex: 1,72" style="margin:4px 0 0;">
+                </div>
+                <div>
+                    <label style="font-size:12px; font-weight:bold; color:#2F3542;">🎯 Peso-Alvo / Meta (opcional):</label>
+                    <input type="text" id="inputPesoMetaPrivado" placeholder="Ex: 70,0" style="margin:4px 0 0;">
+                </div>
+                <div style="display:flex; align-items:flex-end;">
+                    <button type="button" onclick="salvarDadosSaudePrivada()" style="width:100%; padding:10px; border:none; border-radius:8px; background:#27AE60; color:white; font-weight:bold; cursor:pointer;">💾 Salvar Dados</button>
+                </div>
+            </div>
+
+            <div id="resultadoImcMetaPrivado" style="background:white; padding:10px 12px; border-radius:10px; border:1px solid #E2E8F0; font-size:13px; color:#2F3542; line-height:1.5;"></div>
+        </div>
+
         <div class="box-comparativo">
             <h3>📸 Comparativo de Evolução (Início • Meio • Final)</h3>
             <div id="galeriaComparativa" class="grid-antes-depois"></div>
@@ -376,6 +513,17 @@
             <div>
                 <div style="font-weight:bold; margin-bottom:8px;">📅 Mapa dos 75 Dias (Verde = 100% | Vermelho = Falta | Cinza = Futuro):</div>
                 <div id="mapa75" class="mapa-75"></div>
+
+                <!-- ÁREA DE MENSAGENS PRIVADAS DO PERFIL (EXCLUSIVA ENTRE REMETENTE E DONO) -->
+                <div id="areaMensagensPrivadas" style="background:white; padding:14px; border-radius:14px; margin-top:14px; border:1px solid #E5DBFF; box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+                    <div style="font-weight:bold; font-size:14px; color:#5F27CD; margin-bottom:2px;">🔒 Mensagens Privadas do Perfil</div>
+                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">Apenas você e o(a) dono(a) deste perfil leem estas mensagens.</div>
+                    <div id="feedMensagensPrivadas" class="feed-continuo" style="max-height:175px; background:#F9F6FF; border-color:#E5DBFF;"></div>
+                    <div class="form-envio-chat">
+                        <input type="text" id="inputMensagemPrivada" placeholder="Enviar recado privado para este perfil..." maxlength="300">
+                        <button type="button" class="btn-enviar-chat" style="background:#5F27CD;" onclick="enviarMensagemPrivada()">Enviar 🔒</button>
+                    </div>
+                </div>
             </div>
 
             <div class="painel-dia">
@@ -386,7 +534,7 @@
                 <hr style="border:none; border-top:1px solid #EEE; margin:15px 0;">
 
                 <div id="areaUpload">
-                    <label><strong>📸 Foto do Dia (Obrigatória para comprovar Exercício e Foto):</strong></label>
+                    <label><strong>📸 Foto do Dia (Obrigatória para comprovar Exercício e Foto — 1 foto por dia):</strong></label>
                     <input type="file" id="inputFoto" accept="image/*">
                 </div>
 
@@ -401,28 +549,83 @@
 
                 <div id="boxFotoAtual"></div>
 
-                <button id="btnSalvarDia" class="btn-salvar" onclick="salvarDia()">💾 Salvar Progresso do Dia</button>
+                <button id="btnSalvarDia" class="btn-salvar" style="margin-top:12px;" onclick="salvarDia()">💾 Salvar Progresso do Dia</button>
+
+                <!-- ÁREA DE COMENTÁRIOS PÚBLICOS DA FOTO / DIA -->
+                <div id="areaComentariosDia" style="margin-top:18px; padding-top:14px; border-top:1px solid #EAECEF;">
+                    <div style="font-weight:bold; font-size:14px; color:var(--topo); margin-bottom:6px;">💬 Comentários Públicos da Foto / Dia</div>
+                    <div id="feedComentariosDia" class="feed-continuo" style="max-height:190px;"></div>
+                    <div class="form-envio-chat">
+                        <input type="text" id="inputComentarioDia" placeholder="Comente na foto/dia (visível para todos)..." maxlength="300">
+                        <button type="button" class="btn-enviar-chat" onclick="enviarComentarioDia()">Comentar</button>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
 </div>
 
 <script>
-function alternarAba(aba) {
-    document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
-    document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
-    document.getElementById("formRecuperar").classList.toggle("hidden", aba !== "recuperar");
-    document.getElementById("tabEntrar").classList.toggle("active", aba === "login");
-    document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
-    document.getElementById("msgAuth").classList.add("hidden");
+.nav-tabs-desafio { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+.tab-desafio-btn {
+    padding: 10px 18px; border-radius: 10px; border: 2px solid #DFE4EA;
+    background: white; color: #2F3542; font-weight: bold; font-size: 14px;
+    cursor: pointer; transition: 0.2s;
+}
+.tab-desafio-btn.ativo {
+    background: var(--topo); color: white; border-color: var(--topo);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.grid-dietas-semana {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px; margin-top: 14px;
+}
+.card-refeicao {
+    background: white; border-radius: 14px; overflow: hidden;
+    border: 1px solid #E2E8F0; box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    display: flex; flex-direction: column;
+}
+.card-refeicao img {
+    width: 100%; height: 155px; object-fit: cover; background: #F1F2F6;
+}
+.card-refeicao-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+.badge-refeicao {
+    display: inline-block; font-size: 11px; font-weight: bold;
+    padding: 3px 9px; border-radius: 12px; background: #E8F8F0; color: #1E8449;
+    margin-bottom: 6px; align-self: flex-start;
 }
 
-function mostrarAviso(msg, sucesso = false) {
-    const el = document.getElementById("msgAuth");
-    el.innerText = msg;
-    el.className = sucesso ? "msg-sucesso" : "msg-erro";
-    el.classList.remove("hidden");
-}
+<div class="nav-tabs-desafio">
+    <button type="button" id="btnAbaRanking" class="tab-desafio-btn ativo" onclick="alternarAbaPrincipal('ranking')">🏆 Ranking, Bolão &amp; Mural</button>
+    <button type="button" id="btnAbaDietas" class="tab-desafio-btn" onclick="alternarAbaPrincipal('dietas')">🥗 Guia de Dietas Baratas (75 Dias)</button>
+</div>
+
+<div id="secaoGuiaDietas" class="hidden" style="background:white; padding:20px; border-radius:16px; margin-bottom:20px; box-shadow:0 4px 15px rgba(0,0,0,0.05);">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:2px solid #F1F2F6; padding-bottom:12px;">
+        <div>
+            <h2 style="margin:0; color:#1E8449;">🥗 Guia Prático de Dietas Econômicas (4 Refeições/Dia)</h2>
+            <p style="margin:4px 0 0; font-size:13px; color:#57606F;">Cardápios acessíveis com ingredientes baratos do dia a dia para ajudar na perda de peso sem gastar caro.</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <label for="selectSemanaDieta" style="font-weight:bold; font-size:13px;">📅 Plano Semanal:</label>
+            <select id="selectSemanaDieta" onchange="renderizarPlanoDietaSemana()" style="width:auto; margin:0; padding:8px 12px; font-weight:bold;"></select>
+            <button type="button" onclick="irParaSemanaAtualDieta()" style="padding:8px 12px; border:none; border-radius:8px; background:#27AE60; color:white; font-weight:bold; cursor:pointer;">Semana Atual</button>
+        </div>
+    </div>
+
+    <!-- BUSCA POR INGREDIENTES QUE TEM EM CASA -->
+    <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:12px 14px; border-radius:12px; margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <input type="text" id="inputBuscaIngredientes" oninput="filtrarReceitasPorIngrediente()" placeholder="🍳 O que você tem na geladeira? Ex: ovo, cuscuz, frango, banana, abóbora..." style="flex:1; min-width:220px; margin:0; padding:9px 12px; border-radius:8px; border:1px solid #CBD5E1;">
+        <button type="button" onclick="buscarReceitasOnlinePorTexto()" style="padding:9px 14px; border:none; border-radius:8px; background:#0984E3; color:white; font-weight:bold; cursor:pointer;">🌐 Buscar Receita Fit Online</button>
+        <button type="button" id="btnLimparBuscaDieta" class="hidden" onclick="limparBuscaIngredientes()" style="padding:9px 12px; border:1px solid #CBD5E1; border-radius:8px; background:white; color:#57606F; font-weight:bold; cursor:pointer;">✖ Voltar ao Plano Semanal</button>
+    </div>
+
+    <div style="background:#FFF9E6; border:1px solid #F9E79F; color:#7D6608; padding:10px 14px; border-radius:10px; font-size:12px; margin-top:12px; line-height:1.45;">
+        💡 <strong>Por que 4 refeições?</strong> Café da manhã, almoço, lanche da tarde e jantar mantêm a saciedade com alimentos simples (ovo, cuscuz, frango, arroz, feijão, banana e legumes) e evitam beliscos fora de hora. <em>Este guia é uma referência educativa; caso tenha condições clínicas específicas, consulte um(a) nutricionista.</em>
+    </div>
+
+    <div id="containerCardapioSemana" class="grid-dietas-semana"></div>
+</div>
 </script>
 
 <script type="module">
@@ -435,7 +638,7 @@ const EMAILJS_PUBLIC_KEY  = "bZjfT0nlvA0yIsTG8";
 const BASE_SDK = "//" + "www." + "gstatic.com" + "/firebasejs/10.12.2/";
 const { initializeApp } = await import(BASE_SDK + "firebase-app.js");
 const { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut, deleteUser } = await import(BASE_SDK + "firebase-auth.js");
-const { getFirestore, doc, setDoc, getDoc, getDocs, updateDoc, deleteDoc, collection, onSnapshot } = await import(BASE_SDK + "firebase-firestore.js");
+const { getFirestore, doc, setDoc, getDoc, getDocs, addDoc, updateDoc, deleteDoc, collection, query, orderBy, limit, onSnapshot, arrayUnion } = await import(BASE_SDK + "firebase-firestore.js");
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -458,7 +661,483 @@ let fichaAbertaUser = null;
 let diaSelecionado = 1;
 let dataLimiteFormatada = "75º dia do desafio";
 
-// GERADOR OFICIAL BR CODE PIX (EMV + CRC16)
+const BANCO_REFEICOES_BARATAS = {
+    cafe: [
+        {
+            nome: "Cuscuz Nordestino com 2 Ovos Mexidos + Café sem Açúcar",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~340 kcal • Rico em proteína e energia limpa",
+            img: "https://unsplash.com",
+            ingredientes: "1 xícara de flocão de milho hidratado no vapor + 2 ovos mexidos com pouco óleo + café preto ou com leite desnatado.",
+            busca: "receita cuscuz com ovo fit simples"
+        },
+        {
+            nome: "Crepioca Simples (1 Ovo + 2 Col. Tapioca) + Banana",
+            custo: "💰 Custo muito baixo (~R$ 3,80)",
+            kcal: "~330 kcal • Alta saciedade sem farinha refinada",
+            img: "https://unsplash.com",
+            ingredientes: "1 ovo inteiro batido com 2 colheres (sopa) de goma de tapioca + pitada de sal + 1 banana prata.",
+            busca: "receita crepioca simples fit"
+        },
+        {
+            nome: "Pão Francês (sem miolo) com Ovos Mexidos + Mamão",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~320 kcal • Prático e acessível na padaria",
+            img: "https://unsplash.com",
+            ingredientes: "1 pão francês (retire o excesso de miolo) + 2 ovos mexidos + 1 fatia média de mamão ou melão.",
+            busca: "pao frances com ovo mexido dieta emagrecer"
+        }
+    ],
+    almoco: [
+        {
+            nome: "Prato Feito Fit: Arroz, Feijão, Frango Grelhado e Salada",
+            custo: "💰 Custo econômico (~R$ 6,50)",
+            kcal: "~480 kcal • Equilíbrio clássico brasileiro",
+            img: "https://unsplash.com",
+            ingredientes: "3 col. (sopa) de arroz + 1 concha pequena de feijão + 120g de peito de frango grelhado + salada à vontade de alface, tomate e cenoura ralada.",
+            busca: "prato feito fit frango grelhado arroz e feijao"
+        },
+        {
+            nome: "Carne Moída Magra (Acém/Patinho) com Abóbora e Arroz",
+            custo: "💰 Custo econômico (~R$ 6,80)",
+            kcal: "~470 kcal • Muito volume e poucas calorias",
+            img: "https://unsplash.com",
+            ingredientes: "120g de carne moída refogada com alho e cebola + 3 col. (sopa) de abóbora cabotiá cozida + 3 col. (sopa) de arroz + salada verde.",
+            busca: "carne moida com abobora fit simples"
+        },
+        {
+            nome: "Filé de Frango Acebolado + Batata-Doce Cozida + Couve",
+            custo: "💰 Custo econômico (~R$ 6,00)",
+            kcal: "~450 kcal • Carboidrato de absorção lenta",
+            img: "https://unsplash.com",
+            ingredientes: "130g de filé de frango acebolado + 100g de batata-doce cozida + couve refogada no alho e salada de tomate.",
+            busca: "frango grelhado com batata doce e couve fit"
+        }
+    ],
+    lanche: [
+        {
+            nome: "Banana Amassada com Aveia em Flocos e Canela",
+            custo: "💰 Custo baixíssimo (~R$ 2,00)",
+            kcal: "~190 kcal • Controla a vontade de doce à tarde",
+            img: "https://unsplash.com",
+            ingredientes: "1 banana nanica ou prata + 2 colheres (sopa) de aveia em flocos + canela em pó a gosto (pode aquecer 40s no micro-ondas).",
+            busca: "banana com aveia e canela lanche fit"
+        },
+        {
+            nome: "Iogurte Natural Integral (2 ingredientes) + Maçã Picada",
+            custo: "💰 Custo baixo (~R$ 3,50)",
+            kcal: "~180 kcal • Leve e refrescante",
+            img: "https://unsplash.com",
+            ingredientes: "1 pote de iogurte natural sem açúcar + 1 maçã picada com casca + 1 colher (sopa) de aveia ou chia.",
+            busca: "iogurte natural com maca e aveia dieta"
+        },
+        {
+            nome: "2 Ovos Cozidos com Orégano + 1 Laranja ou Mexerica",
+            custo: "💰 Custo baixíssimo (~R$ 2,50)",
+            kcal: "~200 kcal • Máxima saciedade com zero preparo",
+            img: "https://unsplash.com",
+            ingredientes: "2 ovos cozidos temperados com pitada de sal e orégano + 1 laranja com bagaço (fibras).",
+            busca: "ovo cozido lanche da tarde emagrecer"
+        }
+    ],
+    jantar: [
+        {
+            nome: "Omelete Recheada com Legumes + Salada Verde",
+            custo: "💰 Custo muito baixo (~R$ 4,00)",
+            kcal: "~310 kcal • Jantar leve para dormir bem",
+            img: "https://unsplash.com",
+            ingredientes: "2 a 3 ovos batidos com tomate picado, cebola, cheiro-verde e cenoura ralada + salada de folhas.",
+            busca: "omelete de legumes fit simples"
+        },
+        {
+            nome: "Sopa Caseira de Frango Desfiado com Legumes (Chuchu/Cenoura)",
+            custo: "💰 Custo econômico (~R$ 4,50)",
+            kcal: "~290 kcal • Rende várias porções na semana",
+            img: "https://unsplash.com",
+            ingredientes: "Peito de frango desfiado cozido com chuchu, cenoura, abobrinha, alho, cebola e cheiro-verde (sem macarrão ou creme de leite).",
+            busca: "sopa de frango com legumes fit low carb"
+        },
+        {
+            nome: "Frango Desfiado Refogado + Purê de Abóbora ou Mandioca",
+            custo: "💰 Custo econômico (~R$ 5,00)",
+            kcal: "~340 kcal • Substitui lanches pesados à noite",
+            img: "https://unsplash.com",
+            ingredientes: "120g de frango desfiado temperado com tomate e cebola + 3 col. (sopa) de purê de abóbora amassada + salada.",
+            busca: "frango desfiado com pure de abobora fit"
+        }
+    ]
+};
+
+const BANCO_REFEICOES_BARATAS = {
+    cafe: [
+        {
+            nome: "Cuscuz Nordestino com 2 Ovos Mexidos + Café sem Açúcar",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~340 kcal • Rico em proteína e energia limpa",
+            img: "https://themealdb.com",
+            ingredientes: "1 xícara de flocão de milho hidratado no vapor + 2 ovos mexidos com pouco óleo + café preto ou com leite desnatado.",
+            busca: "receita cuscuz com ovo fit simples"
+        },
+        {
+            nome: "Crepioca Simples (1 Ovo + 2 Col. Tapioca) + Banana",
+            custo: "💰 Custo muito baixo (~R$ 3,80)",
+            kcal: "~330 kcal • Alta saciedade sem farinha refinada",
+            img: "https://themealdb.com",
+            ingredientes: "1 ovo inteiro batido com 2 colheres (sopa) de goma de tapioca + pitada de sal + 1 banana prata.",
+            busca: "receita crepioca simples fit"
+        },
+        {
+            nome: "Pão Francês (sem miolo) com Ovos Mexidos + Mamão",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~320 kcal • Prático e acessível na padaria",
+            img: "https://themealdb.com",
+            ingredientes: "1 pão francês (retire o excesso de miolo) + 2 ovos mexidos + 1 fatia média de mamão ou melão.",
+            busca: "pao frances com ovo mexido dieta emagrecer"
+        }
+    ],
+    almoco: [
+        {
+            nome: "Prato Feito Fit: Arroz, Feijão, Frango Grelhado e Salada",
+            custo: "💰 Custo econômico (~R$ 6,50)",
+            kcal: "~480 kcal • Equilíbrio clássico brasileiro",
+            img: "https://themealdb.com",
+            ingredientes: "3 col. (sopa) de arroz + 1 concha pequena de feijão + 120g de peito de frango grelhado + salada à vontade de alface, tomate e cenoura ralada.",
+            busca: "prato feito fit frango grelhado arroz e feijao"
+        },
+        {
+            nome: "Carne Moída Magra (Acém/Patinho) com Abóbora e Arroz",
+            custo: "💰 Custo econômico (~R$ 6,80)",
+            kcal: "~470 kcal • Muito volume e poucas calorias",
+            img: "https://themealdb.com",
+            ingredientes: "120g de carne moída refogada com alho e cebola + 3 col. (sopa) de abóbora cabotiá cozida + 3 col. (sopa) de arroz + salada verde.",
+            busca: "carne moida com abobora fit simples"
+        },
+        {
+            nome: "Filé de Frango Acebolado + Batata-Doce Cozida + Couve",
+            custo: "💰 Custo econômico (~R$ 6,00)",
+            kcal: "~450 kcal • Carboidrato de absorção lenta",
+            img: "https://themealdb.com",
+            ingredientes: "130g de filé de frango acebolado + 100g de batata-doce cozida + couve refogada no alho e salada de tomate.",
+            busca: "frango grelhado com batata doce e couve fit"
+        }
+    ],
+    lanche: [
+        {
+            nome: "Banana Amassada com Aveia em Flocos e Canela",
+            custo: "💰 Custo baixíssimo (~R$ 2,00)",
+            kcal: "~190 kcal • Controla a vontade de doce à tarde",
+            img: "https://themealdb.com",
+            ingredientes: "1 banana nanica ou prata + 2 colheres (sopa) de aveia em flocos + canela em pó a gosto (pode aquecer 40s no micro-ondas).",
+            busca: "banana com aveia e canela lanche fit"
+        },
+        {
+            nome: "Iogurte Natural Integral (2 ingredientes) + Maçã Picada",
+            custo: "💰 Custo baixo (~R$ 3,50)",
+            kcal: "~180 kcal • Leve e refrescante",
+            img: "https://themealdb.com",
+            ingredientes: "1 pote de iogurte natural sem açúcar + 1 maçã picada com casca + 1 colher (sopa) de aveia ou chia.",
+            busca: "iogurte natural com maca e aveia dieta"
+        },
+        {
+            nome: "2 Ovos Cozidos com Orégano + 1 Laranja ou Mexerica",
+            custo: "💰 Custo baixíssimo (~R$ 2,50)",
+            kcal: "~200 kcal • Máxima saciedade com zero preparo",
+            img: "https://themealdb.com",
+            ingredientes: "2 ovos cozidos temperados com pitada de sal e orégano + 1 laranja com bagaço (fibras).",
+            busca: "ovo cozido lanche da tarde emagrecer"
+        }
+    ],
+    jantar: [
+        {
+            nome: "Omelete Recheada com Legumes + Salada Verde",
+            custo: "💰 Custo muito baixo (~R$ 4,00)",
+            kcal: "~310 kcal • Jantar leve para dormir bem",
+            img: "https://themealdb.com",
+            ingredientes: "2 a 3 ovos batidos com tomate picado, cebola, cheiro-verde e cenoura ralada + salada de folhas.",
+            busca: "omelete de legumes fit simples"
+        },
+        {
+            nome: "Sopa Caseira de Frango Desfiado com Legumes (Chuchu/Cenoura)",
+            custo: "💰 Custo econômico (~R$ 4,50)",
+            kcal: "~290 kcal • Rende várias porções na semana",
+            img: "https://themealdb.com",
+            ingredientes: "Peito de frango desfiado cozido com chuchu, cenoura, abobrinha, alho, cebola e cheiro-verde (sem macarrão ou creme de leite).",
+            busca: "sopa de frango com legumes fit low carb"
+        },
+        {
+            nome: "Frango Desfiado Refogado + Purê de Abóbora ou Mandioca",
+            custo: "💰 Custo econômico (~R$ 5,00)",
+            kcal: "~340 kcal • Substitui lanches pesados à noite",
+            img: "https://themealdb.com",
+            ingredientes: "120g de frango desfiado temperado com tomate e cebola + 3 col. (sopa) de purê de abóbora amassada + salada.",
+            busca: "frango desfiado com pure de abobora fit"
+        }
+    ]
+};
+
+function criarHtmlCardRefeicao(turno, item) {
+    const queryBusca = encodeURIComponent(item.busca);
+    const urlReceita = `https://google.com{queryBusca}`;
+    return `
+        <div class="card-refeicao">
+            <img src="${item.img}" alt="${item.nome}" loading="lazy" onerror="this.style.display='none'">
+            <div class="card-refeicao-body">
+                <span class="badge-refeicao">${turno}</span>
+                <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
+                <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
+                <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
+                <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
+                <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
+                   style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
+                   🔍 Ver Receitas Online
+                </a>
+            </div>
+        </div>
+    `;
+}
+
+window.filtrarReceitasPorIngrediente = () => {
+    const input = document.getElementById("inputBuscaIngredientes");
+    const btnLimpar = document.getElementById("btnLimparBuscaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!input || !cont) return;
+
+    const termo = input.value.trim().toLowerCase();
+    if (!termo) {
+        if (btnLimpar) btnLimpar.classList.add("hidden");
+        renderizarPlanoDietaSemana();
+        return;
+    }
+
+    if (btnLimpar) btnLimpar.classList.remove("hidden");
+
+    const palavras = termo.split(/[\s,]+/).filter(Boolean);
+    const turnosNomes = {
+        cafe: "Café da Manhã",
+        almoco: "Almoço",
+        lanche: "Lanche da Tarde",
+        jantar: "Jantar Leve"
+    };
+
+    const encontrados = [];
+    Object.entries(BANCO_REFEICOES_BARATAS).forEach(([chave, lista]) => {
+        lista.forEach((item) => {
+            const textoCompleto = `${item.nome} ${item.ingredientes}`.toLowerCase();
+            const bate = palavras.every((p) => textoCompleto.includes(p));
+            if (bate) {
+                encontrados.push({ turno: turnosNomes[chave] || chave, item });
+            }
+        });
+    });
+
+    if (encontrados.length === 0) {
+        const queryOnline = encodeURIComponent(`receita fit barata com ${input.value.trim()}`);
+        cont.innerHTML = `
+            <div style="grid-column:1/-1; background:#F8FAFC; padding:18px; border-radius:12px; text-align:center; border:1px dashed #CBD5E1;">
+                <p style="margin:0 0 10px; color:#57606F;">Nenhuma combinação pronta no catálogo local com <strong>"${input.value.trim()}"</strong>.</p>
+                <a href="https://google.com{queryOnline}" target="_blank" rel="noopener noreferrer"
+                   style="display:inline-block; padding:10px 16px; border-radius:8px; background:#0984E3; color:white; font-weight:bold; text-decoration:none;">
+                   🌐 Pesquisar Receita Fit Barata com "${input.value.trim()}"
+                </a>
+            </div>
+        `;
+        return;
+    }
+
+    cont.innerHTML = encontrados.map(({ turno, item }) => criarHtmlCardRefeicao(turno, item)).join("");
+};
+
+window.buscarReceitasOnlinePorTexto = () => {
+    const input = document.getElementById("inputBuscaIngredientes");
+    const termo = (input && input.value.trim()) ? input.value.trim() : "dieta barata para emagrecer";
+    const queryOnline = encodeURIComponent(`receita fit economica simples ${termo}`);
+    window.open(`https://google.com{queryOnline}`, "_blank", "noopener,noreferrer");
+};
+
+window.limparBuscaIngredientes = () => {
+    const input = document.getElementById("inputBuscaIngredientes");
+    const btnLimpar = document.getElementById("btnLimparBuscaDieta");
+    if (input) input.value = "";
+    if (btnLimpar) btnLimpar.classList.add("hidden");
+    renderizarPlanoDietaSemana();
+};
+
+window.renderizarPlanoDietaSemana = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!sel || !cont) return;
+
+    const semana = parseInt(sel.value || "1", 10);
+    const idx = semana - 1;
+
+    const plano = [
+        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
+        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
+        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
+        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
+    ];
+
+    cont.innerHTML = plano.map(({ turno, item }) => criarHtmlCardRefeicao(turno, item)).join("");
+};
+
+function inicializarSeletorSemanasDieta() {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    if (sel.options.length === 0) {
+        for (let s = 1; s <= 11; s++) {
+            const dIni = (s - 1) * 7 + 1;
+            const dFim = Math.min(75, s * 7);
+            const opt = document.createElement("option");
+            opt.value = String(s);
+            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
+            sel.appendChild(opt);
+        }
+        irParaSemanaAtualDieta();
+    } else {
+        renderizarPlanoDietaSemana();
+    }
+}
+
+window.irParaSemanaAtualDieta = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    const diaHoje = obterDiaAtualReal();
+    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
+    sel.value = String(semAtual);
+    renderizarPlanoDietaSemana();
+};
+
+window.renderizarPlanoDietaSemana = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!sel || !cont) return;
+
+    const semana = parseInt(sel.value || "1", 10);
+    const idx = semana - 1;
+
+    const plano = [
+        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
+        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
+        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
+        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
+    ];
+
+    cont.innerHTML = plano.map(({ turno, item }) => {
+        const urlReceita = `https://google.com{encodeURIComponent(item.busca)}`;
+        return `
+            <div class="card-refeicao">
+                <img src="${item.img}" alt="${item.nome}" loading="lazy">
+                <div class="card-refeicao-body">
+                    <span class="badge-refeicao">${turno}</span>
+                    <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
+                    <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
+                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
+                    <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
+                    <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
+                       style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
+                       🔍 Ver Receitas Online
+                    </a>
+                </div>
+            </div>
+        `;
+    }).join("");
+};
+
+function inicializarSeletorSemanasDieta() {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    if (sel.options.length === 0) {
+        for (let s = 1; s <= 11; s++) {
+            const dIni = (s - 1) * 7 + 1;
+            const dFim = Math.min(75, s * 7);
+            const opt = document.createElement("option");
+            opt.value = String(s);
+            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
+            sel.appendChild(opt);
+        }
+        irParaSemanaAtualDieta();
+    } else {
+        renderizarPlanoDietaSemana();
+    }
+}
+
+window.irParaSemanaAtualDieta = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    const diaHoje = obterDiaAtualReal();
+    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
+    sel.value = String(semAtual);
+    renderizarPlanoDietaSemana();
+};
+
+window.renderizarPlanoDietaSemana = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!sel || !cont) return;
+
+    const semana = parseInt(sel.value || "1", 10);
+    const idx = semana - 1;
+
+    const plano = [
+        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
+        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
+        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
+        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
+    ];
+
+    cont.innerHTML = plano.map(({ turno, item }) => {
+        const urlReceita = `https://google.com{encodeURIComponent(item.busca)}`;
+        return `
+            <div class="card-refeicao">
+                <img src="${item.img}" alt="${item.nome}" loading="lazy">
+                <div class="card-refeicao-body">
+                    <span class="badge-refeicao">${turno}</span>
+                    <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
+                    <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
+                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
+                    <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
+                    <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
+                       style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
+                       🔍 Ver Receitas Online
+                    </a>
+                </div>
+            </div>
+        `;
+    }).join("");
+};
+
+function obterAvatarUsuario(uid, nomeFallback) {
+    const u = todosUsuarios.find((item) => item.uid === uid);
+    if (u && (u.avatar || u.ultimaFoto)) {
+        return u.avatar || u.ultimaFoto;
+    }
+    const AVATAR_URL = "//" + "ui-avatars.com" + "/api/?name=";
+    return `${AVATAR_URL}${encodeURIComponent(nomeFallback || "U")}&background=FF6B6B&color=fff&size=64`;
+}
+
+function obterChaveData(timestampMs) {
+    const dt = new Date(timestampMs || Date.now());
+    const y = dt.getFullYear();
+    const m = String(dt.getMonth() + 1).padStart(2, "0");
+    const d = String(dt.getDate()).padStart(2, "0");
+    return `${y}-${m}-${d}`;
+}
+
+function formatarSeparadorDia(chaveData) {
+    const hojeStr = obterChaveData(Date.now());
+    const ontemStr = obterChaveData(Date.now() - 86400000);
+    const [y, m, d] = chaveData.split("-");
+    const dataBR = `${d}/${m}/${y}`;
+    if (chaveData === hojeStr) return `Hoje • ${dataBR}`;
+    if (chaveData === ontemStr) return `Ontem • ${dataBR}`;
+    return dataBR;
+}
+
+function formatarHora(timestampMs) {
+    const dt = new Date(timestampMs || Date.now());
+    return `${String(dt.getHours()).padStart(2, "0")}:${String(dt.getMinutes()).padStart(2, "0")}`;
+}
+
 function gerarPayloadPix(chave, nome, cidade, valor) {
     const limpar = (str, max) => str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zA-Z0-9 ]/g, "").trim().toUpperCase().substring(0, max) || "BOLAO";
     const f = (id, val) => id + String(val.length).padStart(2, "0") + val;
@@ -540,7 +1219,6 @@ function comprimirImagemBase64(file) {
     });
 }
 
-// AO ANEXAR FOTO NO DIA DE HOJE: JÁ COMPRIME, EXIBE PRÉVIA E LIBERA EXERCÍCIO + FOTO
 document.getElementById("inputFoto").addEventListener("change", async (e) => {
     const file = e.target.files[0];
     if (!file || !fichaAbertaUser) return;
@@ -548,14 +1226,29 @@ document.getElementById("inputFoto").addEventListener("change", async (e) => {
     const base64 = await comprimirImagemBase64(file);
     if (base64) {
         info.foto = base64;
-        info.checks[1] = true; // Libera e marca Exercício
-        info.checks[4] = true; // Libera e marca Foto
+        info.checks[1] = true;
+        info.checks[4] = true;
         renderizarDia();
         renderizarMapa();
     }
 });
 
-// LOGIN
+document.getElementById("formChatGrupo").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!usuarioLogado || !perfilLogado) return;
+    const input = document.getElementById("inputMsgGrupo");
+    const texto = input.value.trim();
+    if (!texto) return;
+
+    input.value = "";
+    await addDoc(collection(db, "mensagens_grupo"), {
+        uid: usuarioLogado.uid,
+        nome: perfilLogado.nome || "Integrante",
+        texto,
+        criadoEm: Date.now()
+    });
+});
+
 document.getElementById("formLogin").addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = document.getElementById("btnEntrar");
@@ -574,7 +1267,6 @@ document.getElementById("formLogin").addEventListener("submit", async (e) => {
     }
 });
 
-// RECUPERAÇÃO DE SENHA
 document.getElementById("formRecuperar").addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = document.getElementById("btnRecuperar");
@@ -591,7 +1283,6 @@ document.getElementById("formRecuperar").addEventListener("submit", async (e) =>
     btn.innerText = "Enviar Link de Recuperação 📩";
 });
 
-// CADASTRO
 document.getElementById("formCadastro").addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = document.getElementById("btnCriarConta");
@@ -617,7 +1308,8 @@ document.getElementById("formCadastro").addEventListener("submit", async (e) => 
             objetivo,
             pago: false,
             isAdmin,
-            dias: {}
+            dias: {},
+            mensagensPrivadas: []
         });
     } catch (err) {
         mostrarAviso("Erro ao cadastrar: " + err.message);
@@ -687,7 +1379,6 @@ function calcularDataDia(numeroDia) {
     const mm = String(dt.getMonth() + 1).padStart(2, "0");
     return `${dd}/${mm}/${dt.getFullYear()} (${diasSem[dt.getDay()]})`;
 }
-
 async function carregarPainel() {
     const configRef = doc(db, "config", "geral");
     const configSnap = await getDoc(configRef);
@@ -706,7 +1397,6 @@ async function carregarPainel() {
     }
 
     const pixAtivo = Boolean(configCampanha.pixChave && configCampanha.pixChave.trim().length > 0);
-    document.getElementById("btnAbrirPixParticipante").classList.toggle("hidden", !pixAtivo);
     const statusPixEl = document.getElementById("statusPixAdmin");
     if (statusPixEl) statusPixEl.innerText = pixAtivo ? "Ativo" : "Oculto";
 
@@ -746,7 +1436,7 @@ async function carregarPainel() {
         }
     }
 
-    ["spanDataLimiteCard", "spanDataLimiteRegra", "spanDataLimiteRegra2", "spanDataLimiteRegra3", "spanDataLimitePix"].forEach((idSpan) => {
+    ["spanDataLimiteCard", "spanDataLimiteRegra", "spanDataLimiteRegra2", "spanDataLimitePix"].forEach((idSpan) => {
         const el = document.getElementById(idSpan);
         if (el) el.innerText = dataLimiteFormatada;
     });
@@ -762,23 +1452,27 @@ async function carregarPainel() {
 
         let diasCompletos = 0;
         let totalChecks = 0;
+        let totalCurtidas = 0;
         let ultimaFoto = u.avatar || "";
-        let primeiroPeso = null;
-        let ultimoPeso = null;
-        let temPesoInicial = false;
+        const pesoIniCadastrado = extrairNumeroPeso(u.pesoInicial);
+        let primeiroPeso = pesoIniCadastrado;
+        let ultimoPeso = pesoIniCadastrado;
+        let temPesoInicial = pesoIniCadastrado !== null;
         let temPesoFinal = false;
 
         for (let i = 1; i <= 75; i++) {
             const reg = (u.dias && u.dias[i]) ? u.dias[i] : null;
             if (reg && reg.checks) {
                 const temFotoReg = Boolean(reg.foto && reg.foto.length > 0);
-                // Garante que Exercício (idx 1) e Foto (idx 4) só contam se houver foto no dia
                 const checksValidos = reg.checks.map((val, idx) => ((idx === 1 || idx === 4) ? (val && temFotoReg) : Boolean(val)));
                 const soma = checksValidos.filter(Boolean).length;
                 totalChecks += soma;
                 if (soma === 5) diasCompletos++;
             }
-            if (reg && reg.foto) ultimaFoto = reg.foto;
+            if (reg && reg.foto) {
+                ultimaFoto = reg.foto;
+                if (Array.isArray(reg.curtidas)) totalCurtidas += reg.curtidas.length;
+            }
             if (reg && reg.peso) {
                 const pNum = extrairNumeroPeso(reg.peso);
                 if (pNum !== null) {
@@ -816,6 +1510,7 @@ async function carregarPainel() {
         u.objetivo = objetivo;
         u.diasCompletos = diasCompletos;
         u.totalChecks = totalChecks;
+        u.totalCurtidas = totalCurtidas;
         u.ultimaFoto = ultimaFoto;
         u.percentual = percExato.toFixed(1);
         u.primeiroPeso = primeiroPeso;
@@ -830,6 +1525,29 @@ async function carregarPainel() {
         u.faltaPesoFinal = faltaPesoFinal;
         todosUsuarios.push(u);
     });
+
+    if (fichaAbertaUser && !document.getElementById("modalFicha").classList.contains("hidden")) {
+        const atualizado = todosUsuarios.find((u) => u.uid === fichaAbertaUser.uid);
+        if (atualizado) {
+            fichaAbertaUser = atualizado;
+            renderizarGaleriaComparativa();
+            renderizarDia();
+        }
+    }
+
+    const jaPagou = Boolean(perfilLogado && perfilLogado.pago);
+    const btnPix = document.getElementById("btnAbrirPixParticipante");
+    const avisoPagoEl = document.getElementById("avisoJaPagoParticipante");
+
+    if (jaPagou) {
+        btnPix.disabled = true;
+        btnPix.classList.add("hidden");
+        avisoPagoEl.classList.remove("hidden");
+    } else {
+        btnPix.disabled = false;
+        btnPix.classList.toggle("hidden", !pixAtivo);
+        avisoPagoEl.classList.add("hidden");
+    }
 
     if (perfilLogado) {
         document.getElementById("boasVindas").innerText = `🌟 Desafio 75 Dias — Olá, ${perfilLogado.nome}!`;
@@ -867,6 +1585,10 @@ async function carregarPainel() {
         const badgeObj = p.objetivo === "ganhar"
             ? `<span class="badge-obj">📈 Ganhar Peso</span>`
             : `<span class="badge-obj">📉 Perder Peso</span>`;
+
+        const badgeCurtidas = p.totalCurtidas > 0
+            ? `<span style="font-size:11px; color:#C9184A; background:#FFF0F3; padding:2px 8px; border-radius:12px; font-weight:bold;">❤️ ${p.totalCurtidas}</span>`
+            : "";
 
         const btnAdminPago = (perfilLogado && perfilLogado.isAdmin)
             ? `<button onclick="event.stopPropagation(); alternarPagamento('${p.uid}', ${!p.pago})" style="font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid #CCC; cursor:pointer;">${p.pago ? "Desmarcar / Reembolsar" : "Confirmar R$ 50"}</button>`
@@ -907,7 +1629,7 @@ async function carregarPainel() {
             <div class="posicao">${medalha}</div>
             <div class="foto-box"><img src="${fotoSrc}" alt="Foto"></div>
             <div class="dados-ficha">
-                <h3>${p.nome} ${badgeObj} ${badgePago} ${btnAdminPago} ${btnAdminExcluir}</h3>
+                <h3>${p.nome} ${badgeObj} ${badgePago} ${badgeCurtidas} ${btnAdminPago} ${btnAdminExcluir}</h3>
                 <div style="font-size:13px; color:#57606F; line-height:1.5;">
                     📅 <strong>${p.diasCompletos}/75 dias completos</strong> (${p.percentual}%) • ${p.totalChecks} metas<br>
                     ${infoPesoTexto}
@@ -931,12 +1653,217 @@ let escutaAtiva = false;
 function iniciarEscutaAoVivo() {
     if (escutaAtiva) return;
     escutaAtiva = true;
+
     onSnapshot(collection(db, "usuarios"), () => {
         if (usuarioLogado) carregarPainel();
     });
+
     onSnapshot(doc(db, "config", "geral"), () => {
         if (usuarioLogado) carregarPainel();
     });
+
+    const qChat = query(collection(db, "mensagens_grupo"), orderBy("criadoEm", "asc"), limit(150));
+    onSnapshot(qChat, (snap) => {
+        const feed = document.getElementById("feedChatGrupo");
+        if (!feed) return;
+
+        if (snap.empty) {
+            feed.innerHTML = `<div style="text-align:center; color:#747D8C; font-size:13px; padding:16px 0;">Nenhuma mensagem ainda. Seja o primeiro a incentivar o grupo! 💪</div>`;
+            return;
+        }
+
+        const msgs = [];
+        snap.forEach((d) => msgs.push({ id: d.id, ...d.data() }));
+
+        const diasDistintos = new Set(msgs.map((m) => obterChaveData(m.criadoEm)));
+        const mostrarSeparador = diasDistintos.size > 1;
+
+        let html = "";
+        let ultimoDia = "";
+
+        msgs.forEach((m) => {
+            const chaveDia = obterChaveData(m.criadoEm);
+            if (mostrarSeparador && chaveDia !== ultimoDia) {
+                html += `<div class="separador-dia-chat"><span>📅 ${formatarSeparadorDia(chaveDia)}</span></div>`;
+                ultimoDia = chaveDia;
+            }
+            const ehMinha = usuarioLogado && (m.uid === usuarioLogado.uid);
+            html += `
+                <div class="msg-continuo-item ${ehMinha ? "minha-msg" : ""}">
+                    <div class="msg-continuo-topo">
+                        <strong style="color:${ehMinha ? "#3742FA" : "#2F3542"};">${escaparHTML(m.nome)}</strong>
+                        <span style="color:#747D8C; font-size:11px;">${formatarHora(m.criadoEm)}</span>
+                    </div>
+                    <div>${escaparHTML(m.texto)}</div>
+                </div>
+            `;
+        });
+
+        feed.innerHTML = html;
+        feed.scrollTop = feed.scrollHeight;
+    });
+}
+
+// CURTIR / DESCURTIR FOTO DO DIA (COM CONTADOR + MINIATURA DE PERFIL)
+window.alternarLikeFoto = async (uidDono, diaNum) => {
+    if (!usuarioLogado || !perfilLogado) return;
+    const alvo = todosUsuarios.find((u) => u.uid === uidDono);
+    if (!alvo || !alvo.dias || !alvo.dias[diaNum] || !alvo.dias[diaNum].foto) return;
+
+    const curtidasAtuais = Array.isArray(alvo.dias[diaNum].curtidas) ? alvo.dias[diaNum].curtidas : [];
+    const jaCurti = curtidasAtuais.some((c) => c.uid === usuarioLogado.uid);
+
+    let novasCurtidas;
+    if (jaCurti) {
+        novasCurtidas = curtidasAtuais.filter((c) => c.uid !== usuarioLogado.uid);
+    } else {
+        novasCurtidas = [...curtidasAtuais, { uid: usuarioLogado.uid, nome: perfilLogado.nome || "Integrante" }];
+    }
+
+    alvo.dias[diaNum].curtidas = novasCurtidas;
+    if (fichaAbertaUser && fichaAbertaUser.uid === uidDono) {
+        renderizarDia();
+        renderizarGaleriaComparativa();
+    }
+
+    await updateDoc(doc(db, "usuarios", uidDono), {
+        [`dias.${diaNum}.curtidas`]: novasCurtidas
+    });
+};
+
+// 1. COMENTÁRIOS PÚBLICOS DA FOTO / DIA (TODOS VEEM)
+window.enviarComentarioDia = async () => {
+    if (!usuarioLogado || !perfilLogado || !fichaAbertaUser) return;
+    const input = document.getElementById("inputComentarioDia");
+    const texto = input.value.trim();
+    if (!texto) return;
+
+    input.value = "";
+    const novoComentario = {
+        uid: usuarioLogado.uid,
+        nome: perfilLogado.nome || "Integrante",
+        texto,
+        criadoEm: Date.now()
+    };
+
+    const info = obterDadosDia(diaSelecionado);
+    if (!Array.isArray(info.comentarios)) info.comentarios = [];
+    info.comentarios.push(novoComentario);
+    renderizarComentariosDia();
+
+    await updateDoc(doc(db, "usuarios", fichaAbertaUser.uid), {
+        [`dias.${diaSelecionado}.comentarios`]: arrayUnion(novoComentario)
+    });
+};
+
+function renderizarComentariosDia() {
+    const feed = document.getElementById("feedComentariosDia");
+    if (!feed || !fichaAbertaUser) return;
+
+    const info = obterDadosDia(diaSelecionado);
+    const lista = Array.isArray(info.comentarios) ? info.comentarios : [];
+
+    if (lista.length === 0) {
+        feed.innerHTML = `<div style="text-align:center; color:#747D8C; font-size:12px; padding:10px 0;">Nenhum comentário público neste dia ainda.</div>`;
+        return;
+    }
+
+    const diasDistintos = new Set(lista.map((c) => obterChaveData(c.criadoEm)));
+    const mostrarSeparador = diasDistintos.size > 1;
+
+    let html = "";
+    let ultimoDia = "";
+
+    lista.forEach((c) => {
+        const chaveDia = obterChaveData(c.criadoEm);
+        if (mostrarSeparador && chaveDia !== ultimoDia) {
+            html += `<div class="separador-dia-chat"><span>📅 ${formatarSeparadorDia(chaveDia)}</span></div>`;
+            ultimoDia = chaveDia;
+        }
+        const ehMeu = usuarioLogado && (c.uid === usuarioLogado.uid);
+        html += `
+            <div class="msg-continuo-item ${ehMeu ? "minha-msg" : ""}">
+                <div class="msg-continuo-topo">
+                    <strong style="color:${ehMeu ? "#3742FA" : "#2F3542"};">${escaparHTML(c.nome)}</strong>
+                    <span style="color:#747D8C; font-size:11px;">${formatarHora(c.criadoEm)}</span>
+                </div>
+                <div>${escaparHTML(c.texto)}</div>
+            </div>
+        `;
+    });
+
+    feed.innerHTML = html;
+    feed.scrollTop = feed.scrollHeight;
+}
+
+// 2. MENSAGENS PRIVADAS NO PERFIL (EXCLUSIVO ENTRE REMETENTE E DONO DO PERFIL)
+window.enviarMensagemPrivada = async () => {
+    if (!usuarioLogado || !perfilLogado || !fichaAbertaUser) return;
+    const input = document.getElementById("inputMensagemPrivada");
+    const texto = input.value.trim();
+    if (!texto) return;
+
+    input.value = "";
+    const novaMsgPrivada = {
+        uid: usuarioLogado.uid,
+        nome: perfilLogado.nome || "Integrante",
+        texto,
+        criadoEm: Date.now()
+    };
+
+    if (!Array.isArray(fichaAbertaUser.mensagensPrivadas)) {
+        fichaAbertaUser.mensagensPrivadas = [];
+    }
+    fichaAbertaUser.mensagensPrivadas.push(novaMsgPrivada);
+    renderizarMensagensPrivadas();
+
+    await updateDoc(doc(db, "usuarios", fichaAbertaUser.uid), {
+        mensagensPrivadas: arrayUnion(novaMsgPrivada)
+    });
+};
+
+function renderizarMensagensPrivadas() {
+    const feed = document.getElementById("feedMensagensPrivadas");
+    if (!feed || !fichaAbertaUser || !usuarioLogado) return;
+
+    const todas = Array.isArray(fichaAbertaUser.mensagensPrivadas) ? fichaAbertaUser.mensagensPrivadas : [];
+    const ehDonoPerfil = (fichaAbertaUser.uid === usuarioLogado.uid);
+
+    const visiveis = ehDonoPerfil
+        ? todas
+        : todas.filter((m) => m.uid === usuarioLogado.uid);
+
+    if (visiveis.length === 0) {
+        feed.innerHTML = `<div style="text-align:center; color:#747D8C; font-size:12px; padding:10px 0;">Nenhuma mensagem privada neste perfil ainda.</div>`;
+        return;
+    }
+
+    const diasDistintos = new Set(visiveis.map((m) => obterChaveData(m.criadoEm)));
+    const mostrarSeparador = diasDistintos.size > 1;
+
+    let html = "";
+    let ultimoDia = "";
+
+    visiveis.forEach((m) => {
+        const chaveDia = obterChaveData(m.criadoEm);
+        if (mostrarSeparador && chaveDia !== ultimoDia) {
+            html += `<div class="separador-dia-chat"><span>📅 ${formatarSeparadorDia(chaveDia)}</span></div>`;
+            ultimoDia = chaveDia;
+        }
+        const ehMinha = (m.uid === usuarioLogado.uid);
+        html += `
+            <div class="msg-continuo-item ${ehMinha ? "minha-msg" : ""}">
+                <div class="msg-continuo-topo">
+                    <strong style="color:${ehMinha ? "#5F27CD" : "#2F3542"};">🔒 ${escaparHTML(m.nome)}</strong>
+                    <span style="color:#747D8C; font-size:11px;">${formatarHora(m.criadoEm)}</span>
+                </div>
+                <div>${escaparHTML(m.texto)}</div>
+            </div>
+        `;
+    });
+
+    feed.innerHTML = html;
+    feed.scrollTop = feed.scrollHeight;
 }
 
 // FUNÇÕES DO PIX (ADMIN E PARTICIPANTE)
@@ -962,17 +1889,20 @@ window.salvarConfigPix = async () => {
 
     document.getElementById("modalConfigPix").classList.add("hidden");
     alert(pixChave
-        ? "✅ Chave Pix ativada! O botão de QR Code R$ 50,00 já está visível para os participantes."
+        ? "✅ Chave Pix ativada! O botão de QR Code R$ 50,00 já está visível para os participantes que ainda não pagaram."
         : "🔒 Chave Pix removida! O botão de pagamento voltou a ficar oculto.");
 };
 
 window.abrirModalPixParticipante = () => {
     if (!configCampanha.pixChave) return;
+    if (perfilLogado && perfilLogado.pago) {
+        alert("✅ Sua cota de R$ 50,00 já foi paga e confirmada!");
+        return;
+    }
     const payload = gerarPayloadPix(configCampanha.pixChave, configCampanha.pixNome, configCampanha.pixCidade, VALOR_COTA);
-    const QR_API = "//" + "qrserver.com" + "/v1/create-qr-code/?size=240x240&data=";
 
     document.getElementById("txtTitularPixModal").innerText = `Titular: ${configCampanha.pixNome}`;
-    document.getElementById("imgQrCodePix").src = QR_API + encodeURIComponent(payload);
+    document.getElementById("imgQrCodePix").src = "./pix-sthaverso.png";
     document.getElementById("txtPixCopiaCola").innerText = payload;
     document.getElementById("msgCopiadoPix").innerText = "";
     document.getElementById("modalPixParticipante").classList.remove("hidden");
@@ -984,7 +1914,7 @@ window.copiarCodigoPix = async () => {
     document.getElementById("msgCopiadoPix").innerText = "✅ Código Pix copiado! Abra o app do seu banco e cole na opção Pix Copia e Cola.";
 };
 
-// TRAVA ANTIFRAUDE DE MODALIDADE (LIVRE ANTES DO DIA 1; APENAS ADMIN APÓS INÍCIO)
+// TRAVA ANTIFRAUDE DE MODALIDADE
 window.alterarObjetivoUsuario = async () => {
     if (!fichaAbertaUser) return;
     const diaHoje = obterDiaAtualReal();
@@ -1197,11 +2127,16 @@ function renderizarGaleriaComparativa() {
 
     const montarCard = (reg, msgVazio) => {
         if (!reg) return `<div class="sem-foto-placeholder">${msgVazio}</div>`;
+        const curtidas = Array.isArray(reg.curtidas) ? reg.curtidas : [];
+        const infoLikes = curtidas.length > 0
+            ? `<div style="font-size:11px; color:#C9184A; margin-top:3px;">❤️ ${curtidas.length} (${curtidas.map(c => escaparHTML(c.nome)).join(", ")})</div>`
+            : "";
         return `
             <img src="${reg.foto}" alt="Foto Dia ${reg.dia}">
             <div class="legenda-comp">
                 <strong>Dia ${reg.dia}</strong> • ${calcularDataDia(reg.dia)}<br>
                 ${reg.peso ? `⚖️ Peso: <strong>${reg.peso}</strong>` : "⚖️ Peso não informado"}
+                ${infoLikes}
             </div>
         `;
     };
@@ -1234,8 +2169,8 @@ window.abrirFicha = (uid) => {
 
     document.getElementById("modalNome").innerText = `📋 Ficha de ${fichaAbertaUser.nome}`;
     document.getElementById("modalSubtitulo").innerText = ehDono
-        ? "Regra Antifraude: Você só pode editar o dia de HOJE. Dias passados e futuros ficam bloqueados."
-        : "Modo Visualização: Acompanhando o desempenho do integrante.";
+        ? "Regra Antifraude: Você só pode editar o dia de HOJE (incluindo a foto diária). Dias passados e futuros ficam bloqueados."
+        : "Modo Visualização: Acompanhando o desempenho do integrante (você pode curtir, comentar na foto e enviar recado privado).";
 
     const boxObj = document.getElementById("boxObjetivoUsuario");
     const selectObj = document.getElementById("selectObjetivoFicha");
@@ -1261,6 +2196,188 @@ window.abrirFicha = (uid) => {
         }
     }
 
+    const boxAvatar = document.getElementById("boxAvatarUsuario");
+    if (boxAvatar) {
+        boxAvatar.classList.toggle("hidden", !ehDono);
+        const inputAv = document.getElementById("inputTrocarAvatar");
+        const statusAv = document.getElementById("statusTrocaAvatar");
+        statusAv.innerText = "Adicione ou atualize sua foto de perfil a qualquer momento.";
+        statusAv.style.color = "#57606F";
+        if (ehDono && !inputAv.dataset.vinculado) {
+            inputAv.dataset.vinculado = "1";
+            inputAv.addEventListener("change", async (e) => {
+                const file = e.target.files[0];
+                if (!file || !usuarioLogado) return;
+                statusAv.innerText = "⏳ Salvando nova foto de perfil...";
+                const base64 = await comprimirImagemBase64(file);
+                if (base64) {
+                    await updateDoc(doc(db, "usuarios", usuarioLogado.uid), { avatar: base64 });
+                    fichaAbertaUser.avatar = base64;
+                    if (perfilLogado) perfilLogado.avatar = base64;
+                    statusAv.innerText = "✅ Foto de perfil atualizada!";
+                    statusAv.style.color = "#27AE60";
+                    e.target.value = "";
+                    await carregarPainel();
+                }
+            });
+        }
+    }
+
+    // PAINEL PRIVADO DE SAÚDE, PESO INICIAL (COM TRAVA PÓS-DIA 1), PESO IDEAL, META E IMC
+    const boxSaude = document.getElementById("boxSaudePrivada");
+    if (boxSaude) {
+        boxSaude.classList.toggle("hidden", !ehDono);
+        if (ehDono) {
+            const pIniEl = document.getElementById("inputPesoInicialPrivado");
+            const altEl = document.getElementById("inputAlturaPrivada");
+            const metaEl = document.getElementById("inputPesoMetaPrivado");
+
+            const pesoIniAtual = fichaAbertaUser.pesoInicial || (fichaAbertaUser.primeiroPeso !== null ? fichaAbertaUser.primeiroPeso.toFixed(1) : "");
+            pIniEl.value = pesoIniAtual;
+            altEl.value = fichaAbertaUser.altura || "";
+            metaEl.value = fichaAbertaUser.pesoMeta || "";
+
+            // Trava o Peso Inicial após o Dia 1 se já estiver preenchido
+            const pesoIniTravado = (!antesDoInicio && extrairNumeroPeso(pesoIniAtual) !== null);
+            pIniEl.disabled = pesoIniTravado;
+            pIniEl.style.background = pesoIniTravado ? "#ECEFF1" : "white";
+            pIniEl.title = pesoIniTravado
+                ? "🔒 Peso inicial travado após o início do desafio (regra antifraude). Atualize seu peso atual no registro diário."
+                : "Informe seu peso inicial em kg";
+
+            const classificarIMC = (imc) => {
+                if (imc < 18.5) return { nivel: "Abaixo do peso", cor: "#0984E3", fundo: "#E8F4FD", icone: "🔵" };
+                if (imc < 25.0) return { nivel: "Peso normal (Saudável)", cor: "#1E8449", fundo: "#E8F8F0", icone: "🟢" };
+                if (imc < 30.0) return { nivel: "Sobrepeso (Pré-obesidade)", cor: "#B7791F", fundo: "#FEF9E7", icone: "🟡" };
+                if (imc < 35.0) return { nivel: "Obesidade Grau I (Moderada)", cor: "#D35400", fundo: "#FDF2E9", icone: "🟠" };
+                if (imc < 40.0) return { nivel: "Obesidade Grau II (Severa)", cor: "#C0392B", fundo: "#FDEDEC", icone: "🔴" };
+                return { nivel: "Obesidade Grau III (Grave)", cor: "#78281F", fundo: "#F9EBEA", icone: "🚨" };
+            };
+
+            const parseAlturaMetros = (txt) => {
+                if (!txt) return null;
+                let num = parseFloat(String(txt).replace(",", ".").replace(/[^0-9.]/g, ""));
+                if (isNaN(num) || num <= 0) return null;
+                if (num > 3) num = num / 100;
+                return (num >= 0.8 && num <= 2.5) ? num : null;
+            };
+
+            const atualizarPainelImcAoVivo = () => {
+                const resEl = document.getElementById("resultadoImcMetaPrivado");
+                const pIni = extrairNumeroPeso(pIniEl.value);
+                const pAtual = fichaAbertaUser.ultimoPeso !== null ? fichaAbertaUser.ultimoPeso : pIni;
+                const alt = parseAlturaMetros(altEl.value);
+                const pMeta = extrairNumeroPeso(metaEl.value);
+
+                let linhas = [];
+
+                if (pesoIniTravado) {
+                    linhas.push(`🔒 <strong>Peso Inicial Travado (${pIni.toFixed(1)} kg):</strong> Após o início do desafio, o peso inicial não pode ser alterado. Registre suas atualizações no campo <strong>Peso Atual (kg)</strong> do dia.`);
+                }
+
+                if (alt !== null) {
+                    const pesoIdealMin = 18.5 * alt * alt;
+                    const pesoIdealMax = 24.9 * alt * alt;
+                    const pesoIdealCentro = 21.7 * alt * alt;
+
+                    let ajusteFaixaTxt = "";
+                    if (pAtual !== null) {
+                        if (pAtual > pesoIdealMax) {
+                            ajusteFaixaTxt = ` • Falta eliminar <strong>${(pAtual - pesoIdealMax).toFixed(1)} kg</strong> para entrar na faixa normal`;
+                        } else if (pAtual < pesoIdealMin) {
+                            ajusteFaixaTxt = ` • Falta ganhar <strong>${(pesoIdealMin - pAtual).toFixed(1)} kg</strong> para entrar na faixa normal`;
+                        } else {
+                            ajusteFaixaTxt = ` • ✅ <strong>Você já está dentro do seu peso ideal!</strong>`;
+                        }
+                    }
+
+                    linhas.push(
+                        `⚖️ <strong>Seu Peso Ideal (para ${alt.toFixed(2)} m):</strong> ` +
+                        `<span style="background:#E8F8F0; color:#1E8449; padding:2px 9px; border-radius:12px; font-weight:bold;">${pesoIdealMin.toFixed(1)} kg a ${pesoIdealMax.toFixed(1)} kg</span> ` +
+                        `<span style="font-size:12px; color:#57606F;">(Ponto médio ideal IMC 21,7: <strong>${pesoIdealCentro.toFixed(1)} kg</strong>)${ajusteFaixaTxt}</span>`
+                    );
+                }
+
+                if (pAtual !== null && alt !== null) {
+                    const imcAtual = pAtual / (alt * alt);
+                    const info = classificarIMC(imcAtual);
+                    linhas.push(
+                        `📊 <strong>Seu IMC Atual (${pAtual.toFixed(1)} kg):</strong> ` +
+                        `<span style="background:${info.fundo}; color:${info.cor}; padding:2px 9px; border-radius:12px; font-weight:bold;">${info.icone} ${imcAtual.toFixed(1)} — ${info.nivel}</span>`
+                    );
+                } else {
+                    linhas.push(`📊 <strong>IMC e Peso Ideal:</strong> Preencha seu <strong>Peso Inicial</strong> e sua <strong>Altura (ex: 1,72)</strong> para calcular seu peso ideal e seu nível de IMC.`);
+                }
+
+                if (pIni !== null && pMeta !== null && pAtual !== null) {
+                    const totalObjetivo = Math.abs(pMeta - pIni);
+                    const jaConquistado = pMeta < pIni ? (pIni - pAtual) : (pAtual - pIni);
+                    const faltamKg = pMeta < pIni ? Math.max(0, pAtual - pMeta) : Math.max(0, pMeta - pAtual);
+                    const percMeta = totalObjetivo > 0 ? Math.min(100, Math.max(0, (jaConquistado / totalObjetivo) * 100)) : 100;
+
+                    let infoImcMeta = "";
+                    if (alt !== null) {
+                        const imcMeta = pMeta / (alt * alt);
+                        const clMeta = classificarIMC(imcMeta);
+                        infoImcMeta = ` → IMC na meta: <strong>${imcMeta.toFixed(1)}</strong> (${clMeta.nivel})`;
+                    }
+
+                    const statusMetaTxt = faltamKg === 0
+                        ? `🎉 <strong>Meta atingida!</strong>`
+                        : `Faltam <strong>${faltamKg.toFixed(1)} kg</strong> (${percMeta.toFixed(0)}% concluído)`;
+
+                    linhas.push(
+                        `🎯 <strong>Meta Pessoal (${pIni.toFixed(1)} kg → ${pMeta.toFixed(1)} kg):</strong> ${statusMetaTxt}${infoImcMeta}` +
+                        `<div style="background:#EAECEF; height:8px; border-radius:6px; overflow:hidden; margin-top:5px;">` +
+                        `<div style="background:#27AE60; height:100%; width:${percMeta.toFixed(1)}%; transition:width 0.3s;"></div></div>`
+                    );
+                } else {
+                    linhas.push(`🎯 <strong>Meta Pessoal (Opcional):</strong> Defina um <strong>Peso-Alvo</strong> acima se quiser acompanhar uma barra de progresso pessoal.`);
+                }
+
+                resEl.innerHTML = linhas.join("<br>");
+            };
+
+            pIniEl.oninput = atualizarPainelImcAoVivo;
+            altEl.oninput = atualizarPainelImcAoVivo;
+            metaEl.oninput = atualizarPainelImcAoVivo;
+            atualizarPainelImcAoVivo();
+
+            window.salvarDadosSaudePrivada = async () => {
+                const diaAgora = obterDiaAtualReal();
+                const estaAntesInicio = (configCampanha.status === "aguardando" || diaAgora < 1);
+                const jaTinhaPesoIni = extrairNumeroPeso(fichaAbertaUser.pesoInicial) !== null || fichaAbertaUser.primeiroPeso !== null;
+
+                // Garante que após o Dia 1 o peso inicial já cadastrado nunca seja sobrescrito
+                const novoPesoIni = (!estaAntesInicio && jaTinhaPesoIni)
+                    ? (fichaAbertaUser.pesoInicial || fichaAbertaUser.primeiroPeso.toFixed(1))
+                    : pIniEl.value.trim();
+
+                const novaAltura = altEl.value.trim();
+                const novaMeta = metaEl.value.trim();
+
+                await updateDoc(doc(db, "usuarios", usuarioLogado.uid), {
+                    pesoInicial: novoPesoIni,
+                    altura: novaAltura,
+                    pesoMeta: novaMeta
+                });
+
+                fichaAbertaUser.pesoInicial = novoPesoIni;
+                fichaAbertaUser.altura = novaAltura;
+                fichaAbertaUser.pesoMeta = novaMeta;
+
+                if (!estaAntesInicio && extrairNumeroPeso(novoPesoIni) !== null) {
+                    pIniEl.disabled = true;
+                    pIniEl.style.background = "#ECEFF1";
+                }
+
+                atualizarPainelImcAoVivo();
+                await carregarPainel();
+                alert("✅ Dados salvos! O Peso Inicial fica travado após o início e suas atualizações seguem nos registros diários.");
+            };
+        }
+    }
+
     if (diaHoje >= 1 && diaHoje <= 75) {
         diaSelecionado = diaHoje;
     } else if (diaHoje > 75) {
@@ -1282,7 +2399,7 @@ window.fecharModal = async () => {
 function obterDadosDia(dia) {
     if (!fichaAbertaUser.dias) fichaAbertaUser.dias = {};
     if (!fichaAbertaUser.dias[dia]) {
-        fichaAbertaUser.dias[dia] = { checks: [false, false, false, false, false], peso: "", livro: "", nota: "", foto: "" };
+        fichaAbertaUser.dias[dia] = { checks: [false, false, false, false, false], peso: "", livro: "", nota: "", foto: "", curtidas: [], comentarios: [] };
     }
     return fichaAbertaUser.dias[dia];
 }
@@ -1325,7 +2442,7 @@ function renderizarDia() {
 
     const avisoEl = document.getElementById("avisoTravaDia");
     if (!ehDono) {
-        avisoEl.innerText = "👀 Você está visualizando a ficha de outra participante.";
+        avisoEl.innerText = "👀 Você está visualizando a ficha de outro participante.";
         avisoEl.classList.remove("hidden");
     } else if (configCampanha.status === "aguardando" || !configCampanha.dataInicio) {
         avisoEl.innerText = "⏸️ Campanha em modo de espera. Aguarde a definição da data da próxima edição para registrar.";
@@ -1353,7 +2470,7 @@ function renderizarDia() {
         const marcado = exigeFoto ? (Boolean(info.checks[idx]) && temFotoHoje) : Boolean(info.checks[idx]);
         const btn = document.createElement("button");
         btn.className = `btn-check ${marcado ? "check-ok" : "check-no"}`;
-        btn.innerText = `${marcado ? "✔" : "✖"}  ${texto}`;
+        btn.innerText = `${marcado ? "✔" : "✖"} ${texto}`;
         btn.disabled = !podeEditarHoje;
         if (podeEditarHoje) {
             btn.onclick = () => {
@@ -1379,9 +2496,39 @@ function renderizarDia() {
     p.disabled = l.disabled = n.disabled = !podeEditarHoje;
 
     const boxFoto = document.getElementById("boxFotoAtual");
-    boxFoto.innerHTML = info.foto
-        ? `<p style="margin:8px 0 4px;"><strong>Foto registrada neste dia:</strong></p><img src="${info.foto}" class="foto-preview">`
-        : "";
+    if (info.foto) {
+        const curtidas = Array.isArray(info.curtidas) ? info.curtidas : [];
+        const jaCurti = usuarioLogado && curtidas.some((c) => c.uid === usuarioLogado.uid);
+        const nomesCurtiram = curtidas.map((c) => escaparHTML(c.nome)).join(", ");
+
+        const miniAvatarsHtml = curtidas.map((c) => {
+            const srcMini = obterAvatarUsuario(c.uid, c.nome);
+            return `<img src="${srcMini}" class="mini-avatar-like" title="${escaparHTML(c.nome)}" alt="${escaparHTML(c.nome)}">`;
+        }).join("");
+
+        const linhaLikesHtml = curtidas.length > 0
+            ? `<div class="quem-curtiu-row">
+                   <div class="avatars-curtidas">${miniAvatarsHtml}</div>
+                   <span class="lista-quem-curtiu">Curtido por ${nomesCurtiram}</span>
+               </div>`
+            : `<div class="lista-quem-curtiu">Seja o primeiro a curtir esta foto</div>`;
+
+        boxFoto.innerHTML = `
+            <p style="margin:8px 0 4px;"><strong>Foto registrada no Dia ${diaSelecionado}:</strong></p>
+            <img class="foto-preview" src="${info.foto}" alt="Foto do dia">
+            <div class="area-like-foto">
+                <button type="button" class="btn-like-foto ${jaCurti ? "curtido" : ""}" onclick="alternarLikeFoto('${fichaAbertaUser.uid}', ${diaSelecionado})">
+                    ${jaCurti ? "❤️" : "🤍"} <span>${curtidas.length}</span>
+                </button>
+                ${linhaLikesHtml}
+            </div>
+        `;
+    } else {
+        boxFoto.innerHTML = "";
+    }
+
+    renderizarComentariosDia();
+    renderizarMensagensPrivadas();
 }
 
 window.salvarDia = async () => {
