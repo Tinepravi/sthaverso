@@ -1741,7 +1741,7 @@ window.abrirFicha = (uid) => {
         }
     }
 
-    // PAINEL PRIVADO DE SAÚDE, PESO INICIAL, PESO IDEAL, META E IMC (SOMENTE DONO DO PERFIL)
+    // PAINEL PRIVADO DE SAÚDE, PESO INICIAL (COM TRAVA PÓS-DIA 1), PESO IDEAL, META E IMC
     const boxSaude = document.getElementById("boxSaudePrivada");
     if (boxSaude) {
         boxSaude.classList.toggle("hidden", !ehDono);
@@ -1750,9 +1750,18 @@ window.abrirFicha = (uid) => {
             const altEl = document.getElementById("inputAlturaPrivada");
             const metaEl = document.getElementById("inputPesoMetaPrivado");
 
-            pIniEl.value = fichaAbertaUser.pesoInicial || (fichaAbertaUser.primeiroPeso !== null ? fichaAbertaUser.primeiroPeso.toFixed(1) : "");
+            const pesoIniAtual = fichaAbertaUser.pesoInicial || (fichaAbertaUser.primeiroPeso !== null ? fichaAbertaUser.primeiroPeso.toFixed(1) : "");
+            pIniEl.value = pesoIniAtual;
             altEl.value = fichaAbertaUser.altura || "";
             metaEl.value = fichaAbertaUser.pesoMeta || "";
+
+            // Trava o Peso Inicial após o Dia 1 se já estiver preenchido
+            const pesoIniTravado = (!antesDoInicio && extrairNumeroPeso(pesoIniAtual) !== null);
+            pIniEl.disabled = pesoIniTravado;
+            pIniEl.style.background = pesoIniTravado ? "#ECEFF1" : "white";
+            pIniEl.title = pesoIniTravado
+                ? "🔒 Peso inicial travado após o início do desafio (regra antifraude). Atualize seu peso atual no registro diário."
+                : "Informe seu peso inicial em kg";
 
             const classificarIMC = (imc) => {
                 if (imc < 18.5) return { nivel: "Abaixo do peso", cor: "#0984E3", fundo: "#E8F4FD", icone: "🔵" };
@@ -1779,6 +1788,10 @@ window.abrirFicha = (uid) => {
                 const pMeta = extrairNumeroPeso(metaEl.value);
 
                 let linhas = [];
+
+                if (pesoIniTravado) {
+                    linhas.push(`🔒 <strong>Peso Inicial Travado (${pIni.toFixed(1)} kg):</strong> Após o início do desafio, o peso inicial não pode ser alterado. Registre suas atualizações no campo <strong>Peso Atual (kg)</strong> do dia.`);
+                }
 
                 if (alt !== null) {
                     const pesoIdealMin = 18.5 * alt * alt;
@@ -1849,7 +1862,15 @@ window.abrirFicha = (uid) => {
             atualizarPainelImcAoVivo();
 
             window.salvarDadosSaudePrivada = async () => {
-                const novoPesoIni = pIniEl.value.trim();
+                const diaAgora = obterDiaAtualReal();
+                const estaAntesInicio = (configCampanha.status === "aguardando" || diaAgora < 1);
+                const jaTinhaPesoIni = extrairNumeroPeso(fichaAbertaUser.pesoInicial) !== null || fichaAbertaUser.primeiroPeso !== null;
+
+                // Garante que após o Dia 1 o peso inicial já cadastrado nunca seja sobrescrito
+                const novoPesoIni = (!estaAntesInicio && jaTinhaPesoIni)
+                    ? (fichaAbertaUser.pesoInicial || fichaAbertaUser.primeiroPeso.toFixed(1))
+                    : pIniEl.value.trim();
+
                 const novaAltura = altEl.value.trim();
                 const novaMeta = metaEl.value.trim();
 
@@ -1862,9 +1883,15 @@ window.abrirFicha = (uid) => {
                 fichaAbertaUser.pesoInicial = novoPesoIni;
                 fichaAbertaUser.altura = novaAltura;
                 fichaAbertaUser.pesoMeta = novaMeta;
+
+                if (!estaAntesInicio && extrairNumeroPeso(novoPesoIni) !== null) {
+                    pIniEl.disabled = true;
+                    pIniEl.style.background = "#ECEFF1";
+                }
+
                 atualizarPainelImcAoVivo();
                 await carregarPainel();
-                alert("✅ Dados privados de Peso Inicial, Altura e Meta salvos com sucesso!");
+                alert("✅ Dados salvos! O Peso Inicial fica travado após o início e suas atualizações seguem nos registros diários.");
             };
         }
     }
