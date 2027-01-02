@@ -476,6 +476,34 @@
             <span id="statusTrocaAvatar" style="font-size:12px; color:#57606F;">Adicione ou atualize sua foto de perfil a qualquer momento.</span>
         </div>
 
+        <!-- PAINEL PRIVADO DE SAÚDE, PESO INICIAL, META E IMC (SOMENTE DONO DO PERFIL) -->
+        <div id="boxSaudePrivada" class="hidden" style="background:linear-gradient(135deg, #F0FFF8 0%, #F4F8FF 100%); padding:14px 16px; border-radius:12px; margin-bottom:12px; border:1.5px solid #B8E6D2;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+                <strong style="font-size:14px; color:#1E8449;">🔒 Meu Painel Privado de Saúde, Meta & IMC</strong>
+                <span style="font-size:11px; color:#57606F; background:white; padding:2px 8px; border-radius:12px; border:1px solid #DCE4EC;">👁️ Visível apenas para você</span>
+            </div>
+
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap:10px; margin-bottom:10px;">
+                <div>
+                    <label style="font-size:12px; font-weight:bold; color:#2F3542;">⚖️ Peso Inicial (kg):</label>
+                    <input type="text" id="inputPesoInicialPrivado" placeholder="Ex: 78,5" style="margin:4px 0 0;">
+                </div>
+                <div>
+                    <label style="font-size:12px; font-weight:bold; color:#2F3542;">📏 Altura (m):</label>
+                    <input type="text" id="inputAlturaPrivada" placeholder="Ex: 1,72" style="margin:4px 0 0;">
+                </div>
+                <div>
+                    <label style="font-size:12px; font-weight:bold; color:#2F3542;">🎯 Peso-Alvo / Meta (opcional):</label>
+                    <input type="text" id="inputPesoMetaPrivado" placeholder="Ex: 70,0" style="margin:4px 0 0;">
+                </div>
+                <div style="display:flex; align-items:flex-end;">
+                    <button type="button" onclick="salvarDadosSaudePrivada()" style="width:100%; padding:10px; border:none; border-radius:8px; background:#27AE60; color:white; font-weight:bold; cursor:pointer;">💾 Salvar Dados</button>
+                </div>
+            </div>
+
+            <div id="resultadoImcMetaPrivado" style="background:white; padding:10px 12px; border-radius:10px; border:1px solid #E2E8F0; font-size:13px; color:#2F3542; line-height:1.5;"></div>
+        </div>
+
         <div class="box-comparativo">
             <h3>📸 Comparativo de Evolução (Início • Meio • Final)</h3>
             <div id="galeriaComparativa" class="grid-antes-depois"></div>
@@ -944,9 +972,10 @@ async function carregarPainel() {
         let totalChecks = 0;
         let totalCurtidas = 0;
         let ultimaFoto = u.avatar || "";
-        let primeiroPeso = null;
-        let ultimoPeso = null;
-        let temPesoInicial = false;
+        const pesoIniCadastrado = extrairNumeroPeso(u.pesoInicial);
+        let primeiroPeso = pesoIniCadastrado;
+        let ultimoPeso = pesoIniCadastrado;
+        let temPesoInicial = pesoIniCadastrado !== null;
         let temPesoFinal = false;
 
         for (let i = 1; i <= 75; i++) {
@@ -1709,6 +1738,134 @@ window.abrirFicha = (uid) => {
                     await carregarPainel();
                 }
             });
+        }
+    }
+
+    // PAINEL PRIVADO DE SAÚDE, PESO INICIAL, PESO IDEAL, META E IMC (SOMENTE DONO DO PERFIL)
+    const boxSaude = document.getElementById("boxSaudePrivada");
+    if (boxSaude) {
+        boxSaude.classList.toggle("hidden", !ehDono);
+        if (ehDono) {
+            const pIniEl = document.getElementById("inputPesoInicialPrivado");
+            const altEl = document.getElementById("inputAlturaPrivada");
+            const metaEl = document.getElementById("inputPesoMetaPrivado");
+
+            pIniEl.value = fichaAbertaUser.pesoInicial || (fichaAbertaUser.primeiroPeso !== null ? fichaAbertaUser.primeiroPeso.toFixed(1) : "");
+            altEl.value = fichaAbertaUser.altura || "";
+            metaEl.value = fichaAbertaUser.pesoMeta || "";
+
+            const classificarIMC = (imc) => {
+                if (imc < 18.5) return { nivel: "Abaixo do peso", cor: "#0984E3", fundo: "#E8F4FD", icone: "🔵" };
+                if (imc < 25.0) return { nivel: "Peso normal (Saudável)", cor: "#1E8449", fundo: "#E8F8F0", icone: "🟢" };
+                if (imc < 30.0) return { nivel: "Sobrepeso (Pré-obesidade)", cor: "#B7791F", fundo: "#FEF9E7", icone: "🟡" };
+                if (imc < 35.0) return { nivel: "Obesidade Grau I (Moderada)", cor: "#D35400", fundo: "#FDF2E9", icone: "🟠" };
+                if (imc < 40.0) return { nivel: "Obesidade Grau II (Severa)", cor: "#C0392B", fundo: "#FDEDEC", icone: "🔴" };
+                return { nivel: "Obesidade Grau III (Grave)", cor: "#78281F", fundo: "#F9EBEA", icone: "🚨" };
+            };
+
+            const parseAlturaMetros = (txt) => {
+                if (!txt) return null;
+                let num = parseFloat(String(txt).replace(",", ".").replace(/[^0-9.]/g, ""));
+                if (isNaN(num) || num <= 0) return null;
+                if (num > 3) num = num / 100;
+                return (num >= 0.8 && num <= 2.5) ? num : null;
+            };
+
+            const atualizarPainelImcAoVivo = () => {
+                const resEl = document.getElementById("resultadoImcMetaPrivado");
+                const pIni = extrairNumeroPeso(pIniEl.value);
+                const pAtual = fichaAbertaUser.ultimoPeso !== null ? fichaAbertaUser.ultimoPeso : pIni;
+                const alt = parseAlturaMetros(altEl.value);
+                const pMeta = extrairNumeroPeso(metaEl.value);
+
+                let linhas = [];
+
+                if (alt !== null) {
+                    const pesoIdealMin = 18.5 * alt * alt;
+                    const pesoIdealMax = 24.9 * alt * alt;
+                    const pesoIdealCentro = 21.7 * alt * alt;
+
+                    let ajusteFaixaTxt = "";
+                    if (pAtual !== null) {
+                        if (pAtual > pesoIdealMax) {
+                            ajusteFaixaTxt = ` • Falta eliminar <strong>${(pAtual - pesoIdealMax).toFixed(1)} kg</strong> para entrar na faixa normal`;
+                        } else if (pAtual < pesoIdealMin) {
+                            ajusteFaixaTxt = ` • Falta ganhar <strong>${(pesoIdealMin - pAtual).toFixed(1)} kg</strong> para entrar na faixa normal`;
+                        } else {
+                            ajusteFaixaTxt = ` • ✅ <strong>Você já está dentro do seu peso ideal!</strong>`;
+                        }
+                    }
+
+                    linhas.push(
+                        `⚖️ <strong>Seu Peso Ideal (para ${alt.toFixed(2)} m):</strong> ` +
+                        `<span style="background:#E8F8F0; color:#1E8449; padding:2px 9px; border-radius:12px; font-weight:bold;">${pesoIdealMin.toFixed(1)} kg a ${pesoIdealMax.toFixed(1)} kg</span> ` +
+                        `<span style="font-size:12px; color:#57606F;">(Ponto médio ideal IMC 21,7: <strong>${pesoIdealCentro.toFixed(1)} kg</strong>)${ajusteFaixaTxt}</span>`
+                    );
+                }
+
+                if (pAtual !== null && alt !== null) {
+                    const imcAtual = pAtual / (alt * alt);
+                    const info = classificarIMC(imcAtual);
+                    linhas.push(
+                        `📊 <strong>Seu IMC Atual (${pAtual.toFixed(1)} kg):</strong> ` +
+                        `<span style="background:${info.fundo}; color:${info.cor}; padding:2px 9px; border-radius:12px; font-weight:bold;">${info.icone} ${imcAtual.toFixed(1)} — ${info.nivel}</span>`
+                    );
+                } else {
+                    linhas.push(`📊 <strong>IMC e Peso Ideal:</strong> Preencha seu <strong>Peso Inicial</strong> e sua <strong>Altura (ex: 1,72)</strong> para calcular seu peso ideal e seu nível de IMC.`);
+                }
+
+                if (pIni !== null && pMeta !== null && pAtual !== null) {
+                    const totalObjetivo = Math.abs(pMeta - pIni);
+                    const jaConquistado = pMeta < pIni ? (pIni - pAtual) : (pAtual - pIni);
+                    const faltamKg = pMeta < pIni ? Math.max(0, pAtual - pMeta) : Math.max(0, pMeta - pAtual);
+                    const percMeta = totalObjetivo > 0 ? Math.min(100, Math.max(0, (jaConquistado / totalObjetivo) * 100)) : 100;
+
+                    let infoImcMeta = "";
+                    if (alt !== null) {
+                        const imcMeta = pMeta / (alt * alt);
+                        const clMeta = classificarIMC(imcMeta);
+                        infoImcMeta = ` → IMC na meta: <strong>${imcMeta.toFixed(1)}</strong> (${clMeta.nivel})`;
+                    }
+
+                    const statusMetaTxt = faltamKg === 0
+                        ? `🎉 <strong>Meta atingida!</strong>`
+                        : `Faltam <strong>${faltamKg.toFixed(1)} kg</strong> (${percMeta.toFixed(0)}% concluído)`;
+
+                    linhas.push(
+                        `🎯 <strong>Meta Pessoal (${pIni.toFixed(1)} kg → ${pMeta.toFixed(1)} kg):</strong> ${statusMetaTxt}${infoImcMeta}` +
+                        `<div style="background:#EAECEF; height:8px; border-radius:6px; overflow:hidden; margin-top:5px;">` +
+                        `<div style="background:#27AE60; height:100%; width:${percMeta.toFixed(1)}%; transition:width 0.3s;"></div></div>`
+                    );
+                } else {
+                    linhas.push(`🎯 <strong>Meta Pessoal (Opcional):</strong> Defina um <strong>Peso-Alvo</strong> acima se quiser acompanhar uma barra de progresso pessoal.`);
+                }
+
+                resEl.innerHTML = linhas.join("<br>");
+            };
+
+            pIniEl.oninput = atualizarPainelImcAoVivo;
+            altEl.oninput = atualizarPainelImcAoVivo;
+            metaEl.oninput = atualizarPainelImcAoVivo;
+            atualizarPainelImcAoVivo();
+
+            window.salvarDadosSaudePrivada = async () => {
+                const novoPesoIni = pIniEl.value.trim();
+                const novaAltura = altEl.value.trim();
+                const novaMeta = metaEl.value.trim();
+
+                await updateDoc(doc(db, "usuarios", usuarioLogado.uid), {
+                    pesoInicial: novoPesoIni,
+                    altura: novaAltura,
+                    pesoMeta: novaMeta
+                });
+
+                fichaAbertaUser.pesoInicial = novoPesoIni;
+                fichaAbertaUser.altura = novaAltura;
+                fichaAbertaUser.pesoMeta = novaMeta;
+                atualizarPainelImcAoVivo();
+                await carregarPainel();
+                alert("✅ Dados privados de Peso Inicial, Altura e Meta salvos com sucesso!");
+            };
         }
     }
 
