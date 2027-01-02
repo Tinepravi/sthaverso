@@ -750,15 +750,31 @@ const BANCO_REFEICOES_BARATAS = {
     ]
 };
 
-    lanche: [
-        {
-            nome: "Vitamina Natural de Banana com Mamão e Aveia",
-            custo: "💰 Custo muito baixo (~R$ 3,00)",
-            kcal: "~220 kcal • Frutas + fibras para dar saciedade",
-            img: MEAL_IMG_BASE + "sywswr1511383814.jpg",
-            ingredientes: "200ml de leite desnatado (ou água gelada) + 1/2 banana + 1 fatia pequena de mamão + 1 col. (sopa) de aveia em flocos e canela.",
-            busca: "vitamina de banana com mamao e aveia fit"
-        },
+window.alternarAbaPrincipal = (aba) => {
+    const ehDietas = (aba === "dietas");
+    const btnRank = document.getElementById("btnAbaRanking");
+    const btnDiet = document.getElementById("btnAbaDietas");
+    const secDiet = document.getElementById("secaoGuiaDietas");
+    const bolaoBox = document.querySelector("#telaApp .painel-bolao");
+    const regrasBox = document.querySelector("#telaApp .box-regras");
+    const tituloRank = document.getElementById("tituloRankingGeral");
+    const listaRank = document.getElementById("listaRanking");
+    const chatBox = document.querySelector("#telaApp .box-chat-grupo");
+
+    if (btnRank) btnRank.classList.toggle("ativo", !ehDietas);
+    if (btnDiet) btnDiet.classList.toggle("ativo", ehDietas);
+    if (secDiet) secDiet.classList.toggle("hidden", !ehDietas);
+
+    if (bolaoBox) bolaoBox.classList.toggle("hidden", ehDietas);
+    if (regrasBox) regrasBox.classList.toggle("hidden", ehDietas);
+    if (tituloRank) tituloRank.classList.toggle("hidden", ehDietas);
+    if (listaRank) listaRank.classList.toggle("hidden", ehDietas);
+    if (chatBox) chatBox.classList.toggle("hidden", ehDietas);
+
+    if (ehDietas) {
+        inicializarSeletorSemanasDieta();
+    }
+};
 
 function inicializarSeletorSemanasDieta() {
     const sel = document.getElementById("selectSemanaDieta");
