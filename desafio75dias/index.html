@@ -794,6 +794,20 @@ function inicializarSeletorSemanasDieta() {
     }
 }
 
+function adicionarFrutasAoCatalogo() {
+    if (typeof BANCO_REFEICOES_BARATAS !== "undefined" && Array.isArray(BANCO_REFEICOES_BARATAS.lanche)) {
+        BANCO_REFEICOES_BARATAS.lanche.push({
+            nome: "Vitamina Natural de Banana com Mamão e Aveia",
+            custo: "💰 Custo muito baixo (~R$ 3,00)",
+            kcal: "~220 kcal • Frutas + fibras para dar saciedade",
+            img: MEAL_IMG_BASE + "sywswr1511383814.jpg",
+            ingredientes: "200ml de leite desnatado (ou água gelada) + 1/2 banana + 1 fatia pequena de mamão + 1 col. (sopa) de aveia em flocos e canela.",
+            busca: "vitamina de banana com mamao e aveia fit"
+        });
+    }
+}
+adicionarFrutasAoCatalogo();
+
 window.irParaSemanaAtualDieta = () => {
     const sel = document.getElementById("selectSemanaDieta");
     if (!sel) return;
