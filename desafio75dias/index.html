@@ -1918,6 +1918,23 @@ window.alternarPagamento = async (uidAlvo, novoStatus) => {
 window.abrirMinhaFicha = () => {
     if (usuarioLogado) abrirFicha(usuarioLogado.uid);
 };
+(function adicionarBotaoDownload75Dias() {
+    const barraAbas = document.querySelector("#telaApp .nav-tabs-desafio");
+    if (barraAbas && !document.getElementById("linkDownloadPdf75")) {
+        const linkPdf = document.createElement("a");
+        linkPdf.id = "linkDownloadPdf75";
+        linkPdf.href = "./75dias.pdf";
+        linkPdf.download = "Desafio_75_Dias.pdf";
+        linkPdf.target = "_blank";
+        linkPdf.className = "tab-desafio-btn";
+        linkPdf.style.textDecoration = "none";
+        linkPdf.style.background = "#FFF9E6";
+        linkPdf.style.borderColor = "#FFA502";
+        linkPdf.style.color = "#7F6000";
+        linkPdf.innerText = "🖨️ Baixar Ficha PDF (Imprimir)";
+        barraAbas.appendChild(linkPdf);
+    }
+})();
 
 function renderizarGaleriaComparativa() {
     const galeria = document.getElementById("galeriaComparativa");
