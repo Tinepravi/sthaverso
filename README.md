@@ -70,11 +70,3 @@ Tiago Pinheiro de Oliveira Neto (@Tinepravi)
 Criador do Sthaverso e desenvolvedor do ecossistema Sthalino Editorial.
 © 2026–2027 Sthaverso • Todos os direitos reservados.
 
----
-
-### Como publicar agora no GitHub:
-1. Clique no botão verde **`Add a README`** que aparece no print.
-2. Cole todo o conteúdo acima no editor.
-3. Clique em **`Commit changes...`** no canto superior direito.
-
-*(Nota: como o `atualizar_site.py` roda `git add .` e `git push` da sua pasta local `C:\Sthalino_Editorial\site_sthaverso`, lembre-se de rodar um `git pull` na pasta local antes do próximo `atualizar_site.py`, ou criar o `README.md` diretamente dentro de `C:\Sthalino_Editorial\site_sthaverso\README.md` para ele já sincronizar automaticamente!)*
