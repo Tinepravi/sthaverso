@@ -750,14 +750,31 @@ const BANCO_REFEICOES_BARATAS = {
     ]
 };
 
-        ,{
-            nome: "Vitamina de Banana com Mamão, Aveia (e Whey Opcional)",
-            custo: "💰 Custo baixo (~R$ 3,20 sem whey)",
-            kcal: "~230 kcal • Opção prática de fruta + proteína",
-            img: MEAL_IMG_BASE + "1550441882.jpg",
-            ingredientes: "200ml de leite desnatado (ou água) + 1/2 banana + 1 fatia pequena de mamão + 1 col. (sopa) de aveia (opcional: 1 scoop de whey para quem já usa).",
-            busca: "vitamina de banana com mamao e aveia fit"
-        }
+window.alternarAbaPrincipal = (aba) => {
+    const ehDietas = (aba === "dietas");
+    const btnRank = document.getElementById("btnAbaRanking");
+    const btnDiet = document.getElementById("btnAbaDietas");
+    const secDiet = document.getElementById("secaoGuiaDietas");
+    const bolaoBox = document.querySelector("#telaApp .painel-bolao");
+    const regrasBox = document.querySelector("#telaApp .box-regras");
+    const tituloRank = document.getElementById("tituloRankingGeral");
+    const listaRank = document.getElementById("listaRanking");
+    const chatBox = document.querySelector("#telaApp .box-chat-grupo");
+
+    if (btnRank) btnRank.classList.toggle("ativo", !ehDietas);
+    if (btnDiet) btnDiet.classList.toggle("ativo", ehDietas);
+    if (secDiet) secDiet.classList.toggle("hidden", !ehDietas);
+
+    if (bolaoBox) bolaoBox.classList.toggle("hidden", ehDietas);
+    if (regrasBox) regrasBox.classList.toggle("hidden", ehDietas);
+    if (tituloRank) tituloRank.classList.toggle("hidden", ehDietas);
+    if (listaRank) listaRank.classList.toggle("hidden", ehDietas);
+    if (chatBox) chatBox.classList.toggle("hidden", ehDietas);
+
+    if (ehDietas) {
+        inicializarSeletorSemanasDieta();
+    }
+};
 
 function inicializarSeletorSemanasDieta() {
     const sel = document.getElementById("selectSemanaDieta");
