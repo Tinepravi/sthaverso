@@ -566,21 +566,66 @@
 </div>
 
 <script>
-function alternarAba(aba) {
-    document.getElementById("formLogin").classList.toggle("hidden", aba !== "login");
-    document.getElementById("formCadastro").classList.toggle("hidden", aba !== "cadastro");
-    document.getElementById("formRecuperar").classList.toggle("hidden", aba !== "recuperar");
-    document.getElementById("tabEntrar").classList.toggle("active", aba === "login");
-    document.getElementById("tabCriar").classList.toggle("active", aba === "cadastro");
-    document.getElementById("msgAuth").classList.add("hidden");
+.nav-tabs-desafio { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+.tab-desafio-btn {
+    padding: 10px 18px; border-radius: 10px; border: 2px solid #DFE4EA;
+    background: white; color: #2F3542; font-weight: bold; font-size: 14px;
+    cursor: pointer; transition: 0.2s;
+}
+.tab-desafio-btn.ativo {
+    background: var(--topo); color: white; border-color: var(--topo);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.grid-dietas-semana {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px; margin-top: 14px;
+}
+.card-refeicao {
+    background: white; border-radius: 14px; overflow: hidden;
+    border: 1px solid #E2E8F0; box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    display: flex; flex-direction: column;
+}
+.card-refeicao img {
+    width: 100%; height: 155px; object-fit: cover; background: #F1F2F6;
+}
+.card-refeicao-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+.badge-refeicao {
+    display: inline-block; font-size: 11px; font-weight: bold;
+    padding: 3px 9px; border-radius: 12px; background: #E8F8F0; color: #1E8449;
+    margin-bottom: 6px; align-self: flex-start;
 }
 
-function mostrarAviso(msg, sucesso = false) {
-    const el = document.getElementById("msgAuth");
-    el.innerText = msg;
-    el.className = sucesso ? "msg-sucesso" : "msg-erro";
-    el.classList.remove("hidden");
-}
+<div class="nav-tabs-desafio">
+    <button type="button" id="btnAbaRanking" class="tab-desafio-btn ativo" onclick="alternarAbaPrincipal('ranking')">🏆 Ranking, Bolão &amp; Mural</button>
+    <button type="button" id="btnAbaDietas" class="tab-desafio-btn" onclick="alternarAbaPrincipal('dietas')">🥗 Guia de Dietas Baratas (75 Dias)</button>
+</div>
+
+<div id="secaoGuiaDietas" class="hidden" style="background:white; padding:20px; border-radius:16px; margin-bottom:20px; box-shadow:0 4px 15px rgba(0,0,0,0.05);">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:2px solid #F1F2F6; padding-bottom:12px;">
+        <div>
+            <h2 style="margin:0; color:#1E8449;">🥗 Guia Prático de Dietas Econômicas (4 Refeições/Dia)</h2>
+            <p style="margin:4px 0 0; font-size:13px; color:#57606F;">Cardápios acessíveis com ingredientes baratos do dia a dia para ajudar na perda de peso sem gastar caro.</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <label for="selectSemanaDieta" style="font-weight:bold; font-size:13px;">📅 Plano Semanal:</label>
+            <select id="selectSemanaDieta" onchange="renderizarPlanoDietaSemana()" style="width:auto; margin:0; padding:8px 12px; font-weight:bold;"></select>
+            <button type="button" onclick="irParaSemanaAtualDieta()" style="padding:8px 12px; border:none; border-radius:8px; background:#27AE60; color:white; font-weight:bold; cursor:pointer;">Semana Atual</button>
+        </div>
+    </div>
+
+    <!-- BUSCA POR INGREDIENTES QUE TEM EM CASA -->
+    <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:12px 14px; border-radius:12px; margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <input type="text" id="inputBuscaIngredientes" oninput="filtrarReceitasPorIngrediente()" placeholder="🍳 O que você tem na geladeira? Ex: ovo, cuscuz, frango, banana, abóbora..." style="flex:1; min-width:220px; margin:0; padding:9px 12px; border-radius:8px; border:1px solid #CBD5E1;">
+        <button type="button" onclick="buscarReceitasOnlinePorTexto()" style="padding:9px 14px; border:none; border-radius:8px; background:#0984E3; color:white; font-weight:bold; cursor:pointer;">🌐 Buscar Receita Fit Online</button>
+        <button type="button" id="btnLimparBuscaDieta" class="hidden" onclick="limparBuscaIngredientes()" style="padding:9px 12px; border:1px solid #CBD5E1; border-radius:8px; background:white; color:#57606F; font-weight:bold; cursor:pointer;">✖ Voltar ao Plano Semanal</button>
+    </div>
+
+    <div style="background:#FFF9E6; border:1px solid #F9E79F; color:#7D6608; padding:10px 14px; border-radius:10px; font-size:12px; margin-top:12px; line-height:1.45;">
+        💡 <strong>Por que 4 refeições?</strong> Café da manhã, almoço, lanche da tarde e jantar mantêm a saciedade com alimentos simples (ovo, cuscuz, frango, arroz, feijão, banana e legumes) e evitam beliscos fora de hora. <em>Este guia é uma referência educativa; caso tenha condições clínicas específicas, consulte um(a) nutricionista.</em>
+    </div>
+
+    <div id="containerCardapioSemana" class="grid-dietas-semana"></div>
+</div>
 </script>
 
 <script type="module">
@@ -616,13 +661,450 @@ let fichaAbertaUser = null;
 let diaSelecionado = 1;
 let dataLimiteFormatada = "75º dia do desafio";
 
-function escaparHTML(str) {
-    return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+const BANCO_REFEICOES_BARATAS = {
+    cafe: [
+        {
+            nome: "Cuscuz Nordestino com 2 Ovos Mexidos + Café sem Açúcar",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~340 kcal • Rico em proteína e energia limpa",
+            img: "https://unsplash.com",
+            ingredientes: "1 xícara de flocão de milho hidratado no vapor + 2 ovos mexidos com pouco óleo + café preto ou com leite desnatado.",
+            busca: "receita cuscuz com ovo fit simples"
+        },
+        {
+            nome: "Crepioca Simples (1 Ovo + 2 Col. Tapioca) + Banana",
+            custo: "💰 Custo muito baixo (~R$ 3,80)",
+            kcal: "~330 kcal • Alta saciedade sem farinha refinada",
+            img: "https://unsplash.com",
+            ingredientes: "1 ovo inteiro batido com 2 colheres (sopa) de goma de tapioca + pitada de sal + 1 banana prata.",
+            busca: "receita crepioca simples fit"
+        },
+        {
+            nome: "Pão Francês (sem miolo) com Ovos Mexidos + Mamão",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~320 kcal • Prático e acessível na padaria",
+            img: "https://unsplash.com",
+            ingredientes: "1 pão francês (retire o excesso de miolo) + 2 ovos mexidos + 1 fatia média de mamão ou melão.",
+            busca: "pao frances com ovo mexido dieta emagrecer"
+        }
+    ],
+    almoco: [
+        {
+            nome: "Prato Feito Fit: Arroz, Feijão, Frango Grelhado e Salada",
+            custo: "💰 Custo econômico (~R$ 6,50)",
+            kcal: "~480 kcal • Equilíbrio clássico brasileiro",
+            img: "https://unsplash.com",
+            ingredientes: "3 col. (sopa) de arroz + 1 concha pequena de feijão + 120g de peito de frango grelhado + salada à vontade de alface, tomate e cenoura ralada.",
+            busca: "prato feito fit frango grelhado arroz e feijao"
+        },
+        {
+            nome: "Carne Moída Magra (Acém/Patinho) com Abóbora e Arroz",
+            custo: "💰 Custo econômico (~R$ 6,80)",
+            kcal: "~470 kcal • Muito volume e poucas calorias",
+            img: "https://unsplash.com",
+            ingredientes: "120g de carne moída refogada com alho e cebola + 3 col. (sopa) de abóbora cabotiá cozida + 3 col. (sopa) de arroz + salada verde.",
+            busca: "carne moida com abobora fit simples"
+        },
+        {
+            nome: "Filé de Frango Acebolado + Batata-Doce Cozida + Couve",
+            custo: "💰 Custo econômico (~R$ 6,00)",
+            kcal: "~450 kcal • Carboidrato de absorção lenta",
+            img: "https://unsplash.com",
+            ingredientes: "130g de filé de frango acebolado + 100g de batata-doce cozida + couve refogada no alho e salada de tomate.",
+            busca: "frango grelhado com batata doce e couve fit"
+        }
+    ],
+    lanche: [
+        {
+            nome: "Banana Amassada com Aveia em Flocos e Canela",
+            custo: "💰 Custo baixíssimo (~R$ 2,00)",
+            kcal: "~190 kcal • Controla a vontade de doce à tarde",
+            img: "https://unsplash.com",
+            ingredientes: "1 banana nanica ou prata + 2 colheres (sopa) de aveia em flocos + canela em pó a gosto (pode aquecer 40s no micro-ondas).",
+            busca: "banana com aveia e canela lanche fit"
+        },
+        {
+            nome: "Iogurte Natural Integral (2 ingredientes) + Maçã Picada",
+            custo: "💰 Custo baixo (~R$ 3,50)",
+            kcal: "~180 kcal • Leve e refrescante",
+            img: "https://unsplash.com",
+            ingredientes: "1 pote de iogurte natural sem açúcar + 1 maçã picada com casca + 1 colher (sopa) de aveia ou chia.",
+            busca: "iogurte natural com maca e aveia dieta"
+        },
+        {
+            nome: "2 Ovos Cozidos com Orégano + 1 Laranja ou Mexerica",
+            custo: "💰 Custo baixíssimo (~R$ 2,50)",
+            kcal: "~200 kcal • Máxima saciedade com zero preparo",
+            img: "https://unsplash.com",
+            ingredientes: "2 ovos cozidos temperados com pitada de sal e orégano + 1 laranja com bagaço (fibras).",
+            busca: "ovo cozido lanche da tarde emagrecer"
+        }
+    ],
+    jantar: [
+        {
+            nome: "Omelete Recheada com Legumes + Salada Verde",
+            custo: "💰 Custo muito baixo (~R$ 4,00)",
+            kcal: "~310 kcal • Jantar leve para dormir bem",
+            img: "https://unsplash.com",
+            ingredientes: "2 a 3 ovos batidos com tomate picado, cebola, cheiro-verde e cenoura ralada + salada de folhas.",
+            busca: "omelete de legumes fit simples"
+        },
+        {
+            nome: "Sopa Caseira de Frango Desfiado com Legumes (Chuchu/Cenoura)",
+            custo: "💰 Custo econômico (~R$ 4,50)",
+            kcal: "~290 kcal • Rende várias porções na semana",
+            img: "https://unsplash.com",
+            ingredientes: "Peito de frango desfiado cozido com chuchu, cenoura, abobrinha, alho, cebola e cheiro-verde (sem macarrão ou creme de leite).",
+            busca: "sopa de frango com legumes fit low carb"
+        },
+        {
+            nome: "Frango Desfiado Refogado + Purê de Abóbora ou Mandioca",
+            custo: "💰 Custo econômico (~R$ 5,00)",
+            kcal: "~340 kcal • Substitui lanches pesados à noite",
+            img: "https://unsplash.com",
+            ingredientes: "120g de frango desfiado temperado com tomate e cebola + 3 col. (sopa) de purê de abóbora amassada + salada.",
+            busca: "frango desfiado com pure de abobora fit"
+        }
+    ]
+};
+
+const BANCO_REFEICOES_BARATAS = {
+    cafe: [
+        {
+            nome: "Cuscuz Nordestino com 2 Ovos Mexidos + Café sem Açúcar",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~340 kcal • Rico em proteína e energia limpa",
+            img: "https://themealdb.com",
+            ingredientes: "1 xícara de flocão de milho hidratado no vapor + 2 ovos mexidos com pouco óleo + café preto ou com leite desnatado.",
+            busca: "receita cuscuz com ovo fit simples"
+        },
+        {
+            nome: "Crepioca Simples (1 Ovo + 2 Col. Tapioca) + Banana",
+            custo: "💰 Custo muito baixo (~R$ 3,80)",
+            kcal: "~330 kcal • Alta saciedade sem farinha refinada",
+            img: "https://themealdb.com",
+            ingredientes: "1 ovo inteiro batido com 2 colheres (sopa) de goma de tapioca + pitada de sal + 1 banana prata.",
+            busca: "receita crepioca simples fit"
+        },
+        {
+            nome: "Pão Francês (sem miolo) com Ovos Mexidos + Mamão",
+            custo: "💰 Custo muito baixo (~R$ 3,50)",
+            kcal: "~320 kcal • Prático e acessível na padaria",
+            img: "https://themealdb.com",
+            ingredientes: "1 pão francês (retire o excesso de miolo) + 2 ovos mexidos + 1 fatia média de mamão ou melão.",
+            busca: "pao frances com ovo mexido dieta emagrecer"
+        }
+    ],
+    almoco: [
+        {
+            nome: "Prato Feito Fit: Arroz, Feijão, Frango Grelhado e Salada",
+            custo: "💰 Custo econômico (~R$ 6,50)",
+            kcal: "~480 kcal • Equilíbrio clássico brasileiro",
+            img: "https://themealdb.com",
+            ingredientes: "3 col. (sopa) de arroz + 1 concha pequena de feijão + 120g de peito de frango grelhado + salada à vontade de alface, tomate e cenoura ralada.",
+            busca: "prato feito fit frango grelhado arroz e feijao"
+        },
+        {
+            nome: "Carne Moída Magra (Acém/Patinho) com Abóbora e Arroz",
+            custo: "💰 Custo econômico (~R$ 6,80)",
+            kcal: "~470 kcal • Muito volume e poucas calorias",
+            img: "https://themealdb.com",
+            ingredientes: "120g de carne moída refogada com alho e cebola + 3 col. (sopa) de abóbora cabotiá cozida + 3 col. (sopa) de arroz + salada verde.",
+            busca: "carne moida com abobora fit simples"
+        },
+        {
+            nome: "Filé de Frango Acebolado + Batata-Doce Cozida + Couve",
+            custo: "💰 Custo econômico (~R$ 6,00)",
+            kcal: "~450 kcal • Carboidrato de absorção lenta",
+            img: "https://themealdb.com",
+            ingredientes: "130g de filé de frango acebolado + 100g de batata-doce cozida + couve refogada no alho e salada de tomate.",
+            busca: "frango grelhado com batata doce e couve fit"
+        }
+    ],
+    lanche: [
+        {
+            nome: "Banana Amassada com Aveia em Flocos e Canela",
+            custo: "💰 Custo baixíssimo (~R$ 2,00)",
+            kcal: "~190 kcal • Controla a vontade de doce à tarde",
+            img: "https://themealdb.com",
+            ingredientes: "1 banana nanica ou prata + 2 colheres (sopa) de aveia em flocos + canela em pó a gosto (pode aquecer 40s no micro-ondas).",
+            busca: "banana com aveia e canela lanche fit"
+        },
+        {
+            nome: "Iogurte Natural Integral (2 ingredientes) + Maçã Picada",
+            custo: "💰 Custo baixo (~R$ 3,50)",
+            kcal: "~180 kcal • Leve e refrescante",
+            img: "https://themealdb.com",
+            ingredientes: "1 pote de iogurte natural sem açúcar + 1 maçã picada com casca + 1 colher (sopa) de aveia ou chia.",
+            busca: "iogurte natural com maca e aveia dieta"
+        },
+        {
+            nome: "2 Ovos Cozidos com Orégano + 1 Laranja ou Mexerica",
+            custo: "💰 Custo baixíssimo (~R$ 2,50)",
+            kcal: "~200 kcal • Máxima saciedade com zero preparo",
+            img: "https://themealdb.com",
+            ingredientes: "2 ovos cozidos temperados com pitada de sal e orégano + 1 laranja com bagaço (fibras).",
+            busca: "ovo cozido lanche da tarde emagrecer"
+        }
+    ],
+    jantar: [
+        {
+            nome: "Omelete Recheada com Legumes + Salada Verde",
+            custo: "💰 Custo muito baixo (~R$ 4,00)",
+            kcal: "~310 kcal • Jantar leve para dormir bem",
+            img: "https://themealdb.com",
+            ingredientes: "2 a 3 ovos batidos com tomate picado, cebola, cheiro-verde e cenoura ralada + salada de folhas.",
+            busca: "omelete de legumes fit simples"
+        },
+        {
+            nome: "Sopa Caseira de Frango Desfiado com Legumes (Chuchu/Cenoura)",
+            custo: "💰 Custo econômico (~R$ 4,50)",
+            kcal: "~290 kcal • Rende várias porções na semana",
+            img: "https://themealdb.com",
+            ingredientes: "Peito de frango desfiado cozido com chuchu, cenoura, abobrinha, alho, cebola e cheiro-verde (sem macarrão ou creme de leite).",
+            busca: "sopa de frango com legumes fit low carb"
+        },
+        {
+            nome: "Frango Desfiado Refogado + Purê de Abóbora ou Mandioca",
+            custo: "💰 Custo econômico (~R$ 5,00)",
+            kcal: "~340 kcal • Substitui lanches pesados à noite",
+            img: "https://themealdb.com",
+            ingredientes: "120g de frango desfiado temperado com tomate e cebola + 3 col. (sopa) de purê de abóbora amassada + salada.",
+            busca: "frango desfiado com pure de abobora fit"
+        }
+    ]
+};
+
+function criarHtmlCardRefeicao(turno, item) {
+    const queryBusca = encodeURIComponent(item.busca);
+    const urlReceita = `https://google.com{queryBusca}`;
+    return `
+        <div class="card-refeicao">
+            <img src="${item.img}" alt="${item.nome}" loading="lazy" onerror="this.style.display='none'">
+            <div class="card-refeicao-body">
+                <span class="badge-refeicao">${turno}</span>
+                <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
+                <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
+                <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
+                <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
+                <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
+                   style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
+                   🔍 Ver Receitas Online
+                </a>
+            </div>
+        </div>
+    `;
 }
+
+window.filtrarReceitasPorIngrediente = () => {
+    const input = document.getElementById("inputBuscaIngredientes");
+    const btnLimpar = document.getElementById("btnLimparBuscaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!input || !cont) return;
+
+    const termo = input.value.trim().toLowerCase();
+    if (!termo) {
+        if (btnLimpar) btnLimpar.classList.add("hidden");
+        renderizarPlanoDietaSemana();
+        return;
+    }
+
+    if (btnLimpar) btnLimpar.classList.remove("hidden");
+
+    const palavras = termo.split(/[\s,]+/).filter(Boolean);
+    const turnosNomes = {
+        cafe: "Café da Manhã",
+        almoco: "Almoço",
+        lanche: "Lanche da Tarde",
+        jantar: "Jantar Leve"
+    };
+
+    const encontrados = [];
+    Object.entries(BANCO_REFEICOES_BARATAS).forEach(([chave, lista]) => {
+        lista.forEach((item) => {
+            const textoCompleto = `${item.nome} ${item.ingredientes}`.toLowerCase();
+            const bate = palavras.every((p) => textoCompleto.includes(p));
+            if (bate) {
+                encontrados.push({ turno: turnosNomes[chave] || chave, item });
+            }
+        });
+    });
+
+    if (encontrados.length === 0) {
+        const queryOnline = encodeURIComponent(`receita fit barata com ${input.value.trim()}`);
+        cont.innerHTML = `
+            <div style="grid-column:1/-1; background:#F8FAFC; padding:18px; border-radius:12px; text-align:center; border:1px dashed #CBD5E1;">
+                <p style="margin:0 0 10px; color:#57606F;">Nenhuma combinação pronta no catálogo local com <strong>"${input.value.trim()}"</strong>.</p>
+                <a href="https://google.com{queryOnline}" target="_blank" rel="noopener noreferrer"
+                   style="display:inline-block; padding:10px 16px; border-radius:8px; background:#0984E3; color:white; font-weight:bold; text-decoration:none;">
+                   🌐 Pesquisar Receita Fit Barata com "${input.value.trim()}"
+                </a>
+            </div>
+        `;
+        return;
+    }
+
+    cont.innerHTML = encontrados.map(({ turno, item }) => criarHtmlCardRefeicao(turno, item)).join("");
+};
+
+window.buscarReceitasOnlinePorTexto = () => {
+    const input = document.getElementById("inputBuscaIngredientes");
+    const termo = (input && input.value.trim()) ? input.value.trim() : "dieta barata para emagrecer";
+    const queryOnline = encodeURIComponent(`receita fit economica simples ${termo}`);
+    window.open(`https://google.com{queryOnline}`, "_blank", "noopener,noreferrer");
+};
+
+window.limparBuscaIngredientes = () => {
+    const input = document.getElementById("inputBuscaIngredientes");
+    const btnLimpar = document.getElementById("btnLimparBuscaDieta");
+    if (input) input.value = "";
+    if (btnLimpar) btnLimpar.classList.add("hidden");
+    renderizarPlanoDietaSemana();
+};
+
+window.renderizarPlanoDietaSemana = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!sel || !cont) return;
+
+    const semana = parseInt(sel.value || "1", 10);
+    const idx = semana - 1;
+
+    const plano = [
+        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
+        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
+        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
+        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
+    ];
+
+    cont.innerHTML = plano.map(({ turno, item }) => criarHtmlCardRefeicao(turno, item)).join("");
+};
+
+function inicializarSeletorSemanasDieta() {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    if (sel.options.length === 0) {
+        for (let s = 1; s <= 11; s++) {
+            const dIni = (s - 1) * 7 + 1;
+            const dFim = Math.min(75, s * 7);
+            const opt = document.createElement("option");
+            opt.value = String(s);
+            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
+            sel.appendChild(opt);
+        }
+        irParaSemanaAtualDieta();
+    } else {
+        renderizarPlanoDietaSemana();
+    }
+}
+
+window.irParaSemanaAtualDieta = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    const diaHoje = obterDiaAtualReal();
+    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
+    sel.value = String(semAtual);
+    renderizarPlanoDietaSemana();
+};
+
+window.renderizarPlanoDietaSemana = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!sel || !cont) return;
+
+    const semana = parseInt(sel.value || "1", 10);
+    const idx = semana - 1;
+
+    const plano = [
+        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
+        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
+        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
+        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
+    ];
+
+    cont.innerHTML = plano.map(({ turno, item }) => {
+        const urlReceita = `https://google.com{encodeURIComponent(item.busca)}`;
+        return `
+            <div class="card-refeicao">
+                <img src="${item.img}" alt="${item.nome}" loading="lazy">
+                <div class="card-refeicao-body">
+                    <span class="badge-refeicao">${turno}</span>
+                    <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
+                    <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
+                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
+                    <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
+                    <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
+                       style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
+                       🔍 Ver Receitas Online
+                    </a>
+                </div>
+            </div>
+        `;
+    }).join("");
+};
+
+function inicializarSeletorSemanasDieta() {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    if (sel.options.length === 0) {
+        for (let s = 1; s <= 11; s++) {
+            const dIni = (s - 1) * 7 + 1;
+            const dFim = Math.min(75, s * 7);
+            const opt = document.createElement("option");
+            opt.value = String(s);
+            opt.textContent = `Semana ${s} (Dias ${dIni} a ${dFim})`;
+            sel.appendChild(opt);
+        }
+        irParaSemanaAtualDieta();
+    } else {
+        renderizarPlanoDietaSemana();
+    }
+}
+
+window.irParaSemanaAtualDieta = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    if (!sel) return;
+    const diaHoje = obterDiaAtualReal();
+    const semAtual = diaHoje >= 1 ? Math.min(11, Math.ceil(diaHoje / 7)) : 1;
+    sel.value = String(semAtual);
+    renderizarPlanoDietaSemana();
+};
+
+window.renderizarPlanoDietaSemana = () => {
+    const sel = document.getElementById("selectSemanaDieta");
+    const cont = document.getElementById("containerCardapioSemana");
+    if (!sel || !cont) return;
+
+    const semana = parseInt(sel.value || "1", 10);
+    const idx = semana - 1;
+
+    const plano = [
+        { turno: "1ª Refeição • Café da Manhã", item: BANCO_REFEICOES_BARATAS.cafe[idx % BANCO_REFEICOES_BARATAS.cafe.length] },
+        { turno: "2ª Refeição • Almoço", item: BANCO_REFEICOES_BARATAS.almoco[(idx + 1) % BANCO_REFEICOES_BARATAS.almoco.length] },
+        { turno: "3ª Refeição • Lanche da Tarde", item: BANCO_REFEICOES_BARATAS.lanche[(idx + 2) % BANCO_REFEICOES_BARATAS.lanche.length] },
+        { turno: "4ª Refeição • Jantar Leve", item: BANCO_REFEICOES_BARATAS.jantar[idx % BANCO_REFEICOES_BARATAS.jantar.length] }
+    ];
+
+    cont.innerHTML = plano.map(({ turno, item }) => {
+        const urlReceita = `https://google.com{encodeURIComponent(item.busca)}`;
+        return `
+            <div class="card-refeicao">
+                <img src="${item.img}" alt="${item.nome}" loading="lazy">
+                <div class="card-refeicao-body">
+                    <span class="badge-refeicao">${turno}</span>
+                    <h3 style="margin:0 0 6px; font-size:15px; color:#2F3542;">${item.nome}</h3>
+                    <div style="font-size:12px; font-weight:bold; color:#1E8449; margin-bottom:4px;">${item.custo}</div>
+                    <div style="font-size:11px; color:#747D8C; margin-bottom:8px;">${item.kcal}</div>
+                    <p style="font-size:13px; color:#57606F; line-height:1.45; margin:0 0 12px; flex:1;">${item.ingredientes}</p>
+                    <a href="${urlReceita}" target="_blank" rel="noopener noreferrer"
+                       style="display:inline-block; text-align:center; padding:8px 12px; border-radius:8px; background:#F1F2F6; color:#2F3542; font-weight:bold; font-size:12px; text-decoration:none; border:1px solid #DFE4EA;">
+                       🔍 Ver Receitas Online
+                    </a>
+                </div>
+            </div>
+        `;
+    }).join("");
+};
 
 function obterAvatarUsuario(uid, nomeFallback) {
     const u = todosUsuarios.find((item) => item.uid === uid);
