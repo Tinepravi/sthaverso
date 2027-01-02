@@ -2258,7 +2258,7 @@ function renderizarDia() {
     const podeEditarHoje = ehDono && (configCampanha.status === "ativa") && (diaSelecionado === diaHoje);
     const temFotoHoje = Boolean(info.foto && info.foto.length > 0);
 
-    document.getElementById("tituloDia").innerText = `🔥 DIA ${diaSelecionado} — ${calcularDataDia(diaSelecionado)}`;
+    document.getElementById("tituloDia").innerText = "🔥 DIA " + diaSelecionado + " — " + calcularDataDia(diaSelecionado);
 
     const avisoEl = document.getElementById("avisoTravaDia");
     if (!ehDono) {
@@ -2268,7 +2268,7 @@ function renderizarDia() {
         avisoEl.innerText = "⏸️ Campanha em modo de espera. Aguarde a definição da data da próxima edição para registrar.";
         avisoEl.classList.remove("hidden");
     } else if (diaHoje <= 0) {
-        avisoEl.innerText = `🔒 O desafio ainda não começou (Início em ${formatarDataBR(configCampanha.dataInicio)}). Edição bloqueada.`;
+        avisoEl.innerText = "🔒 O desafio ainda não começou (Início em " + formatarDataBR(configCampanha.dataInicio) + "). Edição bloqueada.";
         avisoEl.classList.remove("hidden");
     } else if (diaSelecionado < diaHoje) {
         avisoEl.innerText = "🔒 Dia encerrado! Você pode consultar o histórico, mas não pode mais alterar dias anteriores.";
@@ -2286,6 +2286,7 @@ function renderizarDia() {
     const lista = document.getElementById("listaChecks");
     lista.innerHTML = "";
     METAS_TEXTO.forEach((texto, idx) => {
+        const exigeFoto = (idx === 1 || idx === 4);
         const marcado = exigeFoto ? (Boolean(info.checks[idx]) && temFotoHoje) : Boolean(info.checks[idx]);
         const btn = document.createElement("button");
         btn.className = "btn-check " + (marcado ? "check-ok" : "check-no");
@@ -2345,6 +2346,7 @@ function renderizarDia() {
     renderizarComentariosDia();
     renderizarMensagensPrivadas();
 }
+
 
 window.salvarDia = async () => {
     const diaHoje = obterDiaAtualReal();
