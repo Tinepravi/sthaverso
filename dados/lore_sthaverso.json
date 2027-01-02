@@ -4,7 +4,7 @@
     "tipo": "Energia",
     "descricao": "Energia pura que mudou de forma e brilha no sertão; não pode ser extinta, apenas extraída ou redirecionada.",
     "obras": [
-      "Universo Sthaverso"
+      "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
@@ -12,7 +12,7 @@
     "tipo": "Conceito",
     "descricao": "O conjunto de escolhas, reações, medos, sacrifícios e comportamentos humanos registrados pelos Sthals como combustível existencial.",
     "obras": [
-      "Universo Sthaverso"
+      "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
@@ -20,7 +20,7 @@
     "tipo": "Tecnologia",
     "descricao": "Pedaço de tecnologia Sthal que se funde a um hospedeiro humano, concedendo habilidades extraordinárias ao custo de energia vital, sanidade ou contaminação.",
     "obras": [
-      "Universo Sthaverso"
+      "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
@@ -28,7 +28,7 @@
     "tipo": "Personagem",
     "descricao": "Conhecido(a) como Explodidor. Exceção rara no Sthaverso: escolheu deliberadamente tornar-se Sthal, mantendo uma fratura interna onde impulsos humanos são suprimidos pelo protocolo.",
     "obras": [
-      "Universo Sthaverso"
+      "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
@@ -36,7 +36,7 @@
     "tipo": "Anomalia",
     "descricao": "Conhecido(a) como ANL-045. Anomalia coloidal que opera por vetor instintivo de retorno à origem, registrando padrões de comportamento não processáveis pelo sistema.",
     "obras": [
-      "Universo Sthaverso"
+      "DRAKVORN E O CORAÇÃO DE FERRO"
     ]
   },
   {
@@ -44,7 +44,7 @@
     "tipo": "Local cósmico",
     "descricao": "Conhecido(a) como Núcleo Branco. Centro monumental de processamento Sthal situado no coração da Via Láctea, construído sobre infraestrutura primordial dos Precursores.",
     "obras": [
-      "Universo Sthaverso"
+      "O SILÊNCIO BRANCO"
     ]
   },
   {
@@ -52,7 +52,7 @@
     "tipo": "Protocolo",
     "descricao": "Protocolo de contingência que preserva uma consciência em backup digital após a morte física, sem constituir viagem no tempo ou reversão.",
     "obras": [
-      "Universo Sthaverso"
+      "A MÁSCARA DE ALDINIZIA"
     ]
   },
   {
@@ -60,7 +60,7 @@
     "tipo": "Tecnologia",
     "descricao": "Código anômalo capaz de forçar o sistema Sthal a processar uma escolha humana sem resposta lógica calculável.",
     "obras": [
-      "Universo Sthaverso"
+      "O SILÊNCIO BRANCO"
     ]
   },
   {
@@ -68,7 +68,175 @@
     "tipo": "Substância",
     "descricao": "Líquido luminescente utilizado pela Inteligência Reversa para fortalecer e controlar humanos, gerando dependência e apagamento de identidade.",
     "obras": [
-      "Universo Sthaverso"
+      "A MÁSCARA DE ALDINIZIA"
+    ]
+  },
+  {
+    "nome": "Amancia",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como A Manca. protagonista",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Antônio Diogo",
+    "tipo": "Local",
+    "descricao": "Localidade cearense onde Amancia e Beto vivem em paz um ano depois no Epílogo.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Arquivo Municipal de Maracanaú",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Açude do Baião",
+    "tipo": "Local",
+    "descricao": "Criança de 10 anos, com uma mancha de lama na borda do diário.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Beto Feijó",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como BF-77. deuteragonista",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Bituco",
+    "tipo": "Animal",
+    "descricao": "Conhecido(a) como Vira-lata. Cachorro de estimação que acompanha Amancia, provoca confusões e é resgatado de uma fenda nas salinas durante o redemoinho de fogo.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Café-com-Leite",
+    "tipo": "Personagem",
+    "descricao": "Personagem ligada às confissões e segredos revelados no desfecho.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Cícero",
+    "tipo": "Personagem",
+    "descricao": "Rapaz com quem Amancia se encontra na festa de São João em Sossego do Sal.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Geraldo",
+    "tipo": "Personagem",
+    "descricao": "Personagem das memórias das Colinas Vermelhas ligado a Beto Feijó.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Hospital Municipal de Maracanaú",
+    "tipo": "Local",
+    "descricao": "de camisola de hospital",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Jabuti",
+    "tipo": "Animal",
+    "descricao": "não há descrição explícita",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "José Neto",
+    "tipo": "Personagem",
+    "descricao": "Priminho de Amancia batizado no bairro do Cruzeiro.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Maracanaú",
+    "tipo": "Local",
+    "descricao": "não há descrição explícita de aparência",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Seu Nonato",
+    "tipo": "Personagem",
+    "descricao": "Homem corajoso que ajuda no resgate do cachorro Bituco nas salinas.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Seu Zé de Assis",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Pai de Amancia. Pai de Amancia, homem habilidoso e de boa lábia que a ensina a pescar no Açude do Baião e liberta passarinhos presos em gaiolas.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Sossego do Sal",
+    "tipo": "Local",
+    "descricao": "Localidade onde acontece a festa de São João e o encontro na barraca de milho.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Teca",
+    "tipo": "Personagem",
+    "descricao": "Personagem associada às lembranças de Amancia nas Colinas Vermelhas.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Tia Lourdes",
+    "tipo": "Personagem",
+    "descricao": "Tia de Amancia e avó do pequeno José Neto, anfitriã da reunião familiar no bairro do Cruzeiro.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "Tia Zefa",
+    "tipo": "Personagem",
+    "descricao": "Conhecido(a) como Dona Zefa. Tia excêntrica de Amancia mencionada no Diário Vermelho e nas memórias das Colinas Vermelhas.",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "bairro do Cruzeiro",
+    "tipo": "Local",
+    "descricao": "",
+    "obras": [
+      "AMANCIA A MANCA"
+    ]
+  },
+  {
+    "nome": "salinas abandonadas",
+    "tipo": "Local",
+    "descricao": "Amancia tem 25 anos e está com marcas de queimadura nas bordas do diário, sugerindo que sofreu algum tipo de acidente ou confronto.",
+    "obras": [
+      "AMANCIA A MANCA"
     ]
   }
 ]
